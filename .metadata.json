@@ -1,0 +1,1147 @@
+{
+  "version": 1,
+  "entries": {
+    "acquisition-channel-advisor": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/acquisition-channel-advisor",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:04.732255-05:00",
+      "subdir": ".agents/skills/acquisition-channel-advisor",
+      "file_hashes": {
+        "SKILL.md": "sha256:bf40941ab7af6a128b1fa12f935588ff243aeee2c34fbb261e2ed2e4bd61bcb1",
+        "examples/conversation-flow.md": "sha256:64d80b09ea518274b28976d34cfd3ec6e641a8f8b293aa72eb8b8e1be1f73e9c"
+      },
+      "layout": "directory"
+    },
+    "activation-design": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/activation-design",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:04.81952-05:00",
+      "subdir": ".agents/skills/activation-design",
+      "file_hashes": {
+        "SKILL.md": "sha256:b7291c09449bc3c298177060908615f7e6fca237bffe319193d0dce193b5a1be",
+        "examples/sample-industrial.md": "sha256:7dc1fff349a2d824ef1c08d18dea501ca212c25b23c8285a08b07649b42abd11",
+        "examples/sample.md": "sha256:5a66dbd6034d856bd737b35f92adef22ce46bc76e58cca0d9d098aefd5cff3b3",
+        "template.md": "sha256:2e35c6c1fb9a22b122ed1bdcbc3a1c28df79916012dcd1ed7f9dedd1ecedda87"
+      },
+      "layout": "directory"
+    },
+    "agent-orchestration-advisor": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/agent-orchestration-advisor",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:04.881507-05:00",
+      "subdir": ".agents/skills/agent-orchestration-advisor",
+      "file_hashes": {
+        "SKILL.md": "sha256:a711f800207b00129abf542212ec2efd4bfd72a6e805690e6c9111263bec5fea"
+      },
+      "layout": "directory"
+    },
+    "ai-shaped-readiness-advisor": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/ai-shaped-readiness-advisor",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:04.94529-05:00",
+      "subdir": ".agents/skills/ai-shaped-readiness-advisor",
+      "file_hashes": {
+        "SKILL.md": "sha256:4ab23d620423b7ff4573e0a0e03897c69c2a02635b3fd0d4b69f8bd449e24c87"
+      },
+      "layout": "directory"
+    },
+    "altitude-horizon-framework": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/altitude-horizon-framework",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:04.991965-05:00",
+      "subdir": ".agents/skills/altitude-horizon-framework",
+      "file_hashes": {
+        "SKILL.md": "sha256:3da2db81608df8768086342b48248462b189e0867ab24edc185d113ca7da7674",
+        "examples/sample-industrial.md": "sha256:ae51b03e07a4bc4fd4a5d882cc37447b435c2be0be14c4370d2458d4a768d743",
+        "examples/sample.md": "sha256:504debcdb93350e5a26ec2f3b92ece431b807e5a4ad3965126f2f2d92f22f5d4",
+        "template.md": "sha256:c6b543c6fd2baaef150c896df81b40c2695f2264b8e55ec15a63cccea0d39263"
+      },
+      "layout": "directory"
+    },
+    "ansoff-matrix": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/ansoff-matrix",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:05.034002-05:00",
+      "subdir": ".agents/skills/ansoff-matrix",
+      "file_hashes": {
+        "SKILL.md": "sha256:f240e4121d0579548bfef386b6d7973272360c07f5ec65b4cb4b97a8c0b3fd5e",
+        "examples/sample-industrial.md": "sha256:32e5d30ad571fe2f67281d0523da3eb4cd43e220f94c7215f2cf3a490f93b1e4",
+        "examples/sample.md": "sha256:1c012ad8fcd5b4e17e5c14c991bcc0595d403285bd2422229890812fe433ba98",
+        "template.md": "sha256:d4e7a69580e5f8764c139a2bfd271035e7c17832c89d1f3947d9e14721736efc"
+      },
+      "layout": "directory"
+    },
+    "assumption-mapping": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/assumption-mapping",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:05.073068-05:00",
+      "subdir": ".agents/skills/assumption-mapping",
+      "file_hashes": {
+        "SKILL.md": "sha256:83118811b0223224a0aff32b802eaba25b41eb50468b36311408bfde3504b5ec",
+        "examples/sample-industrial.md": "sha256:5434170a9e56f01fd5b4de29e93444ba84764521e341f7cb961f3169105f322f",
+        "examples/sample.md": "sha256:dad71de3bb2bce03f3c5111db422967c546ce93bd3f0fce38f2d9176f1e07a27",
+        "template.md": "sha256:15337f9920ca8f4d7472b0aea7b02836ae620e821e5cb9a01d44ad661f2cffa3"
+      },
+      "layout": "directory"
+    },
+    "autonomous-investigation": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/autonomous-investigation",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:05.121548-05:00",
+      "subdir": ".agents/skills/autonomous-investigation",
+      "file_hashes": {
+        "SKILL.md": "sha256:2aa342346a9a9591e660a6513c290ecec761a16092a9e68871f01f3c8cf74751",
+        "examples/protocol-in-action-industrial.md": "sha256:b236393e865ad421284b3be6375ec053881d9c653c5e24a2acddf197147e7ffa",
+        "examples/protocol-in-action.md": "sha256:da18c4aed6ffae694a1130a65b64cb821fc183436daa03858df3820e37c89d26",
+        "template.md": "sha256:8a495e367a3b69c5be5e90d0871e31b65836eae802310032cfcaa9e22f2c4bad"
+      },
+      "layout": "directory"
+    },
+    "backlog-refinement-advisor": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/backlog-refinement-advisor",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:05.154033-05:00",
+      "subdir": ".agents/skills/backlog-refinement-advisor",
+      "file_hashes": {
+        "SKILL.md": "sha256:df0c9f484e5d1bf50ad035de58bb1063989e74c61aa80c0aaed54f7ed4fbf5a6"
+      },
+      "layout": "directory"
+    },
+    "battle-card-builder": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/battle-card-builder",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:05.198318-05:00",
+      "subdir": ".agents/skills/battle-card-builder",
+      "file_hashes": {
+        "SKILL.md": "sha256:b29d25cbf2965b28c4065e1b6db240375dfe15a36512b852322b370845c31714",
+        "examples/sample-industrial.md": "sha256:50f355eb4fbc5c1ad33a8d60a1c1c28b770cc472380f46e6899bd3ccd243a6e4",
+        "examples/sample.md": "sha256:0affe6f7a1b454131beb1958ea048ffab82ff601c0ad1033c9f101bf83aa460a",
+        "template.md": "sha256:2e92692b46394b7c80004765a51cc6004ee8254f80b8cd330f66d499874ca2da"
+      },
+      "layout": "directory"
+    },
+    "business-health-diagnostic": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/business-health-diagnostic",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:05.239529-05:00",
+      "subdir": ".agents/skills/business-health-diagnostic",
+      "file_hashes": {
+        "SKILL.md": "sha256:3e8b433d28aba4b2698ee506bce745193540576ea51536dbc988d58a2510966b"
+      },
+      "layout": "directory"
+    },
+    "buying-journey-enablement": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/buying-journey-enablement",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:05.279351-05:00",
+      "subdir": ".agents/skills/buying-journey-enablement",
+      "file_hashes": {
+        "SKILL.md": "sha256:d8d262ff542efd56a50bee8bd3ce733dd222a0b9f8f1277e12b9db1272a657b0",
+        "examples/sample-industrial.md": "sha256:1c78705860e2c9366687f049404c2b8f7afe28c31527f6d2cdad4f214ad40060",
+        "examples/sample.md": "sha256:9220b32f46f5dc896ed11b050b7d70579f06f872a8858317e5f8785f53a21aa6",
+        "template.md": "sha256:df24ce211180085727df749d60907a88b3d74bbf965c60e6458d7c4850a219da"
+      },
+      "layout": "directory"
+    },
+    "company-intel": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/company-intel",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:05.339978-05:00",
+      "subdir": ".agents/skills/company-intel",
+      "file_hashes": {
+        "SKILL.md": "sha256:bdca2ccbb9dfffb1cbd6c32e5e53fbbd9cabae2369eadd799084dae8e733d922",
+        "examples/executive-signal-refresh-saas.md": "sha256:5a0c3702d094450c48df8b445c16a41a697fa941fa7aaea9146235d261617b31",
+        "examples/executive-signal-refresh.md": "sha256:c3458a32229890cbe55eda4900914ee41018a0cdfad831ad59740aa14c74b7fc",
+        "template.md": "sha256:37c74cf8c2181721e737cf8565520c12700213bfdd1f815c3a0276d846bbec59"
+      },
+      "layout": "directory"
+    },
+    "company-research": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/company-research",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:05.386563-05:00",
+      "subdir": ".agents/skills/company-research",
+      "file_hashes": {
+        "SKILL.md": "sha256:3513b2ff1249da4f93db786edd7b6eea139551142976044be9680ebb258c5ce9",
+        "examples/sample-lifesciences.md": "sha256:b643509d4fae390e7084bef6a30a1e2a5f0a2d50bf5355cef8fe727ee10ade9e",
+        "examples/sample.md": "sha256:ccc70ccc19f58f9b3d4982f57727a6ba8c0a99ea0bbee2ee1100e7d3b11287e3",
+        "template.md": "sha256:10166805370b4763c7a9faa26545a82eb2f39f5428de94bef7cffe45ccaadd74"
+      },
+      "layout": "directory"
+    },
+    "competitive-analysis-process": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/competitive-analysis-process",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:05.431865-05:00",
+      "subdir": ".agents/skills/competitive-analysis-process",
+      "file_hashes": {
+        "SKILL.md": "sha256:11ff8bd9648bf6710ce3f865fef303682bf6035cbd2a084262381e5383f4e00d",
+        "examples/sample-industrial.md": "sha256:180c800ee6559052b049b49844213143e6323ed06e18fbd3099b52c8bd3010aa",
+        "examples/sample.md": "sha256:525b82aece64592971a5f4b112669f3111cfdb1ac9269d981189c2adf5619039",
+        "template.md": "sha256:50c31700dee8d6c189a6b83bfbcd2b8c801724751166078825a3f74fe2e10618"
+      },
+      "layout": "directory"
+    },
+    "competitive-intel-watch": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/competitive-intel-watch",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:05.473155-05:00",
+      "subdir": ".agents/skills/competitive-intel-watch",
+      "file_hashes": {
+        "SKILL.md": "sha256:995de9eb3b992d5926075df8cdf6107d057f50aae0edd08a0a7a37d2f4b90e55",
+        "examples/sample-industrial.md": "sha256:d428d60fef1367c9078ea00dae56ffdeed1db11a16e18a054b8e88e9927ea8b8",
+        "examples/sample.md": "sha256:76d706bd8b55e3ec4b5cdc0f7b6ad85d9e06a10a48f71c6a3b5bb15165d90b63",
+        "template.md": "sha256:d079100a79e6d5f45d9011f702081123589a01e3ab0723eb8f6f9cc933800dfb"
+      },
+      "layout": "directory"
+    },
+    "competitive-research-snapshot": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/competitive-research-snapshot",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:05.519619-05:00",
+      "subdir": ".agents/skills/competitive-research-snapshot",
+      "file_hashes": {
+        "SKILL.md": "sha256:d02d6c352b398e25493bd42af2f7d3ef1813ac14efe4a3e83434de2a585ac79e",
+        "examples/sample-industrial.md": "sha256:112faeb12ed33ce104570df54be92a52e6e7d7c3753d9c7095fd9f035580a45f",
+        "examples/sample.md": "sha256:cbc2ab135180f66d5c354205d0c81551b4205bd344c1837ec89c92138a878fda",
+        "template.md": "sha256:f194df6152a0b16811f4d27673c0cc56d3c76bee98f304974d9dab71b90fea0f"
+      },
+      "layout": "directory"
+    },
+    "context-engineering-advisor": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/context-engineering-advisor",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:05.576267-05:00",
+      "subdir": ".agents/skills/context-engineering-advisor",
+      "file_hashes": {
+        "SKILL.md": "sha256:ad2dc8d96153a3161974eb3261092c93763a360b09a892a5669ab1d6594bc7dc"
+      },
+      "layout": "directory"
+    },
+    "customer-journey-map": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/customer-journey-map",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:05.624472-05:00",
+      "subdir": ".agents/skills/customer-journey-map",
+      "file_hashes": {
+        "SKILL.md": "sha256:338ed5dd93a9b804ff795f665a88b2e6577c35105e71cbf86d42034be53de957",
+        "examples/meta-product-manager-skills.md": "sha256:4624dc0e6d1aa56e7cbdcf3db0f4c209ccb09f7dd044faeef6bc74dfaa39554a",
+        "examples/sample.md": "sha256:fe97c48883bd407f7860c3246c59757a174ab115317ed94a113750847a47cee9",
+        "template.md": "sha256:e733865a032d2bdbecffe29ffd05b523cba6b2037c3003961ac1a06c63ec903a"
+      },
+      "layout": "directory"
+    },
+    "customer-journey-mapping-workshop": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/customer-journey-mapping-workshop",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:05.671523-05:00",
+      "subdir": ".agents/skills/customer-journey-mapping-workshop",
+      "file_hashes": {
+        "SKILL.md": "sha256:8a7c584791e7886c760618373976f3611f729cd599743e4d71fc54b6f8fb40b7"
+      },
+      "layout": "directory"
+    },
+    "decision-rights-matrix": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/decision-rights-matrix",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:05.717043-05:00",
+      "subdir": ".agents/skills/decision-rights-matrix",
+      "file_hashes": {
+        "SKILL.md": "sha256:e2804ac6d124dd13adad4dfc37259b55a82daed98c24d8a0b1b0cc952287fb99",
+        "examples/sample-industrial.md": "sha256:5cfa3924611376094bca649068a3af5bece64053f98b6ffcd366295105b9e1c8",
+        "examples/sample.md": "sha256:10a90e695a1007c8c7df9255ddbb10309073a50e41211634723a07536fc5c767",
+        "template.md": "sha256:2df9bfb4a623bebac0d97b8c1bba764a5018b3e20a28e942a55f9263c4c33960"
+      },
+      "layout": "directory"
+    },
+    "derisk-measurement-advisor": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/derisk-measurement-advisor",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:05.763653-05:00",
+      "subdir": ".agents/skills/derisk-measurement-advisor",
+      "file_hashes": {
+        "SKILL.md": "sha256:cbe64d79f2fac6d789b085ab3ebd776a9ccb6785582dfe39e40d8ffdbe751a39"
+      },
+      "layout": "directory"
+    },
+    "director-readiness-advisor": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/director-readiness-advisor",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:05.806376-05:00",
+      "subdir": ".agents/skills/director-readiness-advisor",
+      "file_hashes": {
+        "SKILL.md": "sha256:4edf73b23a5aea76ede0072d6354eec27c1b50daddb30f606e390d0529eab91b",
+        "examples/conversation-flow.md": "sha256:fdab6ec25ddec9d13f4c12f125dd94a897ee8c504f841ca8d8b8b572c4d546df"
+      },
+      "layout": "directory"
+    },
+    "discovery-habits-advisor": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/discovery-habits-advisor",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:05.846755-05:00",
+      "subdir": ".agents/skills/discovery-habits-advisor",
+      "file_hashes": {
+        "SKILL.md": "sha256:30566531e69b2a2dfa9fdefe8647b3f855dbba94b1fc6547fc9e98f93bfde142"
+      },
+      "layout": "directory"
+    },
+    "discovery-interview-prep": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/discovery-interview-prep",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:05.885311-05:00",
+      "subdir": ".agents/skills/discovery-interview-prep",
+      "file_hashes": {
+        "SKILL.md": "sha256:346d46699dfabf325ad54c05770eaef889c8de6887048f3814e2649ecb3ffd4b"
+      },
+      "layout": "directory"
+    },
+    "discovery-process": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/discovery-process",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:05.934579-05:00",
+      "subdir": ".agents/skills/discovery-process",
+      "file_hashes": {
+        "SKILL.md": "sha256:6c9b1594f184acab4a727e7638d99fada62ffede08a1845cf268d8b3ac90f6e5",
+        "examples/sample-lifesciences.md": "sha256:4c93b76763edfb88aeb3d7bbf3a2568b0248f56ab11ec622a88f7643ea9339fc",
+        "examples/sample.md": "sha256:4f8a01cb7d125103110e5c29b875ec0d462b43afcc6546b020e88af9df3d25ac",
+        "template.md": "sha256:c6d64160b50932ab7d0dfee937eed9a9cfc0d2ac8ff23ea39c95da9b270ad912"
+      },
+      "layout": "directory"
+    },
+    "eol-checklist": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/eol-checklist",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:06.000734-05:00",
+      "subdir": ".agents/skills/eol-checklist",
+      "file_hashes": {
+        "SKILL.md": "sha256:bbbadd3d00456f91b68ecb77f2127af4a07ca0dcc9aa58e97c0a7b63a136346b",
+        "examples/sample-industrial.md": "sha256:017ac6fe684c1078d8d44704d2b4df4070276ad3ca9bfbb3e0449264a14d6d19",
+        "examples/sample.md": "sha256:e56dc8f068360a5c95b1d8c185ec5d7fd07f6414352dd7b25f5b9f8772fd0d8c",
+        "template.md": "sha256:7515734e772f0dacc173d0f5d9541a8315515be5a77a97fc74dd3b593c97fb78"
+      },
+      "layout": "directory"
+    },
+    "eol-internal-enablement": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/eol-internal-enablement",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:06.062592-05:00",
+      "subdir": ".agents/skills/eol-internal-enablement",
+      "file_hashes": {
+        "SKILL.md": "sha256:363917ccf92c20f2378f1fed0affeee752e37c066c5a2f7541ed8948b23ed51d",
+        "examples/sample-industrial.md": "sha256:ea6820fe8dab7535a2024647f6f0727955f665012e21300c930d16629c70766d",
+        "examples/sample.md": "sha256:e748c29d1084b74ef0f9ee0ec365b03bd35924771b664ab16448f9e92554f739",
+        "template.md": "sha256:6e5c5e859ca7b718d1c6689631a568bdfa770a0bbf62b8a302e2ea9b67c56165"
+      },
+      "layout": "directory"
+    },
+    "eol-message": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/eol-message",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:06.11926-05:00",
+      "subdir": ".agents/skills/eol-message",
+      "file_hashes": {
+        "SKILL.md": "sha256:779c5b27efd58a716354994b9155d8f3f3961c4c31d3dce3412af0e00d2df825",
+        "examples/sample-industrial.md": "sha256:c43340ed8c95357d870edeebc7808384ad0848a4613325475cf82909c3d150c2",
+        "examples/sample.md": "sha256:dce438e05632bae5042168631b72e7516d1a52e972210daf5346375a05806d6a",
+        "template.md": "sha256:c3f4e9d124c3dcedf40fa5fa01190b8ec27c2b5da48cc226e341f39defa75e0e"
+      },
+      "layout": "directory"
+    },
+    "eol-process": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/eol-process",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:06.178896-05:00",
+      "subdir": ".agents/skills/eol-process",
+      "file_hashes": {
+        "SKILL.md": "sha256:f1df7114207b045171c399f37957317baf2dbc3ac6add8662b94926869f9ff12",
+        "examples/sample-industrial.md": "sha256:98bf97950660406ed5014d23468d6c74da886d8fbf8877320c0218943611ac6c",
+        "examples/sample.md": "sha256:9eb7eeed88838853102649c5953b2767147e50c41b8f6ff974797ef84e963d28",
+        "template.md": "sha256:873e837932e640681ce583609217d18168dc066c01159a0b772108be778e8e67"
+      },
+      "layout": "directory"
+    },
+    "eol-readiness-advisor": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/eol-readiness-advisor",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:06.219687-05:00",
+      "subdir": ".agents/skills/eol-readiness-advisor",
+      "file_hashes": {
+        "SKILL.md": "sha256:0e738cd516e828a43928850499240f9b206a48da85f383ab42c77249d4bc1e62"
+      },
+      "layout": "directory"
+    },
+    "eol-stakeholder-sequence": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/eol-stakeholder-sequence",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:06.275752-05:00",
+      "subdir": ".agents/skills/eol-stakeholder-sequence",
+      "file_hashes": {
+        "SKILL.md": "sha256:420203a2aaaa77ce9d913927d5a539dfb85236d3998e8bd6365f27e5338fde1f",
+        "examples/sample-industrial.md": "sha256:bc324e76a6dfcb776fed528772e5afc1b476c3a1567a459f3ed055c90f55898c",
+        "examples/sample.md": "sha256:182259cc4a1b54574c3b04ab607f5e00f55e45a9b31eb709024f32d53c052894",
+        "template.md": "sha256:e753084a0c58a9c8cdf715039462df2d189fda5a1c0ac0856c42ad1c36366096"
+      },
+      "layout": "directory"
+    },
+    "epic-breakdown-advisor": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/epic-breakdown-advisor",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:06.321257-05:00",
+      "subdir": ".agents/skills/epic-breakdown-advisor",
+      "file_hashes": {
+        "SKILL.md": "sha256:244052238d2a0616fe7323610fde2f30b5749c43110d236c497c9d6e673a6dbe"
+      },
+      "layout": "directory"
+    },
+    "epic-hypothesis": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/epic-hypothesis",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:06.366918-05:00",
+      "subdir": ".agents/skills/epic-hypothesis",
+      "file_hashes": {
+        "SKILL.md": "sha256:745140f00f5cf8822f85e04be42ffa53ff6c703c07ce897e48170cc5c2c4c552",
+        "examples/sample-industrial.md": "sha256:4d49f8b40f4e9bd27132722f1223d12fcb578b04792cd5f1cf9cf980f7b9716d",
+        "examples/sample.md": "sha256:2947b7afe165ee595e0793131261008932483815dd40d0e82072681d1a74e264",
+        "template.md": "sha256:4d604325f3bffa3d7c9af479903c7af4a9920bef4278305d83bfd5f677889f75"
+      },
+      "layout": "directory"
+    },
+    "executive-onboarding-playbook": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/executive-onboarding-playbook",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:06.4197-05:00",
+      "subdir": ".agents/skills/executive-onboarding-playbook",
+      "file_hashes": {
+        "SKILL.md": "sha256:7891995ad4fececa609f9a85520093d00dc29a521045e1942cbe9213dc55ea17",
+        "examples/sample-lifesciences.md": "sha256:e69ad369d070480ab8e6e7247a0493c1e566919ba315575e4ef5e97ab260553c",
+        "examples/sample.md": "sha256:b435608e5ee516eb8d3143c3f8e18a16cbfbcdae0b67b7570d6f19a7ffa80c57",
+        "template.md": "sha256:d839003d8a444cf816e6414a683c14a4f7a29aa98ce3b974ec7967dc5df6a6cb"
+      },
+      "layout": "directory"
+    },
+    "feature-investment-advisor": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/feature-investment-advisor",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:06.471998-05:00",
+      "subdir": ".agents/skills/feature-investment-advisor",
+      "file_hashes": {
+        "SKILL.md": "sha256:cf1092da6ed3c1c587572254ee184b151b70ccb5cd0731bf5487d2621abdc0c2",
+        "examples/conversation-flow.md": "sha256:c6d0e21a77b2662cc62abcb29b8ab9db92c4be7ea23a8bfb0f6774dc9d2dd1bb"
+      },
+      "layout": "directory"
+    },
+    "finance-based-pricing-advisor": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/finance-based-pricing-advisor",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:06.513038-05:00",
+      "subdir": ".agents/skills/finance-based-pricing-advisor",
+      "file_hashes": {
+        "SKILL.md": "sha256:36388f2782377d7448d1ec8ada445e2a4a7e385f1e9b82c065143aacc07fb519"
+      },
+      "layout": "directory"
+    },
+    "finance-metrics-quickref": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/finance-metrics-quickref",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:06.55444-05:00",
+      "subdir": ".agents/skills/finance-metrics-quickref",
+      "file_hashes": {
+        "SKILL.md": "sha256:cc6289876c7d1e098bf7bf7a4795041e144dc3506e6657e12ced75974ba3161b",
+        "template.md": "sha256:fd1541613bacae0a4cd8a8d98dff927e81bfc315274d522404f9df372725587d"
+      },
+      "layout": "directory"
+    },
+    "incoming-request-advisor": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/incoming-request-advisor",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:06.595961-05:00",
+      "subdir": ".agents/skills/incoming-request-advisor",
+      "file_hashes": {
+        "SKILL.md": "sha256:4981a6a6a11e619a19580199c90f448946205a6c27a15e12d11b0d0f79decd77",
+        "examples/conversation-flow.md": "sha256:2a6c5ab4baad7af05129d3c0b0c7b732f187f73b7d9c58c2b2ca18d009a84d1e",
+        "template.md": "sha256:dc5b38dab8e6880a3502092f8d7406db3e8c04bc25e5e6b3fffe324cbb8a5ab1"
+      },
+      "layout": "directory"
+    },
+    "intel-discipline-advisor": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/intel-discipline-advisor",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:06.642543-05:00",
+      "subdir": ".agents/skills/intel-discipline-advisor",
+      "file_hashes": {
+        "SKILL.md": "sha256:73db5cb8bd0dd2dc9e77bdcca671de5b1979e1fa815d806e1e629bfe2725dc3a",
+        "examples/conversation-flow-industrial.md": "sha256:f594f3a1c83397f7337eb9ee5be37278c371a7043176f65848a0c527136ce122",
+        "examples/conversation-flow.md": "sha256:8d6a02c3a183d5505f0f88b1b1517378d5c311c4bc63a1ff1c20a279498fb442",
+        "template.md": "sha256:0bf7d7fe8b4eb8fa5b948df809e7bbd5cc989feb24918aa3df9b311b2b372e6b"
+      },
+      "layout": "directory"
+    },
+    "intelligence-collection-disciplines": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/intelligence-collection-disciplines",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:06.701619-05:00",
+      "subdir": ".agents/skills/intelligence-collection-disciplines",
+      "file_hashes": {
+        "SKILL.md": "sha256:bc247b338e4a6c3b02915323055dd1c404c7704c82e564c14e481718b3f59c5e",
+        "examples/sample-industrial.md": "sha256:67bbfbada09cbf5afd4dc9121e5c77bf524e0d6682d1592bb5a81ef9619ec128",
+        "examples/sample.md": "sha256:5b0b00ca48d3028f4bf36c8d9d851221350f38171f74a0941bf3edd77453d604",
+        "template.md": "sha256:2736bbb08a99c130e60015b9da5f433619b7d1f0434557ffbd141057ec94c483"
+      },
+      "layout": "directory"
+    },
+    "jobs-to-be-done": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/jobs-to-be-done",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:06.75116-05:00",
+      "subdir": ".agents/skills/jobs-to-be-done",
+      "file_hashes": {
+        "SKILL.md": "sha256:8677f17e76c98d8afbaabcf20e888c119d5ff073c6329a6d3d4c8c6fa78b7a86",
+        "examples/sample-industrial.md": "sha256:64957624e99a43da6c283036d97cfa7a1eb06d60929d9632f2e3fa499df23a78",
+        "examples/sample.md": "sha256:a199d2ec13f714ef42cc7cacaba73475b3e79ab0a0cdb1af5f7c76fc384b8efa",
+        "template.md": "sha256:90acd8468f50659f2b8464e83c7b857272dc3fbf0840a96583e63a77f1becf86"
+      },
+      "layout": "directory"
+    },
+    "launch-metrics": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/launch-metrics",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:06.807507-05:00",
+      "subdir": ".agents/skills/launch-metrics",
+      "file_hashes": {
+        "SKILL.md": "sha256:359b01bfc40e728169db6078fdfccb480cdbe96739eff3af7a9d2ac78e9f6046",
+        "examples/sample-industrial.md": "sha256:804988d242811c87f4ef95941f195337bf2812c2ee4260dcf661fb2f7fdfd5eb",
+        "examples/sample.md": "sha256:94f7002265a0e72b25ef74d4d1df5211fde6826278b8561219bb58a7d74639b0",
+        "template.md": "sha256:e9698dc5254f91d77e1052d332452fd1ffe0b9ca58e0d22f35cbd922fc2f6fc5"
+      },
+      "layout": "directory"
+    },
+    "launch-plan": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/launch-plan",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:06.862215-05:00",
+      "subdir": ".agents/skills/launch-plan",
+      "file_hashes": {
+        "SKILL.md": "sha256:89430c66963a6b9948c8fa949baf55462b861b15431a2f532aee16ffe5cfb7bc",
+        "examples/sample-industrial.md": "sha256:bc83af768b2d32b2d558206cbacd3db0a296f1f3fbe8cfc5185c5d9aee1906c5",
+        "examples/sample.md": "sha256:8d28074680a5dc12ab7a36be57ca6d812085e162620f97f881e7b82b02dd3fbf",
+        "template.md": "sha256:4ae4a78fe268b6b335633cbe742722ebe723d55c9fe8801ef7b7dcc076e16ca0"
+      },
+      "layout": "directory"
+    },
+    "lean-ux-canvas": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/lean-ux-canvas",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:06.910696-05:00",
+      "subdir": ".agents/skills/lean-ux-canvas",
+      "file_hashes": {
+        "SKILL.md": "sha256:dd7c6d70853c921e8afe93edd0f3899d521a9f6b47d883612aa0796e728503bc",
+        "examples/sample.md": "sha256:82b03b6a4bdcd37e1d81f6533ad9c65dd9544ff135b4c4b78f54b979e27a92e9",
+        "template.md": "sha256:62e69f52796325e312aad8aa775e2b5773062254acc32e71bd1d382543b1728e"
+      },
+      "layout": "directory"
+    },
+    "lifecycle-play-advisor": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/lifecycle-play-advisor",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:06.949725-05:00",
+      "subdir": ".agents/skills/lifecycle-play-advisor",
+      "file_hashes": {
+        "SKILL.md": "sha256:e003fe3deb70b09ac41dc3a829325c415c56647b891a8180ae829dbd87953f3b"
+      },
+      "layout": "directory"
+    },
+    "market-landscape-scan": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/market-landscape-scan",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:07.004132-05:00",
+      "subdir": ".agents/skills/market-landscape-scan",
+      "file_hashes": {
+        "SKILL.md": "sha256:aa1f7c745c9c17260315f148a55766bab4c949beb061106c4abf6d1d2945a689",
+        "examples/sample-industrial.md": "sha256:93caee93a251fcd0d598d6a85d72d14579652cd847952ce28dfbee1875aefa9e",
+        "examples/sample.md": "sha256:3c10547335fe93cc9d3cc12b8ec1efef2eab1129ae50bf942e296dfcf22518d1",
+        "template.md": "sha256:df58c0575a43e0eae761a137c96818a67d6ec274790e9e821d213ac68d702bb9"
+      },
+      "layout": "directory"
+    },
+    "message-house": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/message-house",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:07.050295-05:00",
+      "subdir": ".agents/skills/message-house",
+      "file_hashes": {
+        "SKILL.md": "sha256:4b4a2e7ef5dc25fd2ad1c3e1255598cda23b142e3faaa9301263a93f04ab8fd6",
+        "examples/sample-industrial.md": "sha256:a8c8b367c307d3c8cee6331ab7b350e749695d84131cd7779bc92963f7064293",
+        "examples/sample.md": "sha256:8b84a095e427d56f36a76d3117e97717fce3451f7ceda5c942da129ea8e861a3",
+        "template.md": "sha256:147cae72e0fcc8621e4ce1ff4b795aef86ffe996adb6d0ccfd041cc1436be9ce"
+      },
+      "layout": "directory"
+    },
+    "opportunity-solution-tree": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/opportunity-solution-tree",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:07.095936-05:00",
+      "subdir": ".agents/skills/opportunity-solution-tree",
+      "file_hashes": {
+        "SKILL.md": "sha256:2c63ecd4e04fdad4a9d21c862466f6dd6606cd990ea5f3981ec7cff2d2a1be4d",
+        "examples/sample.md": "sha256:c7020533da8f7cd07c2504f211977a770c2d08bbf5bd7fc0b70afb92c1460a1c",
+        "template.md": "sha256:e5aa8f58c99b4287f210db4a0466ddfc92da1b50b18785b538b6e0ded4eca8db"
+      },
+      "layout": "directory"
+    },
+    "organic-growth-advisor": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/organic-growth-advisor",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:07.157871-05:00",
+      "subdir": ".agents/skills/organic-growth-advisor",
+      "file_hashes": {
+        "SKILL.md": "sha256:9931cc71021792185fd15e1e8635e909a9ef715181ea20d15b425bc02c12191a",
+        "examples/sample.md": "sha256:a300396cd9b42344107d3336039f0a35daa928e11c00036947eb18bdf448078b",
+        "template.md": "sha256:b7094db5352f6fd828fbc11d04ee783de2dece486372f90501a4fe8886fda944"
+      },
+      "layout": "directory"
+    },
+    "pestel-analysis": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/pestel-analysis",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:07.20759-05:00",
+      "subdir": ".agents/skills/pestel-analysis",
+      "file_hashes": {
+        "SKILL.md": "sha256:78b9aea0238e7ef47cbd3b4c8775da7e193da0784fe10d1a304fcb0b37255492",
+        "examples/sample-lifesciences.md": "sha256:ac104d768f521a5d22a222a6d7741ef332b3b0c14ae4616b7f88cac4d1f4b7e1",
+        "examples/sample.md": "sha256:76c6915a374cfca69dcd2460c70e90b2c77e92abc64a62101e17b8af9cba5787",
+        "template.md": "sha256:f370a152048bc29d5c6cf9a0c5aa26102e63628897c42aa75dab76b8f13fa47c"
+      },
+      "layout": "directory"
+    },
+    "pestel-delta-monitor": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/pestel-delta-monitor",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:07.254285-05:00",
+      "subdir": ".agents/skills/pestel-delta-monitor",
+      "file_hashes": {
+        "SKILL.md": "sha256:71e5fc801ab179b78df319d6b02b8a51787b7e8579212d9312f9c0aed835e926",
+        "examples/sample-industrial.md": "sha256:318e8cd9c280f65d01016648f8bcc2e948218fbc6ee1acc9eff18fb44bd9bf20",
+        "examples/sample.md": "sha256:a3d4eeb716c2be61a653c677926a858da1bb3c9e1aea31707ae83477d470b68d",
+        "template.md": "sha256:49096c0bd28045226f9ed3fbf7eb54703fb483390734f628fc9275848cfdeae5"
+      },
+      "layout": "directory"
+    },
+    "pm-role-charter": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/pm-role-charter",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:07.29527-05:00",
+      "subdir": ".agents/skills/pm-role-charter",
+      "file_hashes": {
+        "SKILL.md": "sha256:300628ff59a5fb4ef5ecfa635a1780415759435b4a8500e23b3c7d80b789324d",
+        "examples/sample-industrial.md": "sha256:db2d62cc4e68f2eb34974d087b9cfe405f69f6c6ab788589aad2898857e14971",
+        "examples/sample.md": "sha256:b976e118d3a1cd04290171b77f394706491cc39bb8b5d9a9c4ff4d5e7c7f99e1",
+        "template.md": "sha256:3bdd4a901c598e79479f050b5fac682832fe8b9cf91b3f264de4cb7c3f2bc066"
+      },
+      "layout": "directory"
+    },
+    "pm-skill-creator": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/pm-skill-creator",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:07.335406-05:00",
+      "subdir": ".agents/skills/pm-skill-creator",
+      "file_hashes": {
+        "SKILL.md": "sha256:2e364e2d4f3bc26a21e44cef0caf4ab45f2bfe91bf524f6a833d2860d69db877"
+      },
+      "layout": "directory"
+    },
+    "pm-skills-navigator": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/pm-skills-navigator",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:07.380829-05:00",
+      "subdir": ".agents/skills/pm-skills-navigator",
+      "file_hashes": {
+        "SKILL.md": "sha256:1780fa42796e1c7c12c242af4dede8f9f81163dfe6f1d4fbc81a88d304e5ed86"
+      },
+      "layout": "directory"
+    },
+    "pol-probe": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/pol-probe",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:07.421861-05:00",
+      "subdir": ".agents/skills/pol-probe",
+      "file_hashes": {
+        "SKILL.md": "sha256:1f651d2e2534071f3d85ea4120b5dfa404b831c6ab83a44dbbf09c181f997493",
+        "examples/sample-industrial.md": "sha256:61ff5882b4294b20307210acdf1c0155c02bc279313bc610b1f7cd3d7eb19428",
+        "examples/sample.md": "sha256:5b8e01b546fff34b0fb66e93d133ad6ca319360bd7c167584570731815864045",
+        "template.md": "sha256:375600227542f23b6efb5c7c181ef2280e71225d64afe6df5aff666d3f8080f3"
+      },
+      "layout": "directory"
+    },
+    "pol-probe-advisor": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/pol-probe-advisor",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:07.461476-05:00",
+      "subdir": ".agents/skills/pol-probe-advisor",
+      "file_hashes": {
+        "SKILL.md": "sha256:b7996a157c37c5c071236da4dba76e0f740cbb2cd9be71e264256dc593fae680"
+      },
+      "layout": "directory"
+    },
+    "porters-five-forces": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/porters-five-forces",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:07.509938-05:00",
+      "subdir": ".agents/skills/porters-five-forces",
+      "file_hashes": {
+        "SKILL.md": "sha256:eb24ecb628f42993bde6d0d19b6f6df4a76de11f54bc67e86952d6244715d725",
+        "examples/sample-industrial.md": "sha256:14a939965e6a0e6320021fcb9b10c77801d8e2595c7aa8967748fdd58f68c64a",
+        "examples/sample.md": "sha256:a40a9a1c26f5ecff1f89a17ea124ab460c1ac622a9bcc9adb8acd7a3834ae98a",
+        "template.md": "sha256:52d6a7694c5f4bb70f051b1243a03b154d644dc0513eda7515d9297173e98f7d"
+      },
+      "layout": "directory"
+    },
+    "positioning-statement": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/positioning-statement",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:07.549711-05:00",
+      "subdir": ".agents/skills/positioning-statement",
+      "file_hashes": {
+        "SKILL.md": "sha256:44d46a65fa95871cf978f6863650c95be92f135f635f0197866344087b374909",
+        "examples/sample-industrial.md": "sha256:e2ebb31cb31e6e4a1ee87bfb55da89a9755d847459eddbb29319d540fe344e7c",
+        "examples/sample.md": "sha256:d87030da59a45a4d7ba7a0d1396ff762477eea2b223cfb803fdd39e8d5f7a286",
+        "template.md": "sha256:a224cec86d3bfbc145497f4cfd763bfa236662417d5f655da2900262941334a9"
+      },
+      "layout": "directory"
+    },
+    "positioning-workshop": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/positioning-workshop",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:07.592552-05:00",
+      "subdir": ".agents/skills/positioning-workshop",
+      "file_hashes": {
+        "SKILL.md": "sha256:0749a3de3fa7116a1ab70df87d52a0d4dd5d2dcf85135b75f72cc07e655f4493"
+      },
+      "layout": "directory"
+    },
+    "prd-development": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/prd-development",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:07.682099-05:00",
+      "subdir": ".agents/skills/prd-development",
+      "file_hashes": {
+        "SKILL.md": "sha256:b1cded8baeddf7557fe1b9b31f68e218ed95a2479e2f1046468487f68fdfafad",
+        "examples/sample-industrial.md": "sha256:968a1732b7954fa3af71d8571ecc882ccfc09a3e0e195695eb70715e5e9ebbcd",
+        "examples/sample.md": "sha256:4063d1b48ddf21a1db3cc2ac70759ed4c5fe80b41a35c594061d031b341788f9",
+        "template.md": "sha256:d1e893d83bba14faaf55237dc96adf85035ae82c306584275fd794af9080311e"
+      },
+      "layout": "directory"
+    },
+    "press-release": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/press-release",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:07.725546-05:00",
+      "subdir": ".agents/skills/press-release",
+      "file_hashes": {
+        "SKILL.md": "sha256:1c972b1f2794b64b456892692385a67c30a645a37a03d0df07dacad923186f0a",
+        "examples/sample-industrial.md": "sha256:e49beb5f2ac7414aa9084cb694aad26471a7162d6f12714d0b60703ab5921754",
+        "examples/sample.md": "sha256:c72993931984fd734f4ae7e0769cd246d87a9100cea2e2506d4f285e4cda7b84",
+        "template.md": "sha256:45e4a33c568ed600e3c1cdb6e791dd2c2d46ffab506e00e362174ac1135653de"
+      },
+      "layout": "directory"
+    },
+    "pricing-packaging-tracker": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/pricing-packaging-tracker",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:07.768524-05:00",
+      "subdir": ".agents/skills/pricing-packaging-tracker",
+      "file_hashes": {
+        "SKILL.md": "sha256:9d8b32f578645d64d51cd7a1774f0131b173c301c55477ed5fea1b186e2d51ff",
+        "examples/sample-industrial.md": "sha256:4301f95dea091ffb1f0e72772de603357b15c9723aca6253db84e2b77c738c56",
+        "examples/sample.md": "sha256:b4f2a714801facb6a1560787f6461d13109932f3d64413d6010e158f5305a634",
+        "template.md": "sha256:34655be53295e145f170fe829fc3debcfb7c9fd0af0b08223a285091cfeeb14b"
+      },
+      "layout": "directory"
+    },
+    "prioritization-advisor": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/prioritization-advisor",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:07.805369-05:00",
+      "subdir": ".agents/skills/prioritization-advisor",
+      "file_hashes": {
+        "SKILL.md": "sha256:8c1f7698a39dd5f3a888d84b05bcb703657cf1ee6f169fa89d61ef87393acd70"
+      },
+      "layout": "directory"
+    },
+    "problem-framing-canvas": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/problem-framing-canvas",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:07.847366-05:00",
+      "subdir": ".agents/skills/problem-framing-canvas",
+      "file_hashes": {
+        "SKILL.md": "sha256:51a5a716790dd3c3a0e54934717df0737b277aa47ad2a22c33ca2ab490880d9c",
+        "examples/sample.md": "sha256:f12390472e1bb1d47c6824a6b3fbf8c013b4976f84b8d7930775021a928552b6",
+        "template.md": "sha256:eef1154f044425d67daebccfcbc8dc99db2fbdbe13922e97411262626255a78e"
+      },
+      "layout": "directory"
+    },
+    "problem-statement": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/problem-statement",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:07.887593-05:00",
+      "subdir": ".agents/skills/problem-statement",
+      "file_hashes": {
+        "SKILL.md": "sha256:bd55dc2c0c1cca2c1d0bf4da874667d5e256700759aa2f18b72835314cbe9ec1",
+        "examples/sample-industrial.md": "sha256:af04b48704ec802ab279fe3eb98699e8f9f0e295a9248c1ee30179aa3c730c9d",
+        "examples/sample.md": "sha256:feab5f4f3991e9285c4559967f5abae716301eadfe0dc3d7010faf209dd84023",
+        "template.md": "sha256:3f4098017da4f8ecbb1959bfc50dafb0d247d70b15fddc2e241fdabc4c5d47a6"
+      },
+      "layout": "directory"
+    },
+    "product-lifecycle-plays": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/product-lifecycle-plays",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:07.945827-05:00",
+      "subdir": ".agents/skills/product-lifecycle-plays",
+      "file_hashes": {
+        "SKILL.md": "sha256:f917b60fa143cde875092129f54e4307c4dc7fef7b9260fa5f377a15f63cb6fc",
+        "examples/sample-industrial.md": "sha256:bb9533e54bf2584a24b9b8f29102cdab33ffa1263fc528595057e59cd6b6924e",
+        "examples/sample.md": "sha256:23919bb2a70a1ff79f490129828f6b66ff91706fd5840f03a73e20fbe351e030",
+        "template.md": "sha256:df3c67ecd88e38e72c9119eaf5e04a58083855c3b608e1e05d4d91f2add0b2d9"
+      },
+      "layout": "directory"
+    },
+    "product-sense-interview-answer": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/product-sense-interview-answer",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:07.99305-05:00",
+      "subdir": ".agents/skills/product-sense-interview-answer",
+      "file_hashes": {
+        "SKILL.md": "sha256:2171f3fe92120e5830432417245082c297444c03a1b86a2fd0feb4289e99d86b",
+        "examples/diagnose-metric-drop.md": "sha256:a161df3790361317dc1f40856c6a6cbf3e498674574e3722c239d6f466213629",
+        "examples/improve-youtube.md": "sha256:9f6f766857beda329e504864b6633661348d037a54710fc6a5ae08d680262e53",
+        "template.md": "sha256:04d0ecaa577cb9f9676a1c925323d6604919e3b62bb94afb61d47996bfed1592"
+      },
+      "layout": "directory"
+    },
+    "product-strategy-session": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/product-strategy-session",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:08.041849-05:00",
+      "subdir": ".agents/skills/product-strategy-session",
+      "file_hashes": {
+        "SKILL.md": "sha256:11988d60a6dceebef445ea7dbd3176c41be9c55eb113293d0d7f213184f7f8dc",
+        "examples/sample-lifesciences.md": "sha256:3ab91d3f8cf09542cb4087afcf17542894cf20023fce9f66de43fd58c04148ee",
+        "examples/sample.md": "sha256:67c7ef4e28a416776022a1d34afa2cc446470bec54653a61fece4adb9e9b5d4f",
+        "template.md": "sha256:4eeaa60ec253dd7d2def4994fb8625311f2289b38153b321862bc86e3759e5bb"
+      },
+      "layout": "directory"
+    },
+    "proto-persona": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/proto-persona",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:08.093133-05:00",
+      "subdir": ".agents/skills/proto-persona",
+      "file_hashes": {
+        "SKILL.md": "sha256:0fbc24f3c1086f1d22a7698ede31020ee9247129afb42f973f30f78eb5d2cea8",
+        "examples/sample-industrial.md": "sha256:8e774c8fe999d4a454a9ea4a9031ccc3cb6f21626e396779ece48ca6067bb828",
+        "examples/sample.md": "sha256:d4156fecced8ace345fefdbc67005a58549c558d39953ac9fc5d79179cfe5ac8",
+        "template.md": "sha256:6c16bd29d67ba2bf428abacd9e7bbabc6e8d14cad4559e894ada19e3df4f5b25"
+      },
+      "layout": "directory"
+    },
+    "recommendation-canvas": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/recommendation-canvas",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:08.145774-05:00",
+      "subdir": ".agents/skills/recommendation-canvas",
+      "file_hashes": {
+        "SKILL.md": "sha256:bc06e2a209e2b4e8eda7183cd94c8bc1d041db142a29a21a1f5999867d06cd8b",
+        "examples/sample-lifesciences.md": "sha256:71b136f52c37e20f5eba1709e8d4ec3d12067ab81a892db3c707edf42d309cc6",
+        "examples/sample.md": "sha256:9b8537d9c75c910506ab866f955975f42a71631e1f3f30b792617bab5d8bf0e0",
+        "template.md": "sha256:3579d9183e3159c5bd5237625d8bef73e34de156472f27cb1f51664d99c2f35a"
+      },
+      "layout": "directory"
+    },
+    "release-readiness": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/release-readiness",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:08.188798-05:00",
+      "subdir": ".agents/skills/release-readiness",
+      "file_hashes": {
+        "SKILL.md": "sha256:ddbcd296bb2619c5ef5f44337049f1f58cd096f1a82198c586c8118ae11b9c7c",
+        "examples/sample-industrial.md": "sha256:0d3a0c54beaa3ee578786378fe3d3adb558ed6bfce2413148454f9fcd30b2e9e",
+        "examples/sample.md": "sha256:4c55db418817f9ad4d5a85d4a66461ace5bb0ae6a624b04aa0df0cd59f9c4340",
+        "template.md": "sha256:20ba088511eb563644b660ce9bc683c1fbec1d3101b338cc5faa89bafe3d8430"
+      },
+      "layout": "directory"
+    },
+    "research-synthesis": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/research-synthesis",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:08.237245-05:00",
+      "subdir": ".agents/skills/research-synthesis",
+      "file_hashes": {
+        "SKILL.md": "sha256:03e9bc97994a11456c6a8d99684f0572e6651adccd00b89b16a8dad06bc1984c",
+        "examples/sample-industrial.md": "sha256:71d9dcade315b351e9699a1c0d5912379bd21cda583bb3f140fe1f153f9952f8",
+        "examples/sample.md": "sha256:f2d651543af069ff2da882270797b951f6e1df7c59791bd2ebe2ea10281c1d30",
+        "template.md": "sha256:523dc830886290a7561cfc8112e6100eaf420019756c1a2a4959286f09afb215"
+      },
+      "layout": "directory"
+    },
+    "retention-diagnostic-advisor": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/retention-diagnostic-advisor",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:08.271976-05:00",
+      "subdir": ".agents/skills/retention-diagnostic-advisor",
+      "file_hashes": {
+        "SKILL.md": "sha256:7eacb2de24dbe991e828c50426b61ed0d18dfc7e496645a8e9c448444e96d9d9"
+      },
+      "layout": "directory"
+    },
+    "roadmap-planning": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/roadmap-planning",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:08.320226-05:00",
+      "subdir": ".agents/skills/roadmap-planning",
+      "file_hashes": {
+        "SKILL.md": "sha256:a47a32e1012e7c223916bb5ed54541c873405f976b90fd4f5a991ac1ab72b198",
+        "examples/sample-industrial.md": "sha256:3c4b57f8a7a6e6a908abf090cb3461dde41e42ff8fc02decaf028c1519d5fc56",
+        "examples/sample.md": "sha256:2ed573c99d67b6a7ce4819cea5255207a283701c2214ce4de8d1dfcdb3cb5a6b",
+        "template.md": "sha256:12f5121aacf8320cfa7af73c264ebc3b9ddc73637b26e1eb8115dcf53e1359ad"
+      },
+      "layout": "directory"
+    },
+    "saas-economics-efficiency-metrics": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/saas-economics-efficiency-metrics",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:08.387996-05:00",
+      "subdir": ".agents/skills/saas-economics-efficiency-metrics",
+      "file_hashes": {
+        "SKILL.md": "sha256:0e6d093d140ea56e0bf733b671d7a22415c67f8a2b0dcde8a3f129587be8660e",
+        "examples/cash-trap.md": "sha256:acc3f0b9938d998577854008772524b1c166b495c4eae714bbb581828bf6046c",
+        "examples/healthy-unit-economics.md": "sha256:b792662d5b03d5eed44e14276e803f57cbbd86cc27cf7ac660c13cc07c4ca826",
+        "template.md": "sha256:68b5b896ee7bc8e702032ea09c4d31475115ccbb3b814e266e1822024010e453"
+      },
+      "layout": "directory"
+    },
+    "saas-revenue-growth-metrics": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/saas-revenue-growth-metrics",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:08.445042-05:00",
+      "subdir": ".agents/skills/saas-revenue-growth-metrics",
+      "file_hashes": {
+        "SKILL.md": "sha256:db11f14d62c3740c29cfa9a18e90f1bb282433413b9f1938ac8638226f61bb70",
+        "examples/healthy-saas.md": "sha256:d8913c3a9eff73e14afd3c92575915fb39bbafd92ccbcf2dd50b6ada89996565",
+        "examples/warning-signs.md": "sha256:ea5b04ea17df95939c2969c3b6ffb519b9ebc68334b8dc32073525a82fe8642d",
+        "template.md": "sha256:e0449a6708775cfd783f415f8c2331503041e6b8d7d43954ad5fb71840939971"
+      },
+      "layout": "directory"
+    },
+    "sales-value-narrative": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/sales-value-narrative",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:08.490531-05:00",
+      "subdir": ".agents/skills/sales-value-narrative",
+      "file_hashes": {
+        "SKILL.md": "sha256:24e9c012ed6647f2979109c0ba7e3240ab6528ac1f7187277f8252cf36fc05d8",
+        "examples/sample-industrial.md": "sha256:77b12383d2a803c50a9b011b527cac398a7a88a4296555057b9ce22db4e3a1bc",
+        "examples/sample.md": "sha256:bd76906a7d4b9155ab5564e9658a641a2f3c1c9d2172043e6a0ceace77b79318",
+        "template.md": "sha256:c2f885a7eb1007eda165b6f28fd0b4146eb9f582c6306f9920ea7e29ee5debee"
+      },
+      "layout": "directory"
+    },
+    "skill-authoring-workflow": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/skill-authoring-workflow",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:08.533732-05:00",
+      "subdir": ".agents/skills/skill-authoring-workflow",
+      "file_hashes": {
+        "SKILL.md": "sha256:64688c6e54ea792e64e00c42674e412966703237e74f92855f41dcbe961fbe36",
+        "examples/sample.md": "sha256:2b141a2d1f153dce763782acc960bd30a6b8cc8b5ff6eef29cfe34671be2b95c",
+        "template.md": "sha256:65a2e18a29796caa1a23023ce5daeb2a3003b9c76b7d45ebdb9aa5ea16f3aed3"
+      },
+      "layout": "directory"
+    },
+    "sprint-planning": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/sprint-planning",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:08.574237-05:00",
+      "subdir": ".agents/skills/sprint-planning",
+      "file_hashes": {
+        "SKILL.md": "sha256:bbf76c2ab5e42088a7ac055b64d25233d7d62c2bdfd810053b9df24c92f52107",
+        "examples/sample-industrial.md": "sha256:218a28caa77a4d4f1c20a4736a3cef2ba80b37b25fe728c310b84015a9955f5f",
+        "examples/sample.md": "sha256:4042a3091156c42c0b39a36b8f788b2ff1675a3ac6f335d818a0f0676e462ddc",
+        "template.md": "sha256:2316dc2e1142b7fe2c2306eb8ffbf9ceebcb8093ad0af4537b273a501d19cf9f"
+      },
+      "layout": "directory"
+    },
+    "stakeholder-engagement-advisor": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/stakeholder-engagement-advisor",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:08.613751-05:00",
+      "subdir": ".agents/skills/stakeholder-engagement-advisor",
+      "file_hashes": {
+        "SKILL.md": "sha256:1546cde1f8e3ac0645e1a38d92063a2887114621ff236114f22246dc4669a8d1"
+      },
+      "layout": "directory"
+    },
+    "stakeholder-identification": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/stakeholder-identification",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:08.661027-05:00",
+      "subdir": ".agents/skills/stakeholder-identification",
+      "file_hashes": {
+        "SKILL.md": "sha256:ff19d748bce63bfa4f0115dc66defc1f8df2f4773f526d673bd7f1c53753531f",
+        "examples/sample-industrial.md": "sha256:781357ac2e59c28654e110b5bbf58cbddbe460eb9902a48e31ceb8486e191b4c",
+        "examples/sample.md": "sha256:7c6cad91be93597f4fcd7bd70f7069feadcc89dc6a9df0135f57be151c527c39",
+        "template.md": "sha256:9a312a2f082ff773bc8a8ad43570515cb4ccebfe4e61008b9d6f2669dae7c89c"
+      },
+      "layout": "directory"
+    },
+    "stakeholder-mapping": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/stakeholder-mapping",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:08.710498-05:00",
+      "subdir": ".agents/skills/stakeholder-mapping",
+      "file_hashes": {
+        "SKILL.md": "sha256:782e057eea19fc295fee346ae34045bf4cc7f61efb4761636a6ac77c6ca807d6",
+        "examples/sample-industrial.md": "sha256:ac5ab2749a5aa50c1d896f162a93872588211eb03a79222d2cb22c6630c5f1d3",
+        "examples/sample.md": "sha256:4d69abd0a625f22c7051b39825945a51eb1a723fde9327fa45a4d22bbcc34186",
+        "template.md": "sha256:a58041e26829c13f3f07f79475bfe715f5c8d20e0622e4d96d49e429b7ba6642"
+      },
+      "layout": "directory"
+    },
+    "storyboard": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/storyboard",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:08.759645-05:00",
+      "subdir": ".agents/skills/storyboard",
+      "file_hashes": {
+        "SKILL.md": "sha256:abbf0a812fb5240115316da646bf6358a5421c6062f2904b1ddd0a6b34f75796",
+        "examples/sample-industrial.md": "sha256:5502ba282dd706069604ea74c38aaf5a43d1119cb024fd6e5f9d56475c5a0935",
+        "examples/sample.md": "sha256:e8e2defd4a041199cac1d5745e12c0b440a3ee64903b5b6b10827ad6586c05b6",
+        "template.md": "sha256:68fe783aa88d009254b8077b6f8ca0be3373cb05045e53f3b53c32cf8d327650"
+      },
+      "layout": "directory"
+    },
+    "survey-design-advisor": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/survey-design-advisor",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:08.798335-05:00",
+      "subdir": ".agents/skills/survey-design-advisor",
+      "file_hashes": {
+        "SKILL.md": "sha256:05304a6fe5fb23a540762eaf2afa764274d094c32f35daedabdb7e0048299d1c"
+      },
+      "layout": "directory"
+    },
+    "swot-analysis": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/swot-analysis",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:08.845043-05:00",
+      "subdir": ".agents/skills/swot-analysis",
+      "file_hashes": {
+        "SKILL.md": "sha256:e98ebd21a9bbb091734b65e37642b92e31164a3295f086bb9c06b18181a5e099",
+        "examples/sample-industrial.md": "sha256:8cd77f5e7b742798104cdbe71099d07c813b3b0da5c85234ad37477c1161c54b",
+        "examples/sample.md": "sha256:a65f5eebdab4c8e975b637211fb27840040bea6852050ad2199795f245e3f682",
+        "template.md": "sha256:18be42bfe73f2e94e34094709f74304334804b175ba9c541c344776f7efd3a26"
+      },
+      "layout": "directory"
+    },
+    "tam-sam-som-calculator": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/tam-sam-som-calculator",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:08.89804-05:00",
+      "subdir": ".agents/skills/tam-sam-som-calculator",
+      "file_hashes": {
+        "SKILL.md": "sha256:5fc9c12d6d79e3f64c6ed16174f2534bc0b87597344c94302b5e3fd4504c6a86",
+        "examples/sample.md": "sha256:1a1dcea22fcfef28eed41b13560f76103b4bb97c1950f77546ce40f890f7b57c",
+        "scripts/market-sizing.py": "sha256:9473f635b474062cff6aff1d986277fa5e74f624620286ce831561980d9b8f6f",
+        "template.md": "sha256:667be432004ee7576d399e9e6416ab3dae5438ea21f0285632d1a7b8d2f6d6b5"
+      },
+      "layout": "directory"
+    },
+    "usage-data-investigation": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/usage-data-investigation",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:08.941803-05:00",
+      "subdir": ".agents/skills/usage-data-investigation",
+      "file_hashes": {
+        "SKILL.md": "sha256:f0d9eb5558ffbd3cd1894513f2637b750547f73f05c695ca71051f845a82571a",
+        "examples/sample-industrial.md": "sha256:2af63ca0a17bc06c928224131f7cd366b7c9b48d6489ffcf5082dff6bb39a431",
+        "examples/sample.md": "sha256:302189bf8fb9b10b22237608ed7e05912b961a0d6e37b4febb37bed98e84eff8",
+        "template.md": "sha256:a879f455c045f8b09ed44181eb0f49550bdeb0a6a569176606ab797810cd191b"
+      },
+      "layout": "directory"
+    },
+    "user-story": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/user-story",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:08.9905-05:00",
+      "subdir": ".agents/skills/user-story",
+      "file_hashes": {
+        "SKILL.md": "sha256:8c2f2a32969bee146514d9270dbb88a4368392874c21e5a2523e8168db0bd2df",
+        "examples/sample-industrial.md": "sha256:1cb37d1887c3d824264a0f3bda05bb4db1c7b672af89421710129a083fd394c7",
+        "examples/sample.md": "sha256:24d9bb16da64501e4af8f1edf909f0943b621caa57753825bc49cb3bda10ab75",
+        "scripts/user-story-template.py": "sha256:22dc0b2e070781c56e32ebb048f603c8253162f703a36aac3f9a4ad93868761b",
+        "template.md": "sha256:94bc51c990441b2dd3e4b52890993450f5d650d504d93708d337c7c596b849f0"
+      },
+      "layout": "directory"
+    },
+    "user-story-mapping": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/user-story-mapping",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:09.034724-05:00",
+      "subdir": ".agents/skills/user-story-mapping",
+      "file_hashes": {
+        "SKILL.md": "sha256:4c2b20da16594cf6a0975b188a725357e4d15f782a2fb10b6327000aed53aa8d",
+        "examples/sample-industrial.md": "sha256:137c5b3a1c76ff01dc4fbb5a045a1ee6fa642893efe0019ba6a42809b7aa0227",
+        "examples/sample.md": "sha256:d17a72919c16f96e993d68e3eb2cbfa902014ca9596417ec54b2c7a7a6e46162",
+        "template.md": "sha256:ac1f775c750218d1a209fd25d842edceb70f2e45747ebe847e8fa3250cd11d91"
+      },
+      "layout": "directory"
+    },
+    "user-story-mapping-workshop": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/user-story-mapping-workshop",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:09.077353-05:00",
+      "subdir": ".agents/skills/user-story-mapping-workshop",
+      "file_hashes": {
+        "SKILL.md": "sha256:036ccadc23b0319d6c62c8e90d949e710af6faa6a5dbf4b353054d09022f9132",
+        "template.md": "sha256:b5fdd252c8f80b355a1f988bd5e550e71ea9941f3ac82dac9226c9de265155a2"
+      },
+      "layout": "directory"
+    },
+    "user-story-splitting": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/user-story-splitting",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:09.123456-05:00",
+      "subdir": ".agents/skills/user-story-splitting",
+      "file_hashes": {
+        "SKILL.md": "sha256:794946c875c8f4835cdd7b013d4e0a8769dde053f79c1e248d4352b0ec4a3ca4",
+        "examples/sample-industrial.md": "sha256:03e2d5b8efd48948574ceb4f806a80b19712a0ec06653fe02ce005ad1960f2cd",
+        "examples/sample.md": "sha256:33566b416da262e8a6f405caca23c5997d47ea2744ba7de28223b61c15c0182f",
+        "template.md": "sha256:2bc5771a0d1c5d99f9ea2cebf29a830c0504ea90ef63f359392510171780228b"
+      },
+      "layout": "directory"
+    },
+    "voice-of-customer-miner": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/voice-of-customer-miner",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:09.170678-05:00",
+      "subdir": ".agents/skills/voice-of-customer-miner",
+      "file_hashes": {
+        "SKILL.md": "sha256:83ff730d8b73a8d5e02b9c60fa8d53cc65a603b18e4b2db5d96bb8363d0c9b31",
+        "examples/sample-industrial.md": "sha256:5e5eec751280769a49b8f603540a2a7148fdcae3c1daec6a0fa253c74e468273",
+        "examples/sample.md": "sha256:d927fcc463a1e4c995a570e1b290f64b020791460a407af043e3b1d57843f84c",
+        "template.md": "sha256:557a63a54e4630fd8d53d6839512658e2f06d0fe582d7ffd4cecbe66d23f9827"
+      },
+      "layout": "directory"
+    },
+    "workshop-facilitation": {
+      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/workshop-facilitation",
+      "type": "local-subdir",
+      "installed_at": "2026-12-01T15:35:09.235542-05:00",
+      "subdir": ".agents/skills/workshop-facilitation",
+      "file_hashes": {
+        "SKILL.md": "sha256:b7dadb6f3e1a6ae00d5748e307ed942f9a22146b707518e14171dfda0efb8295",
+        "examples/inline-input-flow.md": "sha256:843c707a30360be91dc2676d0ce608f588253159f203baaba10db67524e70bfb"
+      },
+      "layout": "directory"
+    }
+  }
+}
