@@ -12,7 +12,7 @@ transcripts on disk, and report what happened with evidence. You report;
 you do not diagnose superpowers. Whoever triages the bundle or the issue
 decides whether superpowers changes.
 
-**Core principle:** Every finding cites `path:line`. No citation, no
+**Core principle:** Every finding cites `<path>:<line>`. No citation, no
 finding. Every number comes from the transcript or from a command you ran,
 never from memory.
 
@@ -40,7 +40,7 @@ Create a todo per step. Steps 5–7 run only on their stated condition.
    `plan-adherence.md`, `repeated-work.md`, `stumbles.md`,
    `quality-evidence.md`, `request-conflicts.md`, `cost-and-time.md`.
    Split a dimension by turn range when the transcript is long. Discard
-   any returned finding without `path:line`.
+   any returned finding without `<path>:<line>`.
 4. **Report.** Fill every section of `templates/report.md` in order, write
    it to the workspace, show it, and give the path. Check what cited content
    actually proves and preserve the supporting case; a symlink alias is not a

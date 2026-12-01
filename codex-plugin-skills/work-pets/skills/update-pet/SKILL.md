@@ -26,12 +26,12 @@ Preserve the existing custom pet's stable ID throughout the workflow. This skill
 ### Sprite sheet inspection or change, with optional metadata
 
 1. Call `get_pet_download_link` with the resolved stable ID immediately before inspecting or editing the artwork, then fetch the existing sprite sheet before its URL expires.
-2. Read and follow [the shared sprite-sheet and preview contract](../../references/sprite-sheet-contract.md) using the fetched encoded sheet. For validation or preview only, inspect the existing bytes and render the requested artifacts without regenerating the artwork.
+2. Read and follow [the shared sprite-sheet and preview contract](references/work-pets/sprite-sheet-contract.md) using the fetched encoded sheet. For validation or preview only, inspect the existing bytes and render the requested artifacts without regenerating the artwork.
 3. For a requested visual repair or replacement, pass the fetched sprite sheet to `$imagegen` as a reference image so the new artwork preserves the existing pet's identity. If the sheet cannot be fetched or image generation fails, stop without mutating the pet.
 4. Save validation output and preview revisions to Library as required by the shared contract, but keep them outside the persisted pet record until the final encoded bytes have been validated and shown to the user.
 5. If the user did not request a persisted sprite-sheet change, apply any separately requested metadata through the metadata-only path, then stop. Do not call `prepare_pet_upload` or pass an `upload_session_id` to `update_pet`.
 6. Call `validate_pet_spritesheet` with `file` set to the final local sprite-sheet path, and repair every structured row/frame error until it returns `valid: true`.
-7. Read and follow [the shared upload-session contract](../../references/upload-session.md) for the final encoded sheet.
+7. Read and follow [the shared upload-session contract](references/work-pets/upload-session.md) for the final encoded sheet.
 8. Call `update_pet` with the resolved `pet_id` and an `updates` object whose `upload_session_id` is `upload.upload_session_id`. Include `name` and/or `description` in that same object only when the user requested those changes.
 
 ## Verify the update

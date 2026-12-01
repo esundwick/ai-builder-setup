@@ -9,7 +9,7 @@ Create a consistent, readable animated ChatGPT pet, show its motion, save the ar
 
 Keep every preview revision in this creation workflow until `create_pet` returns a stable pet ID. Do not load `update-pet` or call `update_pet` for a not-yet-created pet.
 
-Read and follow [the shared sprite-sheet and preview contract](../../references/sprite-sheet-contract.md) before generating, validating, repairing, or previewing artwork. It defines the exact v1/v2 layouts, Library requirements, state semantics, look-direction rules, acceptance gates, and required previews.
+Read and follow [the shared sprite-sheet and preview contract](references/work-pets/sprite-sheet-contract.md) before generating, validating, repairing, or previewing artwork. It defines the exact v1/v2 layouts, Library requirements, state semantics, look-direction rules, acceptance gates, and required previews.
 
 ## Preserve the request and prepare Library
 
@@ -159,7 +159,7 @@ Aim for a bounded run: roughly two minutes for preparation, three for the base, 
 
 ## Create and verify the pet
 
-Only after the user has seen the motion and the exact final bytes pass validation, read and follow [the shared upload-session contract](../../references/upload-session.md).
+Only after the user has seen the motion and the exact final bytes pass validation, read and follow [the shared upload-session contract](references/work-pets/upload-session.md).
 
 1. Call `prepare_pet_upload` for the exact validated bytes and verify the returned nested `upload` metadata. Follow its one supported transfer path and use the short-lived session exactly once.
 2. Call `create_pet` with `upload_session_id` set to `upload.upload_session_id`, the chosen name, and the intended concise description.
