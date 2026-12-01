@@ -504,17 +504,6 @@
       },
       "layout": "directory"
     },
-    "codex-plugin-skills/pages/skills/maintain-space": {
-      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/pages/0.1.26/skills/maintain-space",
-      "type": "local",
-      "group": "codex-plugin-skills/pages/skills",
-      "installed_at": "2026-12-01T16:40:10.275161-05:00",
-      "file_hashes": {
-        "SKILL.md": "sha256:53570e6cb8663d370dce15ed0d67208876c3b13015832c352daa759213e7378e",
-        "agents/openai.yaml": "sha256:3c7b43e378888955e9be6f02133b7522a0614f94f86d7066d72322ce2dc71325"
-      },
-      "layout": "directory"
-    },
     "codex-plugin-skills/pages/skills/manage-schedules": {
       "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/pages/0.1.26/skills/manage-schedules",
       "type": "local",
@@ -523,17 +512,6 @@
       "file_hashes": {
         "SKILL.md": "sha256:e0a464a83f15a6e896c5536cab775f667ebd0dd61eb64fe3c877a41935d64bd9",
         "agents/openai.yaml": "sha256:502b266f394596a35919f7d77948e803fecc8f0ab7044893918b87a6fa8e45f6"
-      },
-      "layout": "directory"
-    },
-    "codex-plugin-skills/pages/skills/organize-space": {
-      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/pages/0.1.26/skills/organize-space",
-      "type": "local",
-      "group": "codex-plugin-skills/pages/skills",
-      "installed_at": "2026-12-01T16:40:10.390445-05:00",
-      "file_hashes": {
-        "SKILL.md": "sha256:fe553fb15809c972ae528d64917489e958f8cbf9432629caa79fd6da6b207da4",
-        "agents/openai.yaml": "sha256:a6e28b204d44f1312cdf715a73c9dacfda8b3d742ed5a57ef926bf4a15219f8f"
       },
       "layout": "directory"
     },
@@ -625,276 +603,6 @@
       },
       "layout": "directory"
     },
-    "codex-plugin-skills/product-design/skills/audit": {
-      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/product-design/0.1.56/skills/audit",
-      "type": "local",
-      "group": "codex-plugin-skills/product-design/skills",
-      "installed_at": "2026-12-01T16:40:08.956671-05:00",
-      "file_hashes": {
-        "SKILL.md": "sha256:087f798c3fe02e91b4cca18cc0f42c358a4dc2c02ccf37a348b476fb19b64aa3",
-        "agents/openai.yaml": "sha256:ec598dcf404a2ed68a32090e281e3168917caa497e08341e3f2cb034be0a529e",
-        "references/design-audit-framework.md": "sha256:6b5643df54a2c47089fe2769886487eb6e2c828d275a0697c015aca8b146f149"
-      },
-      "layout": "directory"
-    },
-    "codex-plugin-skills/product-design/skills/design-qa": {
-      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/product-design/0.1.56/skills/design-qa",
-      "type": "local",
-      "group": "codex-plugin-skills/product-design/skills",
-      "installed_at": "2026-12-01T16:40:09.420755-05:00",
-      "file_hashes": {
-        "SKILL.md": "sha256:19303684c7c84e279f3582d784493a6f09d207d92a29e9b15b7056020bcf306e",
-        "agents/openai.yaml": "sha256:6f4843bdf9070e8051cf1f7a135b77b16aec32d680d7e2278e97c5a5a24b2dab",
-        "references/qa-rubric.md": "sha256:da1d1a830e20518588efcf12e7d7eb6fdf9d228e189066b213fc7257158d3ae0"
-      },
-      "layout": "directory"
-    },
-    "codex-plugin-skills/product-design/skills/get-context": {
-      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/product-design/0.1.56/skills/get-context",
-      "type": "local",
-      "group": "codex-plugin-skills/product-design/skills",
-      "installed_at": "2026-12-01T16:40:09.811568-05:00",
-      "file_hashes": {
-        "SKILL.md": "sha256:151267c873003b7b03715c0842ef798369420464844218492f732edd2f6f7fd1",
-        "agents/openai.yaml": "sha256:becc8df7120f949850fe84c80bc4f5bc52d94aad0614c264f9312c8edf18611a"
-      },
-      "layout": "directory"
-    },
-    "codex-plugin-skills/product-design/skills/ideate": {
-      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/product-design/0.1.56/skills/ideate",
-      "type": "local",
-      "group": "codex-plugin-skills/product-design/skills",
-      "installed_at": "2026-12-01T16:40:09.929375-05:00",
-      "file_hashes": {
-        "SKILL.md": "sha256:649e8782ca93d5aece712964fae5be2b111cc3143577e1507b98df7f9d8e6bde",
-        "agents/openai.yaml": "sha256:e18c27c01f2af51f6e0081a686cd546de04a4cfc414ea341bdfd788eef23598a"
-      },
-      "layout": "directory"
-    },
-    "codex-plugin-skills/product-design/skills/image-to-code": {
-      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/product-design/0.1.56/skills/image-to-code",
-      "type": "local",
-      "group": "codex-plugin-skills/product-design/skills",
-      "installed_at": "2026-12-01T16:40:10.047184-05:00",
-      "file_hashes": {
-        "SKILL.md": "sha256:694b4102bc339e3038173f8063d83a19e08d2a2cfab1f2e478d6412870a61ff0",
-        "agents/openai.yaml": "sha256:59c47914a3198056d443c6b65cb1e5603af481faaaee447e498ac5380a84b47a"
-      },
-      "layout": "directory"
-    },
-    "codex-plugin-skills/product-design/skills/index": {
-      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/product-design/0.1.56/skills/index",
-      "type": "local",
-      "group": "codex-plugin-skills/product-design/skills",
-      "installed_at": "2026-12-01T16:40:10.162315-05:00",
-      "file_hashes": {
-        "SKILL.md": "sha256:8e9916d9e5dc3b6a394bedcaa38cd9c8833a1f3b0c4538b75647cf9f62f779fc",
-        "agents/openai.yaml": "sha256:61ff54c05daef11e1b1e8d29bf7fc9a18e18962cc22cc59d8c2a6ff1e2413d66"
-      },
-      "layout": "directory"
-    },
-    "codex-plugin-skills/product-design/skills/research": {
-      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/product-design/0.1.56/skills/research",
-      "type": "local",
-      "group": "codex-plugin-skills/product-design/skills",
-      "installed_at": "2026-12-01T16:40:10.61157-05:00",
-      "file_hashes": {
-        "SKILL.md": "sha256:bf824e72dd93941c8d591e4af13bb7e3a09380cd6ed7dd8c1f61a295648fa023",
-        "agents/openai.yaml": "sha256:fd15d66ee36c8208e683530247ff0417af3cc21582bdce6256e24dacde5999fe"
-      },
-      "layout": "directory"
-    },
-    "codex-plugin-skills/product-design/skills/share": {
-      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/product-design/0.1.56/skills/share",
-      "type": "local",
-      "group": "codex-plugin-skills/product-design/skills",
-      "installed_at": "2026-12-01T16:40:10.718427-05:00",
-      "file_hashes": {
-        "SKILL.md": "sha256:19327c50a52f3b9e2ebfcef47d394d988bd6f4c64524c98f665d43bdf5f02c45",
-        "agents/openai.yaml": "sha256:ffd85746d130d12b6298e5737d86575623d7541062f8d2522d668d262c474131"
-      },
-      "layout": "directory"
-    },
-    "codex-plugin-skills/product-design/skills/url-to-code": {
-      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/product-design/0.1.56/skills/url-to-code",
-      "type": "local",
-      "group": "codex-plugin-skills/product-design/skills",
-      "installed_at": "2026-12-01T16:40:12.011371-05:00",
-      "file_hashes": {
-        "SKILL.md": "sha256:2624d0e2ec5f14ba2a4bf74fe05aaa23520b4fb76ca57973c9dadd54fd4b09d2",
-        "agents/openai.yaml": "sha256:dfdee3faf497f6f753568e72901195f823d6be48e56c11810851c366ea01edaf"
-      },
-      "layout": "directory"
-    },
-    "codex-plugin-skills/product-design/skills/user-context": {
-      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/product-design/0.1.56/skills/user-context",
-      "type": "local",
-      "group": "codex-plugin-skills/product-design/skills",
-      "installed_at": "2026-12-01T16:40:12.126548-05:00",
-      "file_hashes": {
-        "SKILL.md": "sha256:5690a7f99cf896970493f5d0bd7f35f62ab9cbe21744352acf84dc0ceea4194c",
-        "agents/openai.yaml": "sha256:0218955b3a361ac630601fdf6f8d256c36235d67abde655a0406600a094464e5",
-        "plugin-author-config/user-context-template.md": "sha256:c925a17d42b97c0bf1c53137211692d50b4d7af1852640708e9a2edc4b505dac",
-        "references/onboarding.md": "sha256:0215ef54801aaa1e40222aaac7393d2e5ff8697edd7d8e5467cae44ddde47b49",
-        "scripts/init_user_context.py": "sha256:102ad6d6535840c7d5d06a166e20c50c56a803c37a00c6ff58083fb18950e481",
-        "scripts/user_context_preflight.py": "sha256:3195ea2f41f5db4a4fa1a6b18f911137ffbabf6e3176a49de489f2d33da87bc4"
-      },
-      "layout": "directory"
-    },
-    "codex-plugin-skills/sites/skills/sites": {
-      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/sites/1.1.7/skills/sites",
-      "type": "local",
-      "group": "codex-plugin-skills/sites/skills",
-      "installed_at": "2026-12-01T16:40:11.393116-05:00",
-      "file_hashes": {
-        "SKILL.md": "sha256:b3b6c890c559c422387882e8b2324487b2dc179d9881b933c63043ef1eea1ed1",
-        "agents/openai.yaml": "sha256:bc8d5487d5f8ac41ff8af079d569f46f00120a9cdac4c1aa30d8fa7df868ba34",
-        "references/app-integrations.md": "sha256:a80725b71e0e3308fa0827e21d6a3c9428d43685579d059a47091c376c91c220",
-        "references/browser-agent-support.md": "sha256:02aed5c7077d24745de1aefba14039873acb6a3920a82af4c3a8cde5fe1c8c7e",
-        "references/design/presentation-led.md": "sha256:e5ba3863c71d0397e90d7adee8424eb37feb10aab0245f46c3934f7f1cd2c00f",
-        "references/identity-and-secrets.md": "sha256:0ade4af1dad4cef94ba104781bfdbd466a26f6a0227d366ec02c6447453d108f",
-        "references/preview/local.md": "sha256:63534bdbc795f590707374c4484d7d13a0c2dd758df8179058cc78b9a20fd720",
-        "references/preview/managed.md": "sha256:5edbe06d3dd94872bc4ea352ba4ae295dd4138ec063af01c4b412f18b2db4cb0",
-        "references/recurring-updates.md": "sha256:08bd1618634109053e1316519a220c14b06333ff04acd2334e12f42f8ea00b01",
-        "references/site-mcp-server.md": "sha256:b1d304a65d7cdffab4a0b2234cebcddd44c6af52a84f8ee9ca360b1b2403999e",
-        "references/storage.md": "sha256:608efea142e68b80e88a466bd4b1523a19c6c4c74af6662aff9718caa605ce16",
-        "references/troubleshooting.md": "sha256:419f31d19da7541b46009788464916bae6bff9bc9b197ba9240ab79e5808f8ea",
-        "scripts/prepare-site-build.cjs": "sha256:32496143dcc6f7e7c5410444e319469e2525c1d2eda0d2ed7c65e7c67995dbe3",
-        "templates/vinext-starter/.gitignore": "sha256:5ca3c39bdc1288c108a1931b3f6bc5795464b6253e9457390617774259deed0c",
-        "templates/vinext-starter/.npmrc": "sha256:a3909ac0447c469fda12c57374993be70f47ce73e49fd3124678c7c047f2214d",
-        "templates/vinext-starter/.openai/hosting.json": "sha256:d532abb65cf9ae20634b464d954cb4a08a0de9f3cd3cdf7f9c3ec8948826d947",
-        "templates/vinext-starter/README.md": "sha256:6a8169063d2b024fcbe791837621e0f2bd9863968b5d654d2a0975e76e2ad7f8",
-        "templates/vinext-starter/app/chatgpt-auth.ts": "sha256:4265a2e7c2dcb3a6f4b7026f762bf5b6e4caec76cc13c0a45987ee9a9f2e42cc",
-        "templates/vinext-starter/app/globals.css": "sha256:8546d9b115f0addd582f7ceaaa6b1c069310bcc77c43ee7b8acfe0020be3afd7",
-        "templates/vinext-starter/app/layout.tsx": "sha256:fb20da0ae67bb49128afe28c32dba4ff1588e70d6c913a64ef8a0b95f94d63da",
-        "templates/vinext-starter/app/page.tsx": "sha256:c2293d77b0cff0d149cc153eae96eb6f807f0967b12a177b387f8d9b695f6d7f",
-        "templates/vinext-starter/cloudflare-env.d.ts": "sha256:8b0eca84aa3364cc7ccc43cc3af6beb88dd34ebd410de08690bf094ce39fbcb0",
-        "templates/vinext-starter/components.json": "sha256:31f4ca67a4a62572571003d3d5aac85ee6fbfca67a192924bac6b168d95e98fd",
-        "templates/vinext-starter/components/connector-error.tsx": "sha256:2d0d04559952ce9c9a327cca499f4b99f35d885cccfce375230e116695d3f155",
-        "templates/vinext-starter/components/ui/accordion.tsx": "sha256:a4f153089ba886dfcf73fac26b5c01ca933fa12fbe88df6fb723912bfffdfbb0",
-        "templates/vinext-starter/components/ui/alert-dialog.tsx": "sha256:9a8d950f2b9b4352d5ebb762fb44d5c28c2d353aa29712071973656a8736e311",
-        "templates/vinext-starter/components/ui/alert.tsx": "sha256:2cc59b5f7bda91c1670884b1bf46bfc8a2a6f226cef184f5762acc037188885b",
-        "templates/vinext-starter/components/ui/aspect-ratio.tsx": "sha256:b1c157886236782cb92d8fbcd4749532aaf6d8aabefd6e157ca40358f902f407",
-        "templates/vinext-starter/components/ui/attachment.tsx": "sha256:ae8a25dd1a896d3964e3ef54d97e51221b418cde287dfd794428b89951c5c790",
-        "templates/vinext-starter/components/ui/avatar.tsx": "sha256:58a846bf1617b94b9681921db9b8461d0145f311424663d11678a06b6153cb34",
-        "templates/vinext-starter/components/ui/badge.tsx": "sha256:46a0de5224f6a5d5d63d45246534288518dce888f031064bff925bbc7fe6ad97",
-        "templates/vinext-starter/components/ui/breadcrumb.tsx": "sha256:d4c0831bba2212e778248f54a6ace6ef378df8bba4616d1abf27787a31eabae5",
-        "templates/vinext-starter/components/ui/bubble.tsx": "sha256:870cc0c5cfc8a515053f7e41e706a6bd017a909b45f1305fd3b164a52cc4483b",
-        "templates/vinext-starter/components/ui/button-group.tsx": "sha256:784c89d8ee683e1bc972ae69e6ea8225a7f63abe22aa1b5fc3423ae8a2a399c0",
-        "templates/vinext-starter/components/ui/button.tsx": "sha256:cc36af0f8b5019c33cc039fbf03bb952a513072b15b55b53c592b78af3e5f4c4",
-        "templates/vinext-starter/components/ui/calendar.tsx": "sha256:3855fbe0d3f8ad3a4b93071f98b76a9f6782d46ec8b05f5d2ddbee1e4e39bc84",
-        "templates/vinext-starter/components/ui/card.tsx": "sha256:c48dd3b96be90a7066f1aebf294f0af9d00ebcdc367d5d4aca55429ade570c1c",
-        "templates/vinext-starter/components/ui/carousel.tsx": "sha256:b7ea0dda3903d972c186f739e23da61f547bc83b5a0bf13b16856577846d5fc3",
-        "templates/vinext-starter/components/ui/chart.tsx": "sha256:45aa5ea4a386f4fb5b8869ff4bab3a08cf89255190ee322043baf84c3e950b6a",
-        "templates/vinext-starter/components/ui/checkbox.tsx": "sha256:b23ab9d4deeedf2ac8f512c368361ede681aa383437ef48563a6f9b7dbe95f27",
-        "templates/vinext-starter/components/ui/collapsible.tsx": "sha256:c6598e5584f4258b5d9fefadbc5ad6a66888ad58729f4b634a0bb2d9c513188b",
-        "templates/vinext-starter/components/ui/combobox.tsx": "sha256:2d68e78b2dc7e38a085f222dede60a80b4f8229a6e91732c484605e204d46735",
-        "templates/vinext-starter/components/ui/command.tsx": "sha256:361193df1e3d64a9e9b5048f045264782fcb387aab3f00f2b805fdcbf538b16a",
-        "templates/vinext-starter/components/ui/context-menu.tsx": "sha256:2cf1fcf59df0649a3e2a126d1df2f639145f6b6bf5689ee54af1f40ab1245017",
-        "templates/vinext-starter/components/ui/dialog.tsx": "sha256:dce39c6adc47d997bd2567f8b7a72f466b0134715105cd42f9194007b8ecdb14",
-        "templates/vinext-starter/components/ui/direction.tsx": "sha256:84ae2ad658207f0e0f367978e5508cd8027cd00c29c41d3d13db21a708c3d1e6",
-        "templates/vinext-starter/components/ui/drawer.tsx": "sha256:cb6eaf58eb0757ca91af284e5d925b89a42ad7eb19cb3f44c575a3487aa9350f",
-        "templates/vinext-starter/components/ui/dropdown-menu.tsx": "sha256:98f0dcdae38225b73734aceeb9213dd751fea2c72ea520df31003cd133deac8a",
-        "templates/vinext-starter/components/ui/empty.tsx": "sha256:ae95bdcf367a076ae02e7925f14522a148798f72d9651749c6d55497dba584c0",
-        "templates/vinext-starter/components/ui/field.tsx": "sha256:ba67d76f017ac059fc86cf8c344e0b2991c4322d3619e125498c19b87f6eefbd",
-        "templates/vinext-starter/components/ui/form.tsx": "sha256:315b46bb75ab7d1c6061b5d750aa4bedf6e7a455e15e2d7f9182f053d5972b1e",
-        "templates/vinext-starter/components/ui/hover-card.tsx": "sha256:f5d8df42c59370ec14d61bcc54f7d68e9bb7dfa0d6a872b2f7cffc2aafbf23b8",
-        "templates/vinext-starter/components/ui/input-group.tsx": "sha256:6afbd58fea4c438e6252dc4568bddc122e84ababead4ad5cee50ace01100c9a0",
-        "templates/vinext-starter/components/ui/input-otp.tsx": "sha256:161946daa89f0eda2575b9271c0494e35807c4ffb55598a49f67160c17fec299",
-        "templates/vinext-starter/components/ui/input.tsx": "sha256:8c4612a7c41319ac5049daa3b34b080f9784b6245c17780eb87c127e58e473db",
-        "templates/vinext-starter/components/ui/item.tsx": "sha256:6e2144d6d87142dbbe56d568810bf546318c8aa661447ebb0d76ebbf382cb45f",
-        "templates/vinext-starter/components/ui/kbd.tsx": "sha256:6088c3a5432338b1719c17e9b5d0e1fa74fd1f66060f248fc88909d33a82cd13",
-        "templates/vinext-starter/components/ui/label.tsx": "sha256:a476e41f08b9de5bd447de66a33d8bc2ad18f2fa6b96c064778bab4b6f439f4c",
-        "templates/vinext-starter/components/ui/marker.tsx": "sha256:3d798763f094b2bb5e7ade2d5cd1b9bab498bc8ca7fd4cfaf4e5835bdedc34a0",
-        "templates/vinext-starter/components/ui/menubar.tsx": "sha256:9243af8afcea03703398ccd1c2a8c0a87ad6cbaf2bd272fb609f5b79fe46aebb",
-        "templates/vinext-starter/components/ui/message-scroller.tsx": "sha256:bb7660a248e4e9589c3816c7c1c199ea1381a70d2c8476ae895b567a7a4d86cf",
-        "templates/vinext-starter/components/ui/message.tsx": "sha256:9d2952bf3b641081f09aa2739535e6bbd1be0a4946789752a2c20d8aaef43185",
-        "templates/vinext-starter/components/ui/native-select.tsx": "sha256:007516b111fca8c98a6c40c94ab91bb68cc5b52afce1ed1f5e510c3d86e7347c",
-        "templates/vinext-starter/components/ui/navigation-menu.tsx": "sha256:889d358a77de88e9cb6f39ea4895ea4c76eaf01d731b74e44f1c41e97a78a044",
-        "templates/vinext-starter/components/ui/pagination.tsx": "sha256:374ad135c3d4ff3ec080a0009cd9745cdd0e12faa89d2b0e86074f11e5127fd1",
-        "templates/vinext-starter/components/ui/popover.tsx": "sha256:31c350309ff5d3034e6ecf1b0eda75ba8855bdbf987fc7ad6d71f0ef07c5a447",
-        "templates/vinext-starter/components/ui/progress.tsx": "sha256:c8c26e8f5f041c3cdf4915347dc1d9c022f9448f149990fadcaf303e952fa57d",
-        "templates/vinext-starter/components/ui/radio-group.tsx": "sha256:fe5ce39636d0818c2bf9c4eebddff893d1225fa2c81b5fa4bb8cbb39a8c913ce",
-        "templates/vinext-starter/components/ui/resizable.tsx": "sha256:bc63958467aa00557c551bb0d96a5ae4c965c1e1ba2380e595949d933b132f7c",
-        "templates/vinext-starter/components/ui/scroll-area.tsx": "sha256:8bd9d986b2844c9a87de825c6de4787b6739b36c3dc9a05ccf3eb107160e4043",
-        "templates/vinext-starter/components/ui/select.tsx": "sha256:0b796a108a4eb5ba52d9ad938b7aea36dc56ae66c703a6d0a23dbc24f96daff3",
-        "templates/vinext-starter/components/ui/separator.tsx": "sha256:6da346505c8629a4668420d2a5ca48891383bbe0b0ceb14163537c671879427e",
-        "templates/vinext-starter/components/ui/sheet.tsx": "sha256:63863cf2df8f8973e52b3459ac9bdbf81be1262dbc70eb53d5271ffb03488e16",
-        "templates/vinext-starter/components/ui/sidebar.tsx": "sha256:4a8d73e7730a2b1fcecfca31299ed26db65c2307b84197a59c6ec7c01c7ad28e",
-        "templates/vinext-starter/components/ui/skeleton.tsx": "sha256:ba48dd5be5a6a1378bd4e011028654b5bf419f1e7d20ee4b9f8330c1264e7239",
-        "templates/vinext-starter/components/ui/slider.tsx": "sha256:0e37484f4b416e79ac18c655cac961aefacf6e67085cfc2b320ea8af545635a3",
-        "templates/vinext-starter/components/ui/sonner.tsx": "sha256:13ccc9b0fe4248e622f83a1d3b2f0566b72b5e04162d7d0c8db8945ecc71b55f",
-        "templates/vinext-starter/components/ui/spinner.tsx": "sha256:3e6e6e8d37fb4069f8e43e55318f8db06fbc36e6c8be0096da3c9337c1c798b9",
-        "templates/vinext-starter/components/ui/switch.tsx": "sha256:386d4d4deb39f34126f9700fe9bf5393d238485dd94018bba9d154dda84c62ae",
-        "templates/vinext-starter/components/ui/table.tsx": "sha256:20e5a7f224959c6b75802995706a97e9da171f693d4b6b1b436388fcd9df96f3",
-        "templates/vinext-starter/components/ui/tabs.tsx": "sha256:865d0194331b9b2be36723fa79d3575dc83078b4cb941cafee87cb72fc2cff46",
-        "templates/vinext-starter/components/ui/textarea.tsx": "sha256:253cdeb487c73beaaccdf47fc163e36e7d5b7ae6ddf09a4f64998a109a112979",
-        "templates/vinext-starter/components/ui/toggle-group.tsx": "sha256:69f643e889e933f05c1439084480d8646f66a161c7d1cf0730ee926382ade35e",
-        "templates/vinext-starter/components/ui/toggle.tsx": "sha256:ba4d0b0a2b2fee75dc36dfc19e32082e721024b919050c97fd5dc70faa924e16",
-        "templates/vinext-starter/components/ui/tooltip.tsx": "sha256:a0784eb77831a799fad7991df4f1b666f876201565a80175e1aa68733574a2e4",
-        "templates/vinext-starter/db/index.ts": "sha256:dc7610b00b918e0ffff1360a63626f16655ced3064b2eaf96095a4101fb14bcd",
-        "templates/vinext-starter/db/schema.ts": "sha256:13ddacbf0be50e054d450a6c642b7fdc1aa943fd6b99084711e07e58b600390d",
-        "templates/vinext-starter/drizzle.config.ts": "sha256:af081f7384aaeb0082cf422e29f139d137ca2f6a57c69b2c37b9fb1f8479867b",
-        "templates/vinext-starter/drizzle/meta/_journal.json": "sha256:90cb374e093894d0efce6f1830d873a42aadd8ba49d2f024495e5cb2e1c8c303",
-        "templates/vinext-starter/eslint.config.mjs": "sha256:eeda7faabe9560fa9fdb26675b0011fa78461ca7061989732f5da9245b87e315",
-        "templates/vinext-starter/examples/d1/app/api/notes/route.ts": "sha256:a3d4a74fd53b7bf53e2df41f169d9d9d44a8b22aeb6d92f4e754956079af8909",
-        "templates/vinext-starter/examples/d1/db/schema.ts": "sha256:d89eabd95716ce404f5f7ca2a254220435be8ddce7c899d7ef461ff22ec80454",
-        "templates/vinext-starter/hooks/use-mobile.ts": "sha256:ad0936f84f1df79d3697bfbff9c18f8ad58431c1cbaf2359c6a853b0fcc9f28b",
-        "templates/vinext-starter/lib/connector-context.ts": "sha256:bbddff68689cb0f6926fecd4b8b96f12f2054277c296e97b0df07d4ad5ece24e",
-        "templates/vinext-starter/lib/connector-contract.mts": "sha256:e1a7b24a8793af34b595690d9b1300c897c7321c14f215cedf58ad95799d7c3e",
-        "templates/vinext-starter/lib/connector-errors.mts": "sha256:a22edf13d6873ae832c4a2a0d579fc666c73ec996ef0722d39172649d38f0871",
-        "templates/vinext-starter/lib/connector-preview.d.ts": "sha256:abd69a94f7f61f1359063bb557574faae35e8ff5a028cc4c04b9ee248ef52642",
-        "templates/vinext-starter/lib/connectors.ts": "sha256:1c93d747e384c8e17e3e3dd5361b24412babf5eba2a11d2ae7a75f4e0924112c",
-        "templates/vinext-starter/lib/utils.ts": "sha256:53f3d3d070f0a9082934da25b875f9499855c2b0693868dd28be8c23d8730f68",
-        "templates/vinext-starter/next.config.ts": "sha256:614bce25b089c3f19b1e17a6346c74b858034040154c6621e7d35303004767cc",
-        "templates/vinext-starter/package-lock.json": "sha256:eedaeab6870c0f70f9db869fcaa24abae9b0f945cbc9acb8a43b6e7ed6bcbfca",
-        "templates/vinext-starter/package.json": "sha256:eb7b53ec5bdce1db5a8576b2ffc3b63ddd8c5fdee0f97dcb341674abbf69843a",
-        "templates/vinext-starter/postcss.config.mjs": "sha256:dfac7ac2d86d326a0e5adb024e7943c181393ed17a5fcb8f0315b24c7da6ddde",
-        "templates/vinext-starter/public/favicon.svg": "sha256:e6d2e59b7b5bbb0342e0fb496dfc262decbfe4426bbb7b047aec8d467d1dc6f7",
-        "templates/vinext-starter/scripts/build-verified.sh": "sha256:2ae5329ac860076070c9217a43106a15cb5ecf907a0f7baeb9ef903f76b53c68",
-        "templates/vinext-starter/scripts/connector-preview/connector-preview-session.mjs": "sha256:57224ad185a25115a14fccc68d3217e55b199260c3dd98a2c807beffec1a0a9b",
-        "templates/vinext-starter/scripts/connector-preview/host-binding.mjs": "sha256:9e44ab6864133a5c82f834a5904ebb7d6104cb783c24efba3c0fe1a161182cea",
-        "templates/vinext-starter/scripts/connector-preview/protocol.mjs": "sha256:111e062ebf08d3f180130f5bc3dcb3c1414c1d7be3c032c9d675a61c0c7513a8",
-        "templates/vinext-starter/scripts/connector-preview/worker.mjs": "sha256:bd9c98fc68f29d975fe10508dfc9029bb681dc5789a62861d5c938bdea2064bb",
-        "templates/vinext-starter/scripts/execution-profile.mjs": "sha256:2e71116f4d2b70cff8bb70436f8dd5c709ec7ff62893424530f404e0193d3630",
-        "templates/vinext-starter/scripts/install-ci.mjs": "sha256:4a5a92d60a08d0ba54effd8373da2da06284312c55b767287c68a0bec7200da7",
-        "templates/vinext-starter/scripts/install-ci.sh": "sha256:10d8764a61be50351dc3496e13588270de7956f0aa5f1189c49cabb2d89fe5c0",
-        "templates/vinext-starter/scripts/install-pnpm.sh": "sha256:a684c02c2b493dfbf262a66252a5cd36f81ca995a4024761728662ae63aa40c0",
-        "templates/vinext-starter/scripts/npm-install.mjs": "sha256:9715c6a32d1d4a0289ef6376a0e819c3b6a6416b8a9877733d9fb4339ce626b6",
-        "templates/vinext-starter/scripts/pnpm-install.mjs": "sha256:a83164e344c1947053def83b546be8115deaa827314bbaead7afe6b6451c5cdf",
-        "templates/vinext-starter/scripts/run-framework.mjs": "sha256:9bf9f41a29314cabe0238b8e9c540ec3f7b5a6adafc7c8fb6c3940722d061dca",
-        "templates/vinext-starter/scripts/sites-env.mjs": "sha256:21d7bde6acb9f716287e652c1b0e43ae4803d79be367ca2192fcba14740b5338",
-        "templates/vinext-starter/scripts/sites-env.sh": "sha256:d18af7b222db748c9de257d5955b9d7f77ec350dab6321f114f0bc44c20388ac",
-        "templates/vinext-starter/scripts/tool-environment.mjs": "sha256:6da99286e0eb7905595ca851e68983bedf94a0f93814819d61f2b1f3a0342ba2",
-        "templates/vinext-starter/scripts/vite/connector-preview-plugin.mjs": "sha256:a6a9fe2086e302f94a3f91e3c1a68a45bb3aa07d4a79faf01b14732191eb4e80",
-        "templates/vinext-starter/scripts/vite/sites-vite-plugin.LICENSE": "sha256:7de1e115d165f176e68f962acdb809b5ab8d8ae78d3981e0701392b2ac50c713",
-        "templates/vinext-starter/scripts/vite/sites-vite-plugin.ts": "sha256:07af20e7097d9ed1d76f7c446d02997550b8fc5ca89668b249e25eabd62c6834",
-        "templates/vinext-starter/tsconfig.json": "sha256:a4c1cc83b63ef9d39641d3babaefffa063dccbbc93338e18017b5013d713163e",
-        "templates/vinext-starter/vendor/shadcn-tailwind-4.13.0.LICENSE.md": "sha256:1564074e13439397221ffd522e2e504d56561994a23d371aa5e3ad43e4f5423f",
-        "templates/vinext-starter/vendor/shadcn-tailwind-4.13.0.css": "sha256:bc7d83425702955b4cb67cb14ede9d603f9d912376d57a2d81d661094d2a782a",
-        "templates/vinext-starter/vite.config.ts": "sha256:22ff558b1636d251e076f74c1697c7166079861667af10922d6bc505cb8f8290",
-        "templates/vinext-starter/worker/index.ts": "sha256:a0a10229cdda6f5fdb32234e3539007412233bb4938a671866c9295a44a3bdb6",
-        "templates/worker-esm-starter/.gitignore": "sha256:d0fc69648a6324ef66f032712b68ae1f0f24a2a954daa8308da38a45c6a6057b",
-        "templates/worker-esm-starter/.openai/hosting.json": "sha256:d532abb65cf9ae20634b464d954cb4a08a0de9f3cd3cdf7f9c3ec8948826d947",
-        "templates/worker-esm-starter/README.md": "sha256:a96449d81e90c01df1eb3a51e1178df813577712d00ca3695b77bd9a81714e99",
-        "templates/worker-esm-starter/package.json": "sha256:5314513e9a77e1bf5602ae4db24ef674bbaf6e6dbc9a006eccd852b33b66f5a5",
-        "templates/worker-esm-starter/scripts/build.sh": "sha256:76bddebeb2accb38b37de0673778d7bf3119bc7da7ed5ae4c1d4c9884969848f",
-        "templates/worker-esm-starter/scripts/validate-artifact.mjs": "sha256:39d9df53ac2461962466d5965c5f4d06f08024ceca40605952d8b753b88d41fd",
-        "templates/worker-esm-starter/worker/index.js": "sha256:2917434bd856c428f5ea636148dfd0161804c14a2f81e019980d573af28ef883"
-      },
-      "layout": "directory"
-    },
-    "codex-plugin-skills/sites/skills/sites-remix": {
-      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/sites/1.1.7/skills/sites-remix",
-      "type": "local",
-      "group": "codex-plugin-skills/sites/skills",
-      "installed_at": "2026-12-01T16:40:11.524022-05:00",
-      "file_hashes": {
-        "SKILL.md": "sha256:34a249750d98e38f676fa391819593ab5c14e5f46f9137832a8c49180d47022d",
-        "agents/openai.yaml": "sha256:bc8d5487d5f8ac41ff8af079d569f46f00120a9cdac4c1aa30d8fa7df868ba34"
-      },
-      "layout": "directory"
-    },
     "codex-plugin-skills/spreadsheets/skills/excel-live-control": {
       "source": "/Users/SundwEW1/.codex/plugins/cache/openai-primary-runtime/spreadsheets/26.1130.11929/skills/excel-live-control",
       "type": "local",
@@ -974,36 +682,6 @@
       },
       "layout": "directory"
     },
-    "codex-plugin-skills/superpowers/skills/diagnosing-superpowers": {
-      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/diagnosing-superpowers",
-      "type": "local",
-      "group": "codex-plugin-skills/superpowers/skills",
-      "installed_at": "2026-12-01T16:40:09.571845-05:00",
-      "file_hashes": {
-        "SKILL.md": "sha256:3143de8695c5a2d63e8b1675f33837578076f464deb127c2ebdd0b46fceef886",
-        "agents/openai.yaml": "sha256:870134aaf221d744d6f6a7c81d5175453bdd912362e03f1979fb77afd2820993",
-        "prompts/analyst-common.md": "sha256:88801c36070be2a54a8a9a29632b01ab21db053e2e76ee49b5252a9b74ca4090",
-        "prompts/cost-and-time.md": "sha256:fe97a66d4db3b436816ef82694bda413b522b3a862dd41978da01e358fffecc4",
-        "prompts/plan-adherence.md": "sha256:1dcbab82033598a2e9c9ee42e950d4b1822d2c871c02cef9e102cdd5cbbda113",
-        "prompts/quality-evidence.md": "sha256:749d11cf678f379ed77a29274cad456634e0284aa523639a1a214a9f2b986eb1",
-        "prompts/repeated-work.md": "sha256:895027f2dfa4b1b8bcdb7ac9aec8d45a80bff212fad6ec6cad5ab38fa68322f5",
-        "prompts/request-conflicts.md": "sha256:e800e38d8b7752c212c76c5c3ed75cd78b749684263ea0c313586f26af6f4b5c",
-        "prompts/scrub-audit.md": "sha256:5cc48f05a7f81f5f7e05e0c7ceafc0fb8774bcaf75fe88dcb5c7e408026c70ad",
-        "prompts/scrub.md": "sha256:854cb3320cc5377b493cea2f72519d67983464882db68a0f408a7d0a0f040b8c",
-        "prompts/similar-session.md": "sha256:b190f713b463df2bb5ec3914647e204074d1bd50643a53159db6d13cace916c1",
-        "prompts/skill-timeline.md": "sha256:45d604d583b57a77b9033eced8eb875ef342af70fcd66cf7d15c6dc89964890f",
-        "prompts/stumbles.md": "sha256:1f2d1f048aff7b8b400006301f1ce8c232ecc7e9d5f705af27a849b2c03ea2e7",
-        "references/context-safety.md": "sha256:e6be2bd3495f454d4bedee9484d728d245d1fa656e11fc4ceec5693c16e4730a",
-        "references/github-issues.md": "sha256:d26ef9197b4a6ae5159ae6d11abd162bcc624d95fc7ccf508e07b68f916a1b19",
-        "references/redaction-policy.md": "sha256:96b16f47074838fe2d7e609577d6f8b0ad460f8378b281a3f96ee23cb5a08bde",
-        "references/session-discovery.md": "sha256:6d1dced083e5d978448a78df298cf515531b0eb39b2854a4a2afbffeb69a7435",
-        "templates/bundle-README.md": "sha256:2e6ddc6b106028d5ebd00a50ad93a77111d675c219ee1273cd0857869e8d51ec",
-        "templates/case.md": "sha256:597892462be83bc478536ec91f7c285f6dd25d119c560734a3a180fe8471301d",
-        "templates/issue.md": "sha256:afd21779e5de5bc5adfe2f5a50a04e44ab8d50d9ad0f829243de248d6f023eed",
-        "templates/report.md": "sha256:38295d0fd785e8608f330815c59ebd7047942002ec7085aecbed54681f56b0c1"
-      },
-      "layout": "directory"
-    },
     "codex-plugin-skills/superpowers/skills/dispatching-parallel-agents": {
       "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/dispatching-parallel-agents",
       "type": "local",
@@ -1012,19 +690,6 @@
       "file_hashes": {
         "SKILL.md": "sha256:1968923066f3b707eb01d1992cdf4c42284c3855f70253b9cd5000ff45fca13c",
         "agents/openai.yaml": "sha256:55e5cdae31b34dcafb3cdeb7ca6e154ad3a1ab56da7e6b0d4cc8e1e098ecb5da"
-      },
-      "layout": "directory"
-    },
-    "codex-plugin-skills/superpowers/skills/executing-plans": {
-      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/executing-plans",
-      "type": "local",
-      "group": "codex-plugin-skills/superpowers/skills",
-      "installed_at": "2026-12-01T16:40:09.700262-05:00",
-      "file_hashes": {
-        "SKILL.md": "sha256:e4649e59880ef2643d1da128e3d607e87e3f969410d72095a5bf65811b6036dc",
-        "agents/openai.yaml": "sha256:c9884a11c9c4721b838ad0b526590efdf677065fb20af0ac3b2bd2ea55cf8786",
-        "scripts/task-done": "sha256:d0d4f2397c85a4426443ea955e699ef12568b41b408ec6122d4ec2433ee3a5f6",
-        "scripts/task-start": "sha256:f833693c8fce3700fc9f841562d80f8015cd40f652c168a3405ac3e46947a1fe"
       },
       "layout": "directory"
     },
@@ -1059,30 +724,6 @@
         "SKILL.md": "sha256:2180e14a448e9410bec88e6646a2d1f0ce7fdd58de27388c1e052e929679d2bc",
         "agents/openai.yaml": "sha256:1917e3cf2c957e7512343e622b002a873f325fbf931bed77d71afb5a02ca431d",
         "code-reviewer.md": "sha256:82e370be6b3447523816286195571e4216ba56ba1ad6ad0e87862294c4c78dcb"
-      },
-      "layout": "directory"
-    },
-    "codex-plugin-skills/superpowers/skills/subagent-driven-development": {
-      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/subagent-driven-development",
-      "type": "local",
-      "group": "codex-plugin-skills/superpowers/skills",
-      "installed_at": "2026-12-01T16:40:11.681204-05:00",
-      "file_hashes": {
-        "SKILL.md": "sha256:ba41f697136cba88a7962d60c8e2f97488ba04a8688b1d0fbeb27f6953808e75",
-        "agents/openai.yaml": "sha256:58ef494a996998f2a486a0764b769bdf02e9c148b050b38603dbcdb364ae2771",
-        "implementer-prompt.md": "sha256:81dd9d5a3fb0b09b96b5829f03b9796842f3199ef7591d1ba1c2db2a515f64d0",
-        "re-review-prompt.md": "sha256:0828a5e9cbb12ba49f14621dd8c3953c48c0fc383e75bb5494f055ed0d6d824f",
-        "references/batching.md": "sha256:b54dc7e23dbfb90db89bcb2fb3af591aabf6a271a165fbc0da4c6f9439980eac",
-        "references/cannot-verify.md": "sha256:e698713a15e0eabf1a2ab26ffe1bb04bf70c9d6d2e2060d44a0f9a1bdd4408bf",
-        "references/final-review.md": "sha256:2fd999d86e5dd0b9b32aaf93f2a41663ef30b3e3cb78fb2fd5cb450eb59eb9de",
-        "references/fix-loop.md": "sha256:eafff1f801af2ced86e8761f3eeef04b701860d986ba5d0a8b20d506a75104bb",
-        "references/handling-reports.md": "sha256:8f759cdd4936220c38aab05b6d6c48c6df8ac8f146b0f37a6d2facbf87133c67",
-        "references/preflight.md": "sha256:3ea21c5fc1af1a190ac8a9d19ceb0849b47bf2ffe27b87dffcc21b6a0539776c",
-        "references/resuming.md": "sha256:ff6e38bde2276faa2a7e93513086caded0ea10edbf2ec7f349a7e3b0d7c668c4",
-        "scripts/review-package": "sha256:f9275175b2276b1d5fdb1bae0bedaadd2a950659b7c6f311ea37ff85e1861b1f",
-        "scripts/sdd-workspace": "sha256:4fd9770e7a49b6bde488c0e92bac1b3bd01fcbdaf8f06b6c4efbe3a1abd99f86",
-        "scripts/task-brief": "sha256:cc563538e09abf719b34ddf4b2fa7a65cf3b301729039dbfa923cb060f729146",
-        "task-reviewer-prompt.md": "sha256:bfed55c8f19d0ff6ed57b0fe09127c92890e9311c6c73917129598826bf9ebe8"
       },
       "layout": "directory"
     },
@@ -1130,24 +771,6 @@
       },
       "layout": "directory"
     },
-    "codex-plugin-skills/superpowers/skills/using-superpowers": {
-      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/using-superpowers",
-      "type": "local",
-      "group": "codex-plugin-skills/superpowers/skills",
-      "installed_at": "2026-12-01T16:40:12.242988-05:00",
-      "file_hashes": {
-        "SKILL.md": "sha256:82c5c8866ad7f5dd4440ce66bd7806ba48a2f13771beae5cf112e53f08fe36ba",
-        "agents/openai.yaml": "sha256:3c5813a85ca812acc399c3081ab73699dce4740b068ab0be73710a58465bfeaa",
-        "references/antigravity-tools.md": "sha256:4880f6de3da4e32f9659ebe7a72b9e0ebfff04e028c2ed96173f86d0387a04c0",
-        "references/claude-code-tools.md": "sha256:21479a3fee27448cab8748a3b5687e53bb257883bda9c070426f9a1ab5cebf1b",
-        "references/codex-tools.md": "sha256:1a38ad9b188c393052f58d95657a1c35ea6aafc8b5a27f198f3922912f70bbe7",
-        "references/gemini-tools.md": "sha256:62b9157bcb0ee3c6784e3d0da0798ddfa5872f9e0c34bea48f3079dabea71965",
-        "references/hermes-tools.md": "sha256:e2185c976a3c87503910e05e2aea58cc89bc8e569bb624b93df9958ac47a9190",
-        "references/muse-tools.md": "sha256:5a1da5c575fe18456ca71cd47ebfd8a38c745f8d82a67fe64d5b83080000eeb3",
-        "references/pi-tools.md": "sha256:703dbc83d23ecab9c6f388460c38abc482e9dee2fe6772a8c7a255152ad3a4d5"
-      },
-      "layout": "directory"
-    },
     "codex-plugin-skills/superpowers/skills/verification-before-completion": {
       "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/verification-before-completion",
       "type": "local",
@@ -1167,41 +790,6 @@
       "file_hashes": {
         "SKILL.md": "sha256:a6c67c1900064347c2a329990dd3c555657c51c3ec53b259a08aa01a2c26139a",
         "agents/openai.yaml": "sha256:de6a2f3d9de78d9c5027512ab1abab998f9acbef70960ecdbad525f4dce2e1bb"
-      },
-      "layout": "directory"
-    },
-    "codex-plugin-skills/superpowers/skills/writing-skills": {
-      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/writing-skills",
-      "type": "local",
-      "group": "codex-plugin-skills/superpowers/skills",
-      "installed_at": "2026-12-01T16:40:12.430699-05:00",
-      "file_hashes": {
-        "SKILL.md": "sha256:8cb3ac68c6d8c4bb46886b998b09af7989643cab8bd0e46ee86dd62e64546bbe",
-        "agents/openai.yaml": "sha256:c4fafd8a5f3d60328fbf000562dce12d99ec0f25dd016fc0d362ecce9fc02042",
-        "references/CLAUDE_MD_TESTING.md": "sha256:0b379a3415e185d3c434b3ad283d8aa132f3022c2a4f210f168865b5986bcef0",
-        "references/anthropic-best-practices.md": "sha256:217629b356c09c9bd11017c9788e8fc654ca1b32c92d4a51cd490e16dd65e59a",
-        "references/bulletproofing.md": "sha256:9397023e6bc85b556a57f3097371363bf03e28e755c57f403f470bcda90e0a23",
-        "references/discovery.md": "sha256:c6bbc74af3be90f693f7cbc986af6fa94e8df75f65109b52e96032587f5b92af",
-        "references/flowcharts.md": "sha256:8b1f542391f274f0d33f3457ac099a3d317d6877eaa3b8d3b1ebef151b55fda7",
-        "references/graphviz-conventions.dot": "sha256:e2890a593c91370e384b42f2f67b1a6232c9e69dddea7891a0c1c46d7b20b694",
-        "references/persuasion-principles.md": "sha256:a51bc9bf75189ea73a27b3fb504a2fdfdb966fb1f7f1cdf03203230a216ccc03",
-        "references/testing-skills-with-subagents.md": "sha256:ed8a6862c085900135962390530d9dc7637ad6d650b4324ce3b051287a5c3f22",
-        "render-graphs.js": "sha256:c7f412cc629461c4d10287e668731874c0497707023e3e3f74a5355eb2cee196"
-      },
-      "layout": "directory"
-    },
-    "codex-plugin-skills/template-creator/skills/template-creator": {
-      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-primary-runtime/template-creator/26.1130.11929/skills/template-creator",
-      "type": "local",
-      "group": "codex-plugin-skills/template-creator/skills",
-      "installed_at": "2026-12-01T16:40:11.799257-05:00",
-      "file_hashes": {
-        "SKILL.md": "sha256:f1d14fd2847a2e879611a8b8f872f5dc4676a0607958d015274d2dc61e812deb",
-        "agents/openai.yaml": "sha256:d0ba924efb8ac6311a198cd1074c5834215420fe9b9aabf866f5fa32299bcb4a",
-        "assets/site-preview.png": "sha256:0f644a80c9832957d40fb50ba72fc13a75c4f7f6085f59aaa62fdd5f361ae871",
-        "host/export-google-workspace-file.mjs": "sha256:c9866e8725d6ab2cfc1785d619a1b932569707d752f7672df280427542972ccd",
-        "host/google-workspace-export-stdin-receiver.mjs": "sha256:a1364bd609a7f17b8b46d082e39d1533691017c7909dc78806da15e6f07df9d5",
-        "scripts/create-template-skill.mjs": "sha256:06f283c237a23225f633e42a790c75f679e9537abd909dfb85400c2c5263f866"
       },
       "layout": "directory"
     },
@@ -1255,58 +843,6 @@
         "widgets/flamechart.md": "sha256:b4bd9d8eaf69e818188c6ea6d429e6ebde6ca429bce93abe3189c1f20016b4d3",
         "widgets/stacktrace.md": "sha256:24d0bf8f1cb711cef593f0480bacb947849063fe1aa2f058a6cdb6e5b52879a7",
         "widgets/waterfall.md": "sha256:e555bea0b40bbb44a42a1d6176a7161c7766d8a1495416ec9042b8d391dc201b"
-      },
-      "layout": "directory"
-    },
-    "codex-plugin-skills/work-pets/skills/create-pet": {
-      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/work-pets/0.1.6/skills/create-pet",
-      "type": "local",
-      "group": "codex-plugin-skills/work-pets/skills",
-      "installed_at": "2026-12-01T16:40:09.296934-05:00",
-      "file_hashes": {
-        "SKILL.md": "sha256:841354fb8116f8fdfd3b643b30828f5180196c594d3fed9b669b948b88892af1",
-        "agents/openai.yaml": "sha256:16690f3d631222d7479bd052c7fda536b4553224a61109fe663f414605d3e27a",
-        "references/animation-rows.md": "sha256:d27b08d599e73cf6a65a03d2b8ad49e9ad408e18292636164e7b2d2f1815615f",
-        "scripts/assemble_extended_atlas.py": "sha256:a8684c22e9409f1add388688218c8fa7e267b88b91fcb3edc3280dc87ebf1c3e",
-        "scripts/combine_direction_blind_verdicts.py": "sha256:4dad56adaad032a4e6d070494b0ab2ca316429cf69363450f9fbf7135d1c2d42",
-        "scripts/compose_atlas.py": "sha256:d690f42252746b3306007b269168e62cff08b36d58e9aef246b78d986b6a10d5",
-        "scripts/compose_cardinal_anchor_strip.py": "sha256:e67ac9816a909cad136189bf23eddf8b16e0fcb430ade2262556bbd12db2bca5",
-        "scripts/derive_running_left_from_running_right.py": "sha256:ae42859720220fe8a407fc0dfff06e8344e535c6c8019220b1f63db7714baa77",
-        "scripts/despill_chroma_edges.py": "sha256:dc93a5e752f4100e55010205462a8e7272bac451ee7e29b525abd6157a7fe309",
-        "scripts/extract_cardinal_anchors.py": "sha256:55434d06bc328b1879d98c821f2586963910f89926f4dcbe92682b25555a8cde",
-        "scripts/extract_strip_frames.py": "sha256:af2cfea385189df30674c91f4658a49e5b51e58471057fbca0b3319cf932c75e",
-        "scripts/inspect_frames.py": "sha256:d8a43f01970c511c74f77d256c2c81d41e70cfb7ec234f5bbd76b60b3ebbdfe4",
-        "scripts/make_contact_sheet.py": "sha256:721399a805ae58d91a85a4d27e8bb3503eb20f4132fe4261e83acc166adc6a56",
-        "scripts/make_direction_blind_qa_sheet.py": "sha256:52f2a29251872449fed51c7744c3f9f503274ee288eb23efc29a2c568b0d52bd",
-        "scripts/make_direction_qa_sheet.py": "sha256:ed09a31b3bc9b68f929a7a85be367c5b7d5639215260f98af6c97df896197908",
-        "scripts/measure_direction_continuity.py": "sha256:e24b7065af82eab5638f1fcdeb627d497391a2f1e9ba19801827d1db3a6d8c2d",
-        "scripts/prepare_pet_run.py": "sha256:cf806ef4bed67b6ca0a568fdc3a47b178272a82d1ce5949ebc2b3c59e4f253d9",
-        "scripts/render_animation_previews.py": "sha256:5fe50707052f815964cc5bfc35addc79b2d55f3331fc7562645e56835211a400",
-        "scripts/validate_atlas.py": "sha256:cd28f7e3ed4fc7d879239cbf4d4a5ae1fb603f457b14560ef2c8e15899507b6b",
-        "scripts/validate_direction_blind_verdicts.py": "sha256:7871667432918e0ffcdbb9beaf88a01c0af4b9e2809c5000f7b533a9ddc6e13d",
-        "scripts/validate_pet_quality.py": "sha256:2e83db1c5a2a16d4ddc3ef22c4c9856310c438a8426bad99f962f99e9597e555"
-      },
-      "layout": "directory"
-    },
-    "codex-plugin-skills/work-pets/skills/pets": {
-      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/work-pets/0.1.6/skills/pets",
-      "type": "local",
-      "group": "codex-plugin-skills/work-pets/skills",
-      "installed_at": "2026-12-01T16:40:10.502697-05:00",
-      "file_hashes": {
-        "SKILL.md": "sha256:1bf5d45fd6a6390aab777229293fb05cef7cf898aac882f8955e40c378e52fcd",
-        "agents/openai.yaml": "sha256:2570b140c41a0080edcdb323235690ae8f18b0e3c40dbe08a7dc57ce006b8cf2"
-      },
-      "layout": "directory"
-    },
-    "codex-plugin-skills/work-pets/skills/update-pet": {
-      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/work-pets/0.1.6/skills/update-pet",
-      "type": "local",
-      "group": "codex-plugin-skills/work-pets/skills",
-      "installed_at": "2026-12-01T16:40:11.90232-05:00",
-      "file_hashes": {
-        "SKILL.md": "sha256:c63c98d67b6ad781a72a8f9837ba1fb5e2d2a8054a2562e4025890a97d8a0e67",
-        "agents/openai.yaml": "sha256:b031edf7b860302fc56ff938ee90906dd09e9d6c3e44447847a068417eaf80b9"
       },
       "layout": "directory"
     },

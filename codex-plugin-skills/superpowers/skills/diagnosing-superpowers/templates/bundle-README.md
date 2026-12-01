@@ -15,7 +15,7 @@ location.
 A scrubbed record of a coding-agent session that had superpowers installed
 and went wrong. It lets an agent or person who was not present decide
 whether superpowers contributed and, if so, what to change. The report
-inside states what happened with `path:line` evidence. By design it
+inside states what happened with `<path>:<line>` evidence. By design it
 contains no diagnosis of superpowers and no proposed fix; that is the
 reader's job.
 
@@ -41,7 +41,7 @@ reader's job.
 ## How to read it
 
 Start with `report.md` §1–2, then §7 (involvement) and the evidence lines
-it cites, then the matching turns in `transcripts/`. `path:line` references
+it cites, then the matching turns in `transcripts/`. `<path>:<line>` references
 point at the original files on the reporter's machine; the same line
 numbers are preserved in the condensed transcripts as `[L<n>]` markers.
 
