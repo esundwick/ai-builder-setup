@@ -9,12 +9,12 @@ You're tasked with translating the visual target image into a high-quality, inte
 
 ## Critical Overrides
 
-- Refer to the Plugin router the Product Design `index` skill before proceeding.
-- Follow [$critical-overrides](references/product-design/critical-overrides.md).
+- Refer to the Plugin router [$index](../index/SKILL.md) before proceeding.
+- Follow [$critical-overrides](../../references/critical-overrides.md).
 
 ## User Context
 
-Before starting, load `user-context` and run its preflight script when local shell access is available.
+Before starting, load [$user-context](../user-context/SKILL.md) and run its preflight script when local shell access is available.
 
 Use saved product URLs, Figma files, screenshots, reference images, codebase paths, Storybook, tokens, design systems, brand assets, component refs, browser preferences, and share targets as grounding material when relevant.
 
@@ -53,7 +53,7 @@ CRITICAL: THIS IS NOT GUIDANCE. THIS IS A CHECKLIST TO COMPLETE.
 
 3. Treat the resolved image as the design to recreate.
 
-4. If the provided design is a mobile viewport, build a mobile app. When creating a fresh local app for that case, use [local-prototype-preflight](references/product-design/local-prototype-preflight.md) with `--template mobile-app`. If it's unclear, default to desktop.
+4. If the provided design is a mobile viewport, build a mobile app. When creating a fresh local app for that case, use [local-prototype-preflight](../../references/local-prototype-preflight.md) with `--template mobile-app`. If it's unclear, default to desktop.
 
    Before planning or implementing with the `mobile-app` template, read its `AGENTS.md` and follow its runtime and component guidance.
 
@@ -97,7 +97,7 @@ Prioritize critical above-the-fold assets first, then reuse agents for supportin
 
     - CRITICAL RULE: Do not create custom inline SVGs, handcrafted SVGs, HTML element drawings, div/span shapes, CSS drawings, gradients, emoji, or text glyphs. Use the built-in Image Gen tool to generate assets and use the closest matching icon library for icons.
 
-9. Build the app starting with [local-prototype-preflight](references/product-design/local-prototype-preflight.md). Unless the user asks for a static mock, full production behavior, or a different scope, bring the app or website to life with:
+9. Build the app starting with [local-prototype-preflight](../../references/local-prototype-preflight.md). Unless the user asks for a static mock, full production behavior, or a different scope, bring the app or website to life with:
 
     - Working navigation, links, tabs, menus, and primary CTAs.
     - Functional inputs, filters, toggles, selections, and forms shown in the main experience.
@@ -113,9 +113,9 @@ Prioritize critical above-the-fold assets first, then reuse agents for supportin
 
 10. Run the local app.
 
-11. Capture the local app using the Browser Choice rule in the Product Design `index` skill.
+11. Capture the local app using the Browser Choice rule in [$index](../index/SKILL.md#browser-choice).
 
-12. Run `design-qa` as the blocking build gate.
+12. Run [design-qa](../design-qa/SKILL.md) as the blocking build gate.
 
     Steps:
 
@@ -129,8 +129,8 @@ Prioritize critical above-the-fold assets first, then reuse agents for supportin
 
 13. Handoff the app or website.
 
-    - Only hand off after `design-qa` passes.
+    - Only hand off after [design-qa](../design-qa/SKILL.md) passes.
     - Keep the prototype running locally.
     - Keep the local preview open for the user. In ChatGPT Work Mode, tell the user to inspect the prototype in the cloud browser; do not provide a clickable local URL. In Codex Desktop, provide the clickable local URL. Do not deploy to Sites unless the user explicitly asks to share, publish, or deploy.
     - After the preview handoff, use the shared build handoff from `critical-overrides.md`. Do not add a different completion message.
-    - Include the post-build iteration and share nudge from [critical-overrides](references/product-design/critical-overrides.md#build-handoff).
+    - Include the post-build iteration and share nudge from [critical-overrides](../../references/critical-overrides.md#build-handoff).

@@ -9,8 +9,8 @@ Manage the user's pet collection around stable pet IDs. Treat custom-pet sprite-
 
 ## Route the request
 
-- For a new pet, new unattached pet artwork, or validation and repair before a pet exists, load `create-pet`.
-- For a name, description, or sprite-sheet change to one existing custom pet, or to validate or preview that pet's existing sprite sheet, load `update-pet`.
+- For a new pet, new unattached pet artwork, or validation and repair before a pet exists, load [create-pet](../create-pet/SKILL.md).
+- For a name, description, or sprite-sheet change to one existing custom pet, or to validate or preview that pet's existing sprite sheet, load [update-pet](../update-pet/SKILL.md).
 - For listing, inspecting, selecting, turning off, downloading, or explicitly deleting pets, continue here.
 - For a genuinely mixed request, resolve the affected stable IDs first, then load only the focused skill or skills needed for the requested lifecycle states.
 

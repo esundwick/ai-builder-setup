@@ -11,7 +11,7 @@ happened. "Plan" here means any agreed course of action, not git commits.
    written during the session (tool calls that write under `docs/`,
    `plans/`, `specs/`, or any file the human named), a todo-list record whose
    meaning was established in the case file, or any numbered checklist in
-   assistant text. Quote each plan step with its `<path>:<line>`.
+   assistant text. Quote each plan step with its `path:line`.
 2. Mark structural events between the plan and its execution: compaction
    events identified during discovery, resumes, aborted turns, and associated
    session dispatches. Note their line numbers; plan drift right after one of

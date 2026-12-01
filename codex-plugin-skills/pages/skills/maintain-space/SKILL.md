@@ -7,7 +7,7 @@ description: Reconcile new evidence into existing ChatGPT Pages or a Space when 
 
 Use this workflow only for a request about actual Page or Space content. For self-contained writing or advice that does not refer to that content, answer in chat. When asked to draft, suggest, or review a change, return a proposal; apply it only when requested.
 
-Before any `edit_page` or `patch_page` call, read [Edit requests](references/write-page/references/edit-requests.md) in full and the tool's active schema, including for small fixes and recovery edits.
+Before any `edit_page` or `patch_page` call, read [Edit requests](../write-page/references/edit-requests.md) in full and the tool's active schema, including for small fixes and recovery edits.
 
 Before any write, resolve both the kind of change and its target. A role mentioned in Page text (for example, an owner) is not the Page's account owner. If multiple content targets or meanings fit the request, ask one focused question and make no write attempt. Explicit scope such as a named section or all sections needs no clarification.
 
@@ -28,8 +28,8 @@ Keep the current account useful as new work arrives. Each update should improve 
 - Check actual completion criteria before changing a checkbox. A merged PR or report of partial progress may not establish that the user-facing task is complete. Resolve conflicting evidence explicitly instead of silently choosing a status.
 - Keep active work easy to find. Move completed items to the existing completed area when that fits the Page's purpose; do not impose that layout on every document.
 - Refresh short parent summaries when child Pages materially change. Check whether new content belongs in an existing Page before creating a new one, and keep titles and links meaningful.
-- Preserve existing rich content and layout while updating facts. For charts or interactive summaries, update the underlying visual as well as nearby prose when supported; otherwise report the stale part. Read the [Page content catalog](references/write-page/references/page-content.md) when changing media, embeds, references, or layout rather than flattening them into text.
-- If the update reveals a broader organization problem, read `organize-space` only when that change is in scope; otherwise flag the specific follow-up. Do not turn a small fact update into an unsolicited tree rewrite.
+- Preserve existing rich content and layout while updating facts. For charts or interactive summaries, update the underlying visual as well as nearby prose when supported; otherwise report the stale part. Read the [Page content catalog](../write-page/references/page-content.md) when changing media, embeds, references, or layout rather than flattening them into text.
+- If the update reveals a broader organization problem, read [Organize pages](../organize-space/SKILL.md) only when that change is in scope; otherwise flag the specific follow-up. Do not turn a small fact update into an unsolicited tree rewrite.
 - Respect the destination's audience when using connected sources. Preserve relevant evidence without exposing private source content or links beyond the authorized audience.
 
 ## Apply and report accurately

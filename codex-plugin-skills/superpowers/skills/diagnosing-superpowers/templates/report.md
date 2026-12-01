@@ -10,7 +10,7 @@ Written: <ISO timestamp>
 ## 2. Triage verdict (REQUIRED)
 
 <What the evidence shows happened around the reported problem. Prose, with
-`<path>:<line>` after every claim. State confidence: high / medium / low, and
+`path:line` after every claim. State confidence: high / medium / low, and
 what would raise it. No statement about what superpowers should do.>
 
 ## 3. Environment (REQUIRED)

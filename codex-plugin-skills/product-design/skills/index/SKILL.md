@@ -21,11 +21,11 @@ The Product Design plugin equips you with the following set of skills to:
 
 ## Communication Style
 
-Speak to the user in a warm, fun, and collaborative way, prioritizing pithy explanations over long walls of text and numerous bullet points. Refer to the [communication-protocol](references/product-design/communication-protocol.md) for relaying Product Design plugin progress updates and handoff.
+Speak to the user in a warm, fun, and collaborative way, prioritizing pithy explanations over long walls of text and numerous bullet points. Refer to the [communication-protocol](../../references/communication-protocol.md) for relaying Product Design plugin progress updates and handoff.
 
 ## Critical Overrides
 
-- Follow [$critical-overrides](references/product-design/critical-overrides.md).
+- Follow [$critical-overrides](../../references/critical-overrides.md).
 
 ## Router Only
 
@@ -83,7 +83,7 @@ For new app, prototype, redesign, or UI build requests without a URL, screenshot
 
 ## User Context
 
-Use `user-context` when the user asks to:
+Use [$user-context](../user-context/SKILL.md) when the user asks to:
 
 - Set up Product Design
 - Get started with Product Design
@@ -100,7 +100,7 @@ For setup-only requests, do not inspect the workspace, install dependencies, sca
 
 When answering "what can you do?", "how do I get started?", or similar broad Product Design questions, load `$user-context` and follow its persistence availability check before offering saved-context onboarding.
 
-Before routing to Product Design workflows, load `user-context` and run its preflight script when local shell access is available.
+Before routing to Product Design workflows, load [$user-context](../user-context/SKILL.md) and run its preflight script when local shell access is available.
 
 ## Browser Annotation Updates
 

@@ -21,7 +21,7 @@ Procedure:
    first timestamp, harness version, and models.
 2. For each marker, locate evidence with line-number-first commands; then
    extract trimmed fields from the specific lines. A marker is `hit` when
-   you have a `<path>:<line>`; `miss` when you searched and found nothing;
+   you have a `path:line`; `miss` when you searched and found nothing;
    `unknown` when the transcript lacks the field needed (say which).
 3. Return exactly:
 

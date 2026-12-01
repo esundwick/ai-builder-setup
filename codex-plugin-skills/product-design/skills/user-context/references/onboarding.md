@@ -48,7 +48,7 @@ If the user provides screenshots or reference images, copy them into:
 $CODEX_HOME/state/plugins/product-design/assets/
 ```
 
-Give saved images clear names that say what they show, such as `payment-sheet-mobile-error-state.png` or `account-menu-open-state.png` in the user's asset directory.
+Give saved images clear names that say what they show, such as `assets/payment-sheet-mobile-error-state.png` or `assets/account-menu-open-state.png`.
 
 Do not save secrets, API keys, credentials, private tokens, or unsupported claims.
 

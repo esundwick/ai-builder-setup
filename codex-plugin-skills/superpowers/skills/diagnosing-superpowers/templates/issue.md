@@ -40,7 +40,7 @@ Evidence for involvement is below; it does not establish cause.
 
 ## What happened?
 
-<Problem statement, then the triage verdict, with `<path>:<line>` citations
+<Problem statement, then the triage verdict, with `path:line` citations
 rewritten as `transcript line <n>`.>
 
 ## Steps to reproduce
