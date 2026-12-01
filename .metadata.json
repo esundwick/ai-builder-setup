@@ -2,23 +2,21 @@
   "version": 1,
   "entries": {
     "acquisition-channel-advisor": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/acquisition-channel-advisor",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:04.732255-05:00",
-      "subdir": ".agents/skills/acquisition-channel-advisor",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/acquisition-channel-advisor",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:55.238269-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:bf40941ab7af6a128b1fa12f935588ff243aeee2c34fbb261e2ed2e4bd61bcb1",
+        "SKILL.md": "sha256:776b2be9cb3a3ad4c17edd8ab0682167846e1585057986c77aada783081ae754",
         "examples/conversation-flow.md": "sha256:64d80b09ea518274b28976d34cfd3ec6e641a8f8b293aa72eb8b8e1be1f73e9c"
       },
       "layout": "directory"
     },
     "activation-design": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/activation-design",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:04.81952-05:00",
-      "subdir": ".agents/skills/activation-design",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/activation-design",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:55.283258-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:b7291c09449bc3c298177060908615f7e6fca237bffe319193d0dce193b5a1be",
+        "SKILL.md": "sha256:5c2d05140c6eadc957c0ece3c385eb45adfc0a83c076a757a7b62ff7422b4cb8",
         "examples/sample-industrial.md": "sha256:7dc1fff349a2d824ef1c08d18dea501ca212c25b23c8285a08b07649b42abd11",
         "examples/sample.md": "sha256:5a66dbd6034d856bd737b35f92adef22ce46bc76e58cca0d9d098aefd5cff3b3",
         "template.md": "sha256:2e35c6c1fb9a22b122ed1bdcbc3a1c28df79916012dcd1ed7f9dedd1ecedda87"
@@ -26,30 +24,27 @@
       "layout": "directory"
     },
     "agent-orchestration-advisor": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/agent-orchestration-advisor",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:04.881507-05:00",
-      "subdir": ".agents/skills/agent-orchestration-advisor",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/agent-orchestration-advisor",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:55.343073-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:a711f800207b00129abf542212ec2efd4bfd72a6e805690e6c9111263bec5fea"
+        "SKILL.md": "sha256:61819955c93da4f2f5487947727ad19d62d18e3078f100b7f15018a32d1e2964"
       },
       "layout": "directory"
     },
     "ai-shaped-readiness-advisor": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/ai-shaped-readiness-advisor",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:04.94529-05:00",
-      "subdir": ".agents/skills/ai-shaped-readiness-advisor",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/ai-shaped-readiness-advisor",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:55.408533-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:4ab23d620423b7ff4573e0a0e03897c69c2a02635b3fd0d4b69f8bd449e24c87"
+        "SKILL.md": "sha256:460eb5ede9f06528891daea5502a62430829e87814c34e9eeafbe1bf54eb7da7"
       },
       "layout": "directory"
     },
     "altitude-horizon-framework": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/altitude-horizon-framework",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:04.991965-05:00",
-      "subdir": ".agents/skills/altitude-horizon-framework",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/altitude-horizon-framework",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:55.458839-05:00",
       "file_hashes": {
         "SKILL.md": "sha256:3da2db81608df8768086342b48248462b189e0867ab24edc185d113ca7da7674",
         "examples/sample-industrial.md": "sha256:ae51b03e07a4bc4fd4a5d882cc37447b435c2be0be14c4370d2458d4a768d743",
@@ -59,12 +54,11 @@
       "layout": "directory"
     },
     "ansoff-matrix": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/ansoff-matrix",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:05.034002-05:00",
-      "subdir": ".agents/skills/ansoff-matrix",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/ansoff-matrix",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:55.506973-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:f240e4121d0579548bfef386b6d7973272360c07f5ec65b4cb4b97a8c0b3fd5e",
+        "SKILL.md": "sha256:712c8e11b01d693a005ba095b74454f67a65cc086d1e7f3293e5942e9b35f1d4",
         "examples/sample-industrial.md": "sha256:32e5d30ad571fe2f67281d0523da3eb4cd43e220f94c7215f2cf3a490f93b1e4",
         "examples/sample.md": "sha256:1c012ad8fcd5b4e17e5c14c991bcc0595d403285bd2422229890812fe433ba98",
         "template.md": "sha256:d4e7a69580e5f8764c139a2bfd271035e7c17832c89d1f3947d9e14721736efc"
@@ -72,25 +66,23 @@
       "layout": "directory"
     },
     "assumption-mapping": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/assumption-mapping",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:05.073068-05:00",
-      "subdir": ".agents/skills/assumption-mapping",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/assumption-mapping",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:55.549036-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:83118811b0223224a0aff32b802eaba25b41eb50468b36311408bfde3504b5ec",
+        "SKILL.md": "sha256:00bae92057c6ba98fa5435562360cb6378c2a44db11b6ec78126a0400b651ff6",
         "examples/sample-industrial.md": "sha256:5434170a9e56f01fd5b4de29e93444ba84764521e341f7cb961f3169105f322f",
-        "examples/sample.md": "sha256:dad71de3bb2bce03f3c5111db422967c546ce93bd3f0fce38f2d9176f1e07a27",
+        "examples/sample.md": "sha256:9190a585c33e842f34328a4685394674d9824eddc6f18ab214164873e91c52bf",
         "template.md": "sha256:15337f9920ca8f4d7472b0aea7b02836ae620e821e5cb9a01d44ad661f2cffa3"
       },
       "layout": "directory"
     },
     "autonomous-investigation": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/autonomous-investigation",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:05.121548-05:00",
-      "subdir": ".agents/skills/autonomous-investigation",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/autonomous-investigation",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:55.596123-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:2aa342346a9a9591e660a6513c290ecec761a16092a9e68871f01f3c8cf74751",
+        "SKILL.md": "sha256:be69bafac6face283a6109df82df37371429e83bb690744a208c0976385ead9b",
         "examples/protocol-in-action-industrial.md": "sha256:b236393e865ad421284b3be6375ec053881d9c653c5e24a2acddf197147e7ffa",
         "examples/protocol-in-action.md": "sha256:da18c4aed6ffae694a1130a65b64cb821fc183436daa03858df3820e37c89d26",
         "template.md": "sha256:8a495e367a3b69c5be5e90d0871e31b65836eae802310032cfcaa9e22f2c4bad"
@@ -98,22 +90,20 @@
       "layout": "directory"
     },
     "backlog-refinement-advisor": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/backlog-refinement-advisor",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:05.154033-05:00",
-      "subdir": ".agents/skills/backlog-refinement-advisor",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/backlog-refinement-advisor",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:55.636478-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:df0c9f484e5d1bf50ad035de58bb1063989e74c61aa80c0aaed54f7ed4fbf5a6"
+        "SKILL.md": "sha256:ffcbd257f4ef74c38b11393b57c7498f12dea3fe86274d7f3171a85a9454b7d5"
       },
       "layout": "directory"
     },
     "battle-card-builder": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/battle-card-builder",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:05.198318-05:00",
-      "subdir": ".agents/skills/battle-card-builder",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/battle-card-builder",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:55.684164-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:b29d25cbf2965b28c4065e1b6db240375dfe15a36512b852322b370845c31714",
+        "SKILL.md": "sha256:f3162089c15ad6908882585bca7cd3d754057f335e0fe0a9bb17c8b546f78ef2",
         "examples/sample-industrial.md": "sha256:50f355eb4fbc5c1ad33a8d60a1c1c28b770cc472380f46e6899bd3ccd243a6e4",
         "examples/sample.md": "sha256:0affe6f7a1b454131beb1958ea048ffab82ff601c0ad1033c9f101bf83aa460a",
         "template.md": "sha256:2e92692b46394b7c80004765a51cc6004ee8254f80b8cd330f66d499874ca2da"
@@ -121,22 +111,20 @@
       "layout": "directory"
     },
     "business-health-diagnostic": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/business-health-diagnostic",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:05.239529-05:00",
-      "subdir": ".agents/skills/business-health-diagnostic",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/business-health-diagnostic",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:55.731721-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:3e8b433d28aba4b2698ee506bce745193540576ea51536dbc988d58a2510966b"
+        "SKILL.md": "sha256:1e0293e1eafe9d4de7b1969353dfe1aa664f902cf0805bb7db193b102915e772"
       },
       "layout": "directory"
     },
     "buying-journey-enablement": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/buying-journey-enablement",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:05.279351-05:00",
-      "subdir": ".agents/skills/buying-journey-enablement",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/buying-journey-enablement",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:55.779599-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:d8d262ff542efd56a50bee8bd3ce733dd222a0b9f8f1277e12b9db1272a657b0",
+        "SKILL.md": "sha256:88c17abcbb7d6225b1af86f2ea4d5bf353b30d6e14524209e8148690e765aff9",
         "examples/sample-industrial.md": "sha256:1c78705860e2c9366687f049404c2b8f7afe28c31527f6d2cdad4f214ad40060",
         "examples/sample.md": "sha256:9220b32f46f5dc896ed11b050b7d70579f06f872a8858317e5f8785f53a21aa6",
         "template.md": "sha256:df24ce211180085727df749d60907a88b3d74bbf965c60e6458d7c4850a219da"
@@ -144,12 +132,11 @@
       "layout": "directory"
     },
     "company-intel": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/company-intel",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:05.339978-05:00",
-      "subdir": ".agents/skills/company-intel",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/company-intel",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:55.850258-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:bdca2ccbb9dfffb1cbd6c32e5e53fbbd9cabae2369eadd799084dae8e733d922",
+        "SKILL.md": "sha256:74ddc5ae1f862982ffe8a82466a8ff118632bfb60ebe8b16423dc3d9890a792a",
         "examples/executive-signal-refresh-saas.md": "sha256:5a0c3702d094450c48df8b445c16a41a697fa941fa7aaea9146235d261617b31",
         "examples/executive-signal-refresh.md": "sha256:c3458a32229890cbe55eda4900914ee41018a0cdfad831ad59740aa14c74b7fc",
         "template.md": "sha256:37c74cf8c2181721e737cf8565520c12700213bfdd1f815c3a0276d846bbec59"
@@ -157,10 +144,9 @@
       "layout": "directory"
     },
     "company-research": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/company-research",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:05.386563-05:00",
-      "subdir": ".agents/skills/company-research",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/company-research",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:55.906706-05:00",
       "file_hashes": {
         "SKILL.md": "sha256:3513b2ff1249da4f93db786edd7b6eea139551142976044be9680ebb258c5ce9",
         "examples/sample-lifesciences.md": "sha256:b643509d4fae390e7084bef6a30a1e2a5f0a2d50bf5355cef8fe727ee10ade9e",
@@ -170,25 +156,35 @@
       "layout": "directory"
     },
     "competitive-analysis-process": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/competitive-analysis-process",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:05.431865-05:00",
-      "subdir": ".agents/skills/competitive-analysis-process",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/competitive-analysis-process",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:56.024751-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:11ff8bd9648bf6710ce3f865fef303682bf6035cbd2a084262381e5383f4e00d",
-        "examples/sample-industrial.md": "sha256:180c800ee6559052b049b49844213143e6323ed06e18fbd3099b52c8bd3010aa",
-        "examples/sample.md": "sha256:525b82aece64592971a5f4b112669f3111cfdb1ac9269d981189c2adf5619039",
+        "SKILL.md": "sha256:32d8416bba3d5f19c7ed0053d9faa669b33c1db283d4160b144e25142209a712",
+        "examples/sample-industrial.md": "sha256:d4b144a7c917469dad64711de7ecc3a68226f7bb9264ac5ad2f116f8b281fecd",
+        "examples/sample.md": "sha256:490120011434eda84defbc4f71e8026c72787cfb11f4bde0edcd3d8d5ba2efa8",
+        "references/battle-card-builder/sample-industrial.md": "sha256:50f355eb4fbc5c1ad33a8d60a1c1c28b770cc472380f46e6899bd3ccd243a6e4",
+        "references/battle-card-builder/sample.md": "sha256:0affe6f7a1b454131beb1958ea048ffab82ff601c0ad1033c9f101bf83aa460a",
+        "references/competitive-intel-watch/sample-industrial.md": "sha256:d428d60fef1367c9078ea00dae56ffdeed1db11a16e18a054b8e88e9927ea8b8",
+        "references/competitive-intel-watch/sample.md": "sha256:76d706bd8b55e3ec4b5cdc0f7b6ad85d9e06a10a48f71c6a3b5bb15165d90b63",
+        "references/competitive-research-snapshot/sample-industrial.md": "sha256:112faeb12ed33ce104570df54be92a52e6e7d7c3753d9c7095fd9f035580a45f",
+        "references/competitive-research-snapshot/sample.md": "sha256:cbc2ab135180f66d5c354205d0c81551b4205bd344c1837ec89c92138a878fda",
+        "references/market-landscape-scan/sample-industrial.md": "sha256:93caee93a251fcd0d598d6a85d72d14579652cd847952ce28dfbee1875aefa9e",
+        "references/market-landscape-scan/sample.md": "sha256:3c10547335fe93cc9d3cc12b8ec1efef2eab1129ae50bf942e296dfcf22518d1",
+        "references/pricing-packaging-tracker/sample-industrial.md": "sha256:4301f95dea091ffb1f0e72772de603357b15c9723aca6253db84e2b77c738c56",
+        "references/pricing-packaging-tracker/sample.md": "sha256:b4f2a714801facb6a1560787f6461d13109932f3d64413d6010e158f5305a634",
+        "references/voice-of-customer-miner/sample-industrial.md": "sha256:5e5eec751280769a49b8f603540a2a7148fdcae3c1daec6a0fa253c74e468273",
+        "references/voice-of-customer-miner/sample.md": "sha256:d927fcc463a1e4c995a570e1b290f64b020791460a407af043e3b1d57843f84c",
         "template.md": "sha256:50c31700dee8d6c189a6b83bfbcd2b8c801724751166078825a3f74fe2e10618"
       },
       "layout": "directory"
     },
     "competitive-intel-watch": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/competitive-intel-watch",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:05.473155-05:00",
-      "subdir": ".agents/skills/competitive-intel-watch",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/competitive-intel-watch",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:56.074842-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:995de9eb3b992d5926075df8cdf6107d057f50aae0edd08a0a7a37d2f4b90e55",
+        "SKILL.md": "sha256:a4a268cc36f76d380d9712b6d7e9faf2b51a53d19e7eb7537bbbd1202081ad94",
         "examples/sample-industrial.md": "sha256:d428d60fef1367c9078ea00dae56ffdeed1db11a16e18a054b8e88e9927ea8b8",
         "examples/sample.md": "sha256:76d706bd8b55e3ec4b5cdc0f7b6ad85d9e06a10a48f71c6a3b5bb15165d90b63",
         "template.md": "sha256:d079100a79e6d5f45d9011f702081123589a01e3ab0723eb8f6f9cc933800dfb"
@@ -196,12 +192,11 @@
       "layout": "directory"
     },
     "competitive-research-snapshot": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/competitive-research-snapshot",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:05.519619-05:00",
-      "subdir": ".agents/skills/competitive-research-snapshot",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/competitive-research-snapshot",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:56.12716-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:d02d6c352b398e25493bd42af2f7d3ef1813ac14efe4a3e83434de2a585ac79e",
+        "SKILL.md": "sha256:64cfe9d4b31f771088c374a985dc70fbf4b6003c4f96b2e577377dbeb70a4bac",
         "examples/sample-industrial.md": "sha256:112faeb12ed33ce104570df54be92a52e6e7d7c3753d9c7095fd9f035580a45f",
         "examples/sample.md": "sha256:cbc2ab135180f66d5c354205d0c81551b4205bd344c1837ec89c92138a878fda",
         "template.md": "sha256:f194df6152a0b16811f4d27673c0cc56d3c76bee98f304974d9dab71b90fea0f"
@@ -209,20 +204,18 @@
       "layout": "directory"
     },
     "context-engineering-advisor": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/context-engineering-advisor",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:05.576267-05:00",
-      "subdir": ".agents/skills/context-engineering-advisor",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/context-engineering-advisor",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:56.18603-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:ad2dc8d96153a3161974eb3261092c93763a360b09a892a5669ab1d6594bc7dc"
+        "SKILL.md": "sha256:4fe17a8e7d95aa3779b05073149eb01d323c074c1669cfde0481dc8205060b0a"
       },
       "layout": "directory"
     },
     "customer-journey-map": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/customer-journey-map",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:05.624472-05:00",
-      "subdir": ".agents/skills/customer-journey-map",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/customer-journey-map",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:56.234562-05:00",
       "file_hashes": {
         "SKILL.md": "sha256:338ed5dd93a9b804ff795f665a88b2e6577c35105e71cbf86d42034be53de957",
         "examples/meta-product-manager-skills.md": "sha256:4624dc0e6d1aa56e7cbdcf3db0f4c209ccb09f7dd044faeef6bc74dfaa39554a",
@@ -232,22 +225,20 @@
       "layout": "directory"
     },
     "customer-journey-mapping-workshop": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/customer-journey-mapping-workshop",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:05.671523-05:00",
-      "subdir": ".agents/skills/customer-journey-mapping-workshop",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/customer-journey-mapping-workshop",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:56.280099-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:8a7c584791e7886c760618373976f3611f729cd599743e4d71fc54b6f8fb40b7"
+        "SKILL.md": "sha256:a7225b6d223a06f8338e0b479404cfe0bf5ef127eafa7775243bc66632d9521b"
       },
       "layout": "directory"
     },
     "decision-rights-matrix": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/decision-rights-matrix",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:05.717043-05:00",
-      "subdir": ".agents/skills/decision-rights-matrix",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/decision-rights-matrix",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:56.324295-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:e2804ac6d124dd13adad4dfc37259b55a82daed98c24d8a0b1b0cc952287fb99",
+        "SKILL.md": "sha256:bc7eb8bde369e5bcad1cde8d222abb55bc3c55c4288619e91c7fcf6f51ef023c",
         "examples/sample-industrial.md": "sha256:5cfa3924611376094bca649068a3af5bece64053f98b6ffcd366295105b9e1c8",
         "examples/sample.md": "sha256:10a90e695a1007c8c7df9255ddbb10309073a50e41211634723a07536fc5c767",
         "template.md": "sha256:2df9bfb4a623bebac0d97b8c1bba764a5018b3e20a28e942a55f9263c4c33960"
@@ -255,53 +246,48 @@
       "layout": "directory"
     },
     "derisk-measurement-advisor": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/derisk-measurement-advisor",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:05.763653-05:00",
-      "subdir": ".agents/skills/derisk-measurement-advisor",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/derisk-measurement-advisor",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:56.37351-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:cbe64d79f2fac6d789b085ab3ebd776a9ccb6785582dfe39e40d8ffdbe751a39"
+        "SKILL.md": "sha256:25ca72cde877af6876d154d07ba426cd21004ca15b4f2b8a2a39d5dfaddbcea3"
       },
       "layout": "directory"
     },
     "director-readiness-advisor": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/director-readiness-advisor",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:05.806376-05:00",
-      "subdir": ".agents/skills/director-readiness-advisor",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/director-readiness-advisor",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:56.421341-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:4edf73b23a5aea76ede0072d6354eec27c1b50daddb30f606e390d0529eab91b",
+        "SKILL.md": "sha256:242f9c6cc17adcf8365f34aa3f1f5b6322b8ec5d1235235a2988d1379c022608",
         "examples/conversation-flow.md": "sha256:fdab6ec25ddec9d13f4c12f125dd94a897ee8c504f841ca8d8b8b572c4d546df"
       },
       "layout": "directory"
     },
     "discovery-habits-advisor": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/discovery-habits-advisor",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:05.846755-05:00",
-      "subdir": ".agents/skills/discovery-habits-advisor",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/discovery-habits-advisor",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:56.463894-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:30566531e69b2a2dfa9fdefe8647b3f855dbba94b1fc6547fc9e98f93bfde142"
+        "SKILL.md": "sha256:8044d40444ebefb8d329a021fc72d975adc2d8da5419e62382c7da4af6f1f2d8"
       },
       "layout": "directory"
     },
     "discovery-interview-prep": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/discovery-interview-prep",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:05.885311-05:00",
-      "subdir": ".agents/skills/discovery-interview-prep",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/discovery-interview-prep",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:56.509797-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:346d46699dfabf325ad54c05770eaef889c8de6887048f3814e2649ecb3ffd4b"
+        "SKILL.md": "sha256:db9c69d2de51d4f87769d78826f9e764a99b1de26c009cb2140f8152a3d3df0c"
       },
       "layout": "directory"
     },
     "discovery-process": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/discovery-process",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:05.934579-05:00",
-      "subdir": ".agents/skills/discovery-process",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/discovery-process",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:56.564468-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:6c9b1594f184acab4a727e7638d99fada62ffede08a1845cf268d8b3ac90f6e5",
+        "SKILL.md": "sha256:1eba9491d72c4af9b4c06cc831d6779bfee1e7df0eae120533982dc797a5088e",
         "examples/sample-lifesciences.md": "sha256:4c93b76763edfb88aeb3d7bbf3a2568b0248f56ab11ec622a88f7643ea9339fc",
         "examples/sample.md": "sha256:4f8a01cb7d125103110e5c29b875ec0d462b43afcc6546b020e88af9df3d25ac",
         "template.md": "sha256:c6d64160b50932ab7d0dfee937eed9a9cfc0d2ac8ff23ea39c95da9b270ad912"
@@ -309,12 +295,11 @@
       "layout": "directory"
     },
     "eol-checklist": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/eol-checklist",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:06.000734-05:00",
-      "subdir": ".agents/skills/eol-checklist",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/eol-checklist",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:56.62526-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:bbbadd3d00456f91b68ecb77f2127af4a07ca0dcc9aa58e97c0a7b63a136346b",
+        "SKILL.md": "sha256:690ebaa72048ae3003360186c1db2f2e55a8fbdb8c3304d91a9a73e2fed59cf0",
         "examples/sample-industrial.md": "sha256:017ac6fe684c1078d8d44704d2b4df4070276ad3ca9bfbb3e0449264a14d6d19",
         "examples/sample.md": "sha256:e56dc8f068360a5c95b1d8c185ec5d7fd07f6414352dd7b25f5b9f8772fd0d8c",
         "template.md": "sha256:7515734e772f0dacc173d0f5d9541a8315515be5a77a97fc74dd3b593c97fb78"
@@ -322,12 +307,11 @@
       "layout": "directory"
     },
     "eol-internal-enablement": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/eol-internal-enablement",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:06.062592-05:00",
-      "subdir": ".agents/skills/eol-internal-enablement",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/eol-internal-enablement",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:56.686412-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:363917ccf92c20f2378f1fed0affeee752e37c066c5a2f7541ed8948b23ed51d",
+        "SKILL.md": "sha256:d80474a519b124662c1d15926d242454e47a01a53f9fb09d10fbfd49f9e14ce3",
         "examples/sample-industrial.md": "sha256:ea6820fe8dab7535a2024647f6f0727955f665012e21300c930d16629c70766d",
         "examples/sample.md": "sha256:e748c29d1084b74ef0f9ee0ec365b03bd35924771b664ab16448f9e92554f739",
         "template.md": "sha256:6e5c5e859ca7b718d1c6689631a568bdfa770a0bbf62b8a302e2ea9b67c56165"
@@ -335,12 +319,11 @@
       "layout": "directory"
     },
     "eol-message": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/eol-message",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:06.11926-05:00",
-      "subdir": ".agents/skills/eol-message",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/eol-message",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:56.750254-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:779c5b27efd58a716354994b9155d8f3f3961c4c31d3dce3412af0e00d2df825",
+        "SKILL.md": "sha256:c074d0aeed0ac1b2a9466f28cf0b01699202b3bf98ab52e1e401ce79f46d32a3",
         "examples/sample-industrial.md": "sha256:c43340ed8c95357d870edeebc7808384ad0848a4613325475cf82909c3d150c2",
         "examples/sample.md": "sha256:dce438e05632bae5042168631b72e7516d1a52e972210daf5346375a05806d6a",
         "template.md": "sha256:c3f4e9d124c3dcedf40fa5fa01190b8ec27c2b5da48cc226e341f39defa75e0e"
@@ -348,12 +331,11 @@
       "layout": "directory"
     },
     "eol-process": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/eol-process",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:06.178896-05:00",
-      "subdir": ".agents/skills/eol-process",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/eol-process",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:56.818595-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:f1df7114207b045171c399f37957317baf2dbc3ac6add8662b94926869f9ff12",
+        "SKILL.md": "sha256:df32d2dfab17c7997ddb85f1f1d10c7e7463fe32dcfa67ceaa0bd82652794bd3",
         "examples/sample-industrial.md": "sha256:98bf97950660406ed5014d23468d6c74da886d8fbf8877320c0218943611ac6c",
         "examples/sample.md": "sha256:9eb7eeed88838853102649c5953b2767147e50c41b8f6ff974797ef84e963d28",
         "template.md": "sha256:873e837932e640681ce583609217d18168dc066c01159a0b772108be778e8e67"
@@ -361,22 +343,20 @@
       "layout": "directory"
     },
     "eol-readiness-advisor": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/eol-readiness-advisor",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:06.219687-05:00",
-      "subdir": ".agents/skills/eol-readiness-advisor",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/eol-readiness-advisor",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:56.865962-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:0e738cd516e828a43928850499240f9b206a48da85f383ab42c77249d4bc1e62"
+        "SKILL.md": "sha256:ba9625eaac3e2afcc001e3fb76389e07f13fd71482d95dc225c5ac01e8afb3f6"
       },
       "layout": "directory"
     },
     "eol-stakeholder-sequence": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/eol-stakeholder-sequence",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:06.275752-05:00",
-      "subdir": ".agents/skills/eol-stakeholder-sequence",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/eol-stakeholder-sequence",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:56.92624-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:420203a2aaaa77ce9d913927d5a539dfb85236d3998e8bd6365f27e5338fde1f",
+        "SKILL.md": "sha256:40c3755ae20244d3ce1d2ca19f63f92c8a40d46fe83f905ff0377d4f7bac350b",
         "examples/sample-industrial.md": "sha256:bc324e76a6dfcb776fed528772e5afc1b476c3a1567a459f3ed055c90f55898c",
         "examples/sample.md": "sha256:182259cc4a1b54574c3b04ab607f5e00f55e45a9b31eb709024f32d53c052894",
         "template.md": "sha256:e753084a0c58a9c8cdf715039462df2d189fda5a1c0ac0856c42ad1c36366096"
@@ -384,20 +364,18 @@
       "layout": "directory"
     },
     "epic-breakdown-advisor": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/epic-breakdown-advisor",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:06.321257-05:00",
-      "subdir": ".agents/skills/epic-breakdown-advisor",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/epic-breakdown-advisor",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:56.977683-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:244052238d2a0616fe7323610fde2f30b5749c43110d236c497c9d6e673a6dbe"
+        "SKILL.md": "sha256:c3f85de8ddf0d1cd860ae07f87b99db299ee714af9b25e65b6ed38752544970e"
       },
       "layout": "directory"
     },
     "epic-hypothesis": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/epic-hypothesis",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:06.366918-05:00",
-      "subdir": ".agents/skills/epic-hypothesis",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/epic-hypothesis",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:57.072215-05:00",
       "file_hashes": {
         "SKILL.md": "sha256:745140f00f5cf8822f85e04be42ffa53ff6c703c07ce897e48170cc5c2c4c552",
         "examples/sample-industrial.md": "sha256:4d49f8b40f4e9bd27132722f1223d12fcb578b04792cd5f1cf9cf980f7b9716d",
@@ -407,10 +385,9 @@
       "layout": "directory"
     },
     "executive-onboarding-playbook": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/executive-onboarding-playbook",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:06.4197-05:00",
-      "subdir": ".agents/skills/executive-onboarding-playbook",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/executive-onboarding-playbook",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:57.139757-05:00",
       "file_hashes": {
         "SKILL.md": "sha256:7891995ad4fececa609f9a85520093d00dc29a521045e1942cbe9213dc55ea17",
         "examples/sample-lifesciences.md": "sha256:e69ad369d070480ab8e6e7247a0493c1e566919ba315575e4ef5e97ab260553c",
@@ -420,31 +397,28 @@
       "layout": "directory"
     },
     "feature-investment-advisor": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/feature-investment-advisor",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:06.471998-05:00",
-      "subdir": ".agents/skills/feature-investment-advisor",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/feature-investment-advisor",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:57.204206-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:cf1092da6ed3c1c587572254ee184b151b70ccb5cd0731bf5487d2621abdc0c2",
+        "SKILL.md": "sha256:c768b07dc80928246e61d5d20a97b0de182700641a412aac8e1484c7a4f38941",
         "examples/conversation-flow.md": "sha256:c6d0e21a77b2662cc62abcb29b8ab9db92c4be7ea23a8bfb0f6774dc9d2dd1bb"
       },
       "layout": "directory"
     },
     "finance-based-pricing-advisor": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/finance-based-pricing-advisor",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:06.513038-05:00",
-      "subdir": ".agents/skills/finance-based-pricing-advisor",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/finance-based-pricing-advisor",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:57.257341-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:36388f2782377d7448d1ec8ada445e2a4a7e385f1e9b82c065143aacc07fb519"
+        "SKILL.md": "sha256:aae7148a03e8bab038ebd1519b70b8f5a996b9de8c8d433db0054f278f471776"
       },
       "layout": "directory"
     },
     "finance-metrics-quickref": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/finance-metrics-quickref",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:06.55444-05:00",
-      "subdir": ".agents/skills/finance-metrics-quickref",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/finance-metrics-quickref",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:57.306863-05:00",
       "file_hashes": {
         "SKILL.md": "sha256:cc6289876c7d1e098bf7bf7a4795041e144dc3506e6657e12ced75974ba3161b",
         "template.md": "sha256:fd1541613bacae0a4cd8a8d98dff927e81bfc315274d522404f9df372725587d"
@@ -452,24 +426,22 @@
       "layout": "directory"
     },
     "incoming-request-advisor": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/incoming-request-advisor",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:06.595961-05:00",
-      "subdir": ".agents/skills/incoming-request-advisor",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/incoming-request-advisor",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:57.355414-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:4981a6a6a11e619a19580199c90f448946205a6c27a15e12d11b0d0f79decd77",
+        "SKILL.md": "sha256:f48eefa0e4c60eb1f8701e0a666468e0d1b756ae7549ce9ae14621a7f429debe",
         "examples/conversation-flow.md": "sha256:2a6c5ab4baad7af05129d3c0b0c7b732f187f73b7d9c58c2b2ca18d009a84d1e",
         "template.md": "sha256:dc5b38dab8e6880a3502092f8d7406db3e8c04bc25e5e6b3fffe324cbb8a5ab1"
       },
       "layout": "directory"
     },
     "intel-discipline-advisor": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/intel-discipline-advisor",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:06.642543-05:00",
-      "subdir": ".agents/skills/intel-discipline-advisor",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/intel-discipline-advisor",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:57.408111-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:73db5cb8bd0dd2dc9e77bdcca671de5b1979e1fa815d806e1e629bfe2725dc3a",
+        "SKILL.md": "sha256:d345201cfd11b24a57a1c82a59d4eaa4331c57c96279d5da2181cc26d6040ab4",
         "examples/conversation-flow-industrial.md": "sha256:f594f3a1c83397f7337eb9ee5be37278c371a7043176f65848a0c527136ce122",
         "examples/conversation-flow.md": "sha256:8d6a02c3a183d5505f0f88b1b1517378d5c311c4bc63a1ff1c20a279498fb442",
         "template.md": "sha256:0bf7d7fe8b4eb8fa5b948df809e7bbd5cc989feb24918aa3df9b311b2b372e6b"
@@ -477,12 +449,11 @@
       "layout": "directory"
     },
     "intelligence-collection-disciplines": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/intelligence-collection-disciplines",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:06.701619-05:00",
-      "subdir": ".agents/skills/intelligence-collection-disciplines",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/intelligence-collection-disciplines",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:57.475186-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:bc247b338e4a6c3b02915323055dd1c404c7704c82e564c14e481718b3f59c5e",
+        "SKILL.md": "sha256:2d149fb5376a0e12cf20f0555d17093c0c398b941a19e12abc6ed65884d6be5a",
         "examples/sample-industrial.md": "sha256:67bbfbada09cbf5afd4dc9121e5c77bf524e0d6682d1592bb5a81ef9619ec128",
         "examples/sample.md": "sha256:5b0b00ca48d3028f4bf36c8d9d851221350f38171f74a0941bf3edd77453d604",
         "template.md": "sha256:2736bbb08a99c130e60015b9da5f433619b7d1f0434557ffbd141057ec94c483"
@@ -490,10 +461,9 @@
       "layout": "directory"
     },
     "jobs-to-be-done": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/jobs-to-be-done",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:06.75116-05:00",
-      "subdir": ".agents/skills/jobs-to-be-done",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/jobs-to-be-done",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:57.526397-05:00",
       "file_hashes": {
         "SKILL.md": "sha256:8677f17e76c98d8afbaabcf20e888c119d5ff073c6329a6d3d4c8c6fa78b7a86",
         "examples/sample-industrial.md": "sha256:64957624e99a43da6c283036d97cfa7a1eb06d60929d9632f2e3fa499df23a78",
@@ -503,12 +473,11 @@
       "layout": "directory"
     },
     "launch-metrics": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/launch-metrics",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:06.807507-05:00",
-      "subdir": ".agents/skills/launch-metrics",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/launch-metrics",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:57.58681-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:359b01bfc40e728169db6078fdfccb480cdbe96739eff3af7a9d2ac78e9f6046",
+        "SKILL.md": "sha256:db246603ff15c99ae140923b4247ca7aafdaf04fc8cc232d3fe1838074f23747",
         "examples/sample-industrial.md": "sha256:804988d242811c87f4ef95941f195337bf2812c2ee4260dcf661fb2f7fdfd5eb",
         "examples/sample.md": "sha256:94f7002265a0e72b25ef74d4d1df5211fde6826278b8561219bb58a7d74639b0",
         "template.md": "sha256:e9698dc5254f91d77e1052d332452fd1ffe0b9ca58e0d22f35cbd922fc2f6fc5"
@@ -516,12 +485,11 @@
       "layout": "directory"
     },
     "launch-plan": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/launch-plan",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:06.862215-05:00",
-      "subdir": ".agents/skills/launch-plan",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/launch-plan",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:57.649277-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:89430c66963a6b9948c8fa949baf55462b861b15431a2f532aee16ffe5cfb7bc",
+        "SKILL.md": "sha256:b7907dd76ab3b593910d7ea99c7ae97713efcd9b14aab4fff5c50d1b8a87d7e1",
         "examples/sample-industrial.md": "sha256:bc83af768b2d32b2d558206cbacd3db0a296f1f3fbe8cfc5185c5d9aee1906c5",
         "examples/sample.md": "sha256:8d28074680a5dc12ab7a36be57ca6d812085e162620f97f881e7b82b02dd3fbf",
         "template.md": "sha256:4ae4a78fe268b6b335633cbe742722ebe723d55c9fe8801ef7b7dcc076e16ca0"
@@ -529,34 +497,31 @@
       "layout": "directory"
     },
     "lean-ux-canvas": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/lean-ux-canvas",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:06.910696-05:00",
-      "subdir": ".agents/skills/lean-ux-canvas",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/lean-ux-canvas",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:57.711636-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:dd7c6d70853c921e8afe93edd0f3899d521a9f6b47d883612aa0796e728503bc",
+        "SKILL.md": "sha256:754f55d6c742ff839071f92e1c9a3c44388d78942f78024007663705ebeff7f0",
         "examples/sample.md": "sha256:82b03b6a4bdcd37e1d81f6533ad9c65dd9544ff135b4c4b78f54b979e27a92e9",
         "template.md": "sha256:62e69f52796325e312aad8aa775e2b5773062254acc32e71bd1d382543b1728e"
       },
       "layout": "directory"
     },
     "lifecycle-play-advisor": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/lifecycle-play-advisor",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:06.949725-05:00",
-      "subdir": ".agents/skills/lifecycle-play-advisor",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/lifecycle-play-advisor",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:57.763235-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:e003fe3deb70b09ac41dc3a829325c415c56647b891a8180ae829dbd87953f3b"
+        "SKILL.md": "sha256:47e4b9d43c12a694dbcefc9ada1583680d4fb9f15292c29d6d0d037643e4b27b"
       },
       "layout": "directory"
     },
     "market-landscape-scan": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/market-landscape-scan",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:07.004132-05:00",
-      "subdir": ".agents/skills/market-landscape-scan",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/market-landscape-scan",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:57.821643-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:aa1f7c745c9c17260315f148a55766bab4c949beb061106c4abf6d1d2945a689",
+        "SKILL.md": "sha256:e7f087058e150ff2f53dd8ea425520fdd6a39744d19e468cb69396ab393cc555",
         "examples/sample-industrial.md": "sha256:93caee93a251fcd0d598d6a85d72d14579652cd847952ce28dfbee1875aefa9e",
         "examples/sample.md": "sha256:3c10547335fe93cc9d3cc12b8ec1efef2eab1129ae50bf942e296dfcf22518d1",
         "template.md": "sha256:df58c0575a43e0eae761a137c96818a67d6ec274790e9e821d213ac68d702bb9"
@@ -564,12 +529,11 @@
       "layout": "directory"
     },
     "message-house": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/message-house",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:07.050295-05:00",
-      "subdir": ".agents/skills/message-house",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/message-house",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:57.876423-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:4b4a2e7ef5dc25fd2ad1c3e1255598cda23b142e3faaa9301263a93f04ab8fd6",
+        "SKILL.md": "sha256:65b272ce5efacccc86efa1e8a121b7b0e1a321487522b42547c11fdc9431de36",
         "examples/sample-industrial.md": "sha256:a8c8b367c307d3c8cee6331ab7b350e749695d84131cd7779bc92963f7064293",
         "examples/sample.md": "sha256:8b84a095e427d56f36a76d3117e97717fce3451f7ceda5c942da129ea8e861a3",
         "template.md": "sha256:147cae72e0fcc8621e4ce1ff4b795aef86ffe996adb6d0ccfd041cc1436be9ce"
@@ -577,34 +541,31 @@
       "layout": "directory"
     },
     "opportunity-solution-tree": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/opportunity-solution-tree",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:07.095936-05:00",
-      "subdir": ".agents/skills/opportunity-solution-tree",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/opportunity-solution-tree",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:57.931978-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:2c63ecd4e04fdad4a9d21c862466f6dd6606cd990ea5f3981ec7cff2d2a1be4d",
+        "SKILL.md": "sha256:a1e07c19f0762ad19e4f43dc6915edd3768e313b10400199103adb0fe29938cc",
         "examples/sample.md": "sha256:c7020533da8f7cd07c2504f211977a770c2d08bbf5bd7fc0b70afb92c1460a1c",
         "template.md": "sha256:e5aa8f58c99b4287f210db4a0466ddfc92da1b50b18785b538b6e0ded4eca8db"
       },
       "layout": "directory"
     },
     "organic-growth-advisor": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/organic-growth-advisor",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:07.157871-05:00",
-      "subdir": ".agents/skills/organic-growth-advisor",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/organic-growth-advisor",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:58.003422-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:9931cc71021792185fd15e1e8635e909a9ef715181ea20d15b425bc02c12191a",
+        "SKILL.md": "sha256:cb66acfc0637786a1b9b2849d00b6840c8d5b0292acafdb2b8c2d07637a2d821",
         "examples/sample.md": "sha256:a300396cd9b42344107d3336039f0a35daa928e11c00036947eb18bdf448078b",
         "template.md": "sha256:b7094db5352f6fd828fbc11d04ee783de2dece486372f90501a4fe8886fda944"
       },
       "layout": "directory"
     },
     "pestel-analysis": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/pestel-analysis",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:07.20759-05:00",
-      "subdir": ".agents/skills/pestel-analysis",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/pestel-analysis",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:58.062089-05:00",
       "file_hashes": {
         "SKILL.md": "sha256:78b9aea0238e7ef47cbd3b4c8775da7e193da0784fe10d1a304fcb0b37255492",
         "examples/sample-lifesciences.md": "sha256:ac104d768f521a5d22a222a6d7741ef332b3b0c14ae4616b7f88cac4d1f4b7e1",
@@ -614,12 +575,11 @@
       "layout": "directory"
     },
     "pestel-delta-monitor": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/pestel-delta-monitor",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:07.254285-05:00",
-      "subdir": ".agents/skills/pestel-delta-monitor",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/pestel-delta-monitor",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:58.116919-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:71e5fc801ab179b78df319d6b02b8a51787b7e8579212d9312f9c0aed835e926",
+        "SKILL.md": "sha256:1008973874583d0067f08707adce713cd183fc68929d068c52aacadef418dcc4",
         "examples/sample-industrial.md": "sha256:318e8cd9c280f65d01016648f8bcc2e948218fbc6ee1acc9eff18fb44bd9bf20",
         "examples/sample.md": "sha256:a3d4eeb716c2be61a653c677926a858da1bb3c9e1aea31707ae83477d470b68d",
         "template.md": "sha256:49096c0bd28045226f9ed3fbf7eb54703fb483390734f628fc9275848cfdeae5"
@@ -627,12 +587,11 @@
       "layout": "directory"
     },
     "pm-role-charter": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/pm-role-charter",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:07.29527-05:00",
-      "subdir": ".agents/skills/pm-role-charter",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/pm-role-charter",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:58.165865-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:300628ff59a5fb4ef5ecfa635a1780415759435b4a8500e23b3c7d80b789324d",
+        "SKILL.md": "sha256:222ed4e2beb09871f81c8820978a893e9d5147a2dbabe95a71d98fb36dd39e54",
         "examples/sample-industrial.md": "sha256:db2d62cc4e68f2eb34974d087b9cfe405f69f6c6ab788589aad2898857e14971",
         "examples/sample.md": "sha256:b976e118d3a1cd04290171b77f394706491cc39bb8b5d9a9c4ff4d5e7c7f99e1",
         "template.md": "sha256:3bdd4a901c598e79479f050b5fac682832fe8b9cf91b3f264de4cb7c3f2bc066"
@@ -640,32 +599,29 @@
       "layout": "directory"
     },
     "pm-skill-creator": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/pm-skill-creator",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:07.335406-05:00",
-      "subdir": ".agents/skills/pm-skill-creator",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/pm-skill-creator",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:58.214994-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:2e364e2d4f3bc26a21e44cef0caf4ab45f2bfe91bf524f6a833d2860d69db877"
+        "SKILL.md": "sha256:3677e47fdf619e3567ade9cf6c3b6efe4ed2afc271a78f60caa1b3c2efba4781"
       },
       "layout": "directory"
     },
     "pm-skills-navigator": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/pm-skills-navigator",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:07.380829-05:00",
-      "subdir": ".agents/skills/pm-skills-navigator",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/pm-skills-navigator",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:58.265964-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:1780fa42796e1c7c12c242af4dede8f9f81163dfe6f1d4fbc81a88d304e5ed86"
+        "SKILL.md": "sha256:bca3a576b5c57e23d8a6633e7cdb7e77b036c3da9ba608b7741236d8901f5da4"
       },
       "layout": "directory"
     },
     "pol-probe": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/pol-probe",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:07.421861-05:00",
-      "subdir": ".agents/skills/pol-probe",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/pol-probe",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:58.323128-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:1f651d2e2534071f3d85ea4120b5dfa404b831c6ab83a44dbbf09c181f997493",
+        "SKILL.md": "sha256:dfb429998e3ae1080d0e88a3490940256a8a61865c59ead525280ab9c1436119",
         "examples/sample-industrial.md": "sha256:61ff5882b4294b20307210acdf1c0155c02bc279313bc610b1f7cd3d7eb19428",
         "examples/sample.md": "sha256:5b8e01b546fff34b0fb66e93d133ad6ca319360bd7c167584570731815864045",
         "template.md": "sha256:375600227542f23b6efb5c7c181ef2280e71225d64afe6df5aff666d3f8080f3"
@@ -673,22 +629,20 @@
       "layout": "directory"
     },
     "pol-probe-advisor": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/pol-probe-advisor",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:07.461476-05:00",
-      "subdir": ".agents/skills/pol-probe-advisor",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/pol-probe-advisor",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:58.375717-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:b7996a157c37c5c071236da4dba76e0f740cbb2cd9be71e264256dc593fae680"
+        "SKILL.md": "sha256:a4f766e802eee1639435695c5048d933f2aba9f59eb1e8988ef3150e05de5640"
       },
       "layout": "directory"
     },
     "porters-five-forces": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/porters-five-forces",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:07.509938-05:00",
-      "subdir": ".agents/skills/porters-five-forces",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/porters-five-forces",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:58.429445-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:eb24ecb628f42993bde6d0d19b6f6df4a76de11f54bc67e86952d6244715d725",
+        "SKILL.md": "sha256:7a9b599edc1415792ff490c196d8804f0317651da3efa6844ecd35395ad67f10",
         "examples/sample-industrial.md": "sha256:14a939965e6a0e6320021fcb9b10c77801d8e2595c7aa8967748fdd58f68c64a",
         "examples/sample.md": "sha256:a40a9a1c26f5ecff1f89a17ea124ab460c1ac622a9bcc9adb8acd7a3834ae98a",
         "template.md": "sha256:52d6a7694c5f4bb70f051b1243a03b154d644dc0513eda7515d9297173e98f7d"
@@ -696,10 +650,9 @@
       "layout": "directory"
     },
     "positioning-statement": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/positioning-statement",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:07.549711-05:00",
-      "subdir": ".agents/skills/positioning-statement",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/positioning-statement",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:58.475644-05:00",
       "file_hashes": {
         "SKILL.md": "sha256:44d46a65fa95871cf978f6863650c95be92f135f635f0197866344087b374909",
         "examples/sample-industrial.md": "sha256:e2ebb31cb31e6e4a1ee87bfb55da89a9755d847459eddbb29319d540fe344e7c",
@@ -709,22 +662,20 @@
       "layout": "directory"
     },
     "positioning-workshop": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/positioning-workshop",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:07.592552-05:00",
-      "subdir": ".agents/skills/positioning-workshop",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/positioning-workshop",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:58.524453-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:0749a3de3fa7116a1ab70df87d52a0d4dd5d2dcf85135b75f72cc07e655f4493"
+        "SKILL.md": "sha256:a348259b0ff91f14ced64b2339ce92fafdcd7800bedec3cecc490db5566675b2"
       },
       "layout": "directory"
     },
     "prd-development": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/prd-development",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:07.682099-05:00",
-      "subdir": ".agents/skills/prd-development",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/prd-development",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:58.62428-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:b1cded8baeddf7557fe1b9b31f68e218ed95a2479e2f1046468487f68fdfafad",
+        "SKILL.md": "sha256:c40e74688021e51f89383e01924dac7fee2ff6a47eb46ca6ea164fb156e3a30f",
         "examples/sample-industrial.md": "sha256:968a1732b7954fa3af71d8571ecc882ccfc09a3e0e195695eb70715e5e9ebbcd",
         "examples/sample.md": "sha256:4063d1b48ddf21a1db3cc2ac70759ed4c5fe80b41a35c594061d031b341788f9",
         "template.md": "sha256:d1e893d83bba14faaf55237dc96adf85035ae82c306584275fd794af9080311e"
@@ -732,10 +683,9 @@
       "layout": "directory"
     },
     "press-release": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/press-release",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:07.725546-05:00",
-      "subdir": ".agents/skills/press-release",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/press-release",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:58.679897-05:00",
       "file_hashes": {
         "SKILL.md": "sha256:1c972b1f2794b64b456892692385a67c30a645a37a03d0df07dacad923186f0a",
         "examples/sample-industrial.md": "sha256:e49beb5f2ac7414aa9084cb694aad26471a7162d6f12714d0b60703ab5921754",
@@ -745,12 +695,11 @@
       "layout": "directory"
     },
     "pricing-packaging-tracker": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/pricing-packaging-tracker",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:07.768524-05:00",
-      "subdir": ".agents/skills/pricing-packaging-tracker",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/pricing-packaging-tracker",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:58.73453-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:9d8b32f578645d64d51cd7a1774f0131b173c301c55477ed5fea1b186e2d51ff",
+        "SKILL.md": "sha256:96eee3ba5fdc82f8c2e22fed478ecb17d8ac549cc3b1837df36626c1c7b490bd",
         "examples/sample-industrial.md": "sha256:4301f95dea091ffb1f0e72772de603357b15c9723aca6253db84e2b77c738c56",
         "examples/sample.md": "sha256:b4f2a714801facb6a1560787f6461d13109932f3d64413d6010e158f5305a634",
         "template.md": "sha256:34655be53295e145f170fe829fc3debcfb7c9fd0af0b08223a285091cfeeb14b"
@@ -758,32 +707,29 @@
       "layout": "directory"
     },
     "prioritization-advisor": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/prioritization-advisor",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:07.805369-05:00",
-      "subdir": ".agents/skills/prioritization-advisor",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/prioritization-advisor",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:58.784989-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:8c1f7698a39dd5f3a888d84b05bcb703657cf1ee6f169fa89d61ef87393acd70"
+        "SKILL.md": "sha256:f741d84e21a2c567b489f1c937b149f17a5368d70d793e7492af717630cc98e3"
       },
       "layout": "directory"
     },
     "problem-framing-canvas": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/problem-framing-canvas",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:07.847366-05:00",
-      "subdir": ".agents/skills/problem-framing-canvas",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/problem-framing-canvas",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:58.838945-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:51a5a716790dd3c3a0e54934717df0737b277aa47ad2a22c33ca2ab490880d9c",
+        "SKILL.md": "sha256:a9d6df889860a637e1a2576aed5bf4594d93c7e35f015a317553d6d84a27fc76",
         "examples/sample.md": "sha256:f12390472e1bb1d47c6824a6b3fbf8c013b4976f84b8d7930775021a928552b6",
         "template.md": "sha256:eef1154f044425d67daebccfcbc8dc99db2fbdbe13922e97411262626255a78e"
       },
       "layout": "directory"
     },
     "problem-statement": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/problem-statement",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:07.887593-05:00",
-      "subdir": ".agents/skills/problem-statement",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/problem-statement",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:58.899906-05:00",
       "file_hashes": {
         "SKILL.md": "sha256:bd55dc2c0c1cca2c1d0bf4da874667d5e256700759aa2f18b72835314cbe9ec1",
         "examples/sample-industrial.md": "sha256:af04b48704ec802ab279fe3eb98699e8f9f0e295a9248c1ee30179aa3c730c9d",
@@ -793,12 +739,11 @@
       "layout": "directory"
     },
     "product-lifecycle-plays": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/product-lifecycle-plays",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:07.945827-05:00",
-      "subdir": ".agents/skills/product-lifecycle-plays",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/product-lifecycle-plays",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:58.96842-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:f917b60fa143cde875092129f54e4307c4dc7fef7b9260fa5f377a15f63cb6fc",
+        "SKILL.md": "sha256:c1551c038adb22c85d08b2c2a981c9a66ad204c3a377b5972a86a4bde97b9284",
         "examples/sample-industrial.md": "sha256:bb9533e54bf2584a24b9b8f29102cdab33ffa1263fc528595057e59cd6b6924e",
         "examples/sample.md": "sha256:23919bb2a70a1ff79f490129828f6b66ff91706fd5840f03a73e20fbe351e030",
         "template.md": "sha256:df3c67ecd88e38e72c9119eaf5e04a58083855c3b608e1e05d4d91f2add0b2d9"
@@ -806,12 +751,11 @@
       "layout": "directory"
     },
     "product-sense-interview-answer": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/product-sense-interview-answer",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:07.99305-05:00",
-      "subdir": ".agents/skills/product-sense-interview-answer",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/product-sense-interview-answer",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:59.024934-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:2171f3fe92120e5830432417245082c297444c03a1b86a2fd0feb4289e99d86b",
+        "SKILL.md": "sha256:871c894e272c593994e34aaf8a15efc4d51468d5cf94db14c40db662e0c14d37",
         "examples/diagnose-metric-drop.md": "sha256:a161df3790361317dc1f40856c6a6cbf3e498674574e3722c239d6f466213629",
         "examples/improve-youtube.md": "sha256:9f6f766857beda329e504864b6633661348d037a54710fc6a5ae08d680262e53",
         "template.md": "sha256:04d0ecaa577cb9f9676a1c925323d6604919e3b62bb94afb61d47996bfed1592"
@@ -819,12 +763,11 @@
       "layout": "directory"
     },
     "product-strategy-session": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/product-strategy-session",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:08.041849-05:00",
-      "subdir": ".agents/skills/product-strategy-session",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/product-strategy-session",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:59.085238-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:11988d60a6dceebef445ea7dbd3176c41be9c55eb113293d0d7f213184f7f8dc",
+        "SKILL.md": "sha256:73039d36abbcd508a17020c6591cc172f2695458240c144e7a76c36607e23961",
         "examples/sample-lifesciences.md": "sha256:3ab91d3f8cf09542cb4087afcf17542894cf20023fce9f66de43fd58c04148ee",
         "examples/sample.md": "sha256:67c7ef4e28a416776022a1d34afa2cc446470bec54653a61fece4adb9e9b5d4f",
         "template.md": "sha256:4eeaa60ec253dd7d2def4994fb8625311f2289b38153b321862bc86e3759e5bb"
@@ -832,10 +775,9 @@
       "layout": "directory"
     },
     "proto-persona": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/proto-persona",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:08.093133-05:00",
-      "subdir": ".agents/skills/proto-persona",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/proto-persona",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:59.141032-05:00",
       "file_hashes": {
         "SKILL.md": "sha256:0fbc24f3c1086f1d22a7698ede31020ee9247129afb42f973f30f78eb5d2cea8",
         "examples/sample-industrial.md": "sha256:8e774c8fe999d4a454a9ea4a9031ccc3cb6f21626e396779ece48ca6067bb828",
@@ -845,10 +787,9 @@
       "layout": "directory"
     },
     "recommendation-canvas": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/recommendation-canvas",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:08.145774-05:00",
-      "subdir": ".agents/skills/recommendation-canvas",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/recommendation-canvas",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:59.200957-05:00",
       "file_hashes": {
         "SKILL.md": "sha256:bc06e2a209e2b4e8eda7183cd94c8bc1d041db142a29a21a1f5999867d06cd8b",
         "examples/sample-lifesciences.md": "sha256:71b136f52c37e20f5eba1709e8d4ec3d12067ab81a892db3c707edf42d309cc6",
@@ -858,12 +799,11 @@
       "layout": "directory"
     },
     "release-readiness": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/release-readiness",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:08.188798-05:00",
-      "subdir": ".agents/skills/release-readiness",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/release-readiness",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:59.252836-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:ddbcd296bb2619c5ef5f44337049f1f58cd096f1a82198c586c8118ae11b9c7c",
+        "SKILL.md": "sha256:1a51673c9fe44b311585c9ac3af1846254d0c24a4528c8e60dd017440e8d79a4",
         "examples/sample-industrial.md": "sha256:0d3a0c54beaa3ee578786378fe3d3adb558ed6bfce2413148454f9fcd30b2e9e",
         "examples/sample.md": "sha256:4c55db418817f9ad4d5a85d4a66461ace5bb0ae6a624b04aa0df0cd59f9c4340",
         "template.md": "sha256:20ba088511eb563644b660ce9bc683c1fbec1d3101b338cc5faa89bafe3d8430"
@@ -871,12 +811,11 @@
       "layout": "directory"
     },
     "research-synthesis": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/research-synthesis",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:08.237245-05:00",
-      "subdir": ".agents/skills/research-synthesis",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/research-synthesis",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:59.309388-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:03e9bc97994a11456c6a8d99684f0572e6651adccd00b89b16a8dad06bc1984c",
+        "SKILL.md": "sha256:1198ffca9b52d71c177b84ba22ad0427343aee564f6d00cd68ae80dcfb7caead",
         "examples/sample-industrial.md": "sha256:71d9dcade315b351e9699a1c0d5912379bd21cda583bb3f140fe1f153f9952f8",
         "examples/sample.md": "sha256:f2d651543af069ff2da882270797b951f6e1df7c59791bd2ebe2ea10281c1d30",
         "template.md": "sha256:523dc830886290a7561cfc8112e6100eaf420019756c1a2a4959286f09afb215"
@@ -884,33 +823,30 @@
       "layout": "directory"
     },
     "retention-diagnostic-advisor": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/retention-diagnostic-advisor",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:08.271976-05:00",
-      "subdir": ".agents/skills/retention-diagnostic-advisor",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/retention-diagnostic-advisor",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:59.357596-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:7eacb2de24dbe991e828c50426b61ed0d18dfc7e496645a8e9c448444e96d9d9"
+        "SKILL.md": "sha256:993ee0d9943710e0bfd816af0e7df4cee2c5573eb0a0311b26c4ffd1e553377b"
       },
       "layout": "directory"
     },
     "roadmap-planning": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/roadmap-planning",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:08.320226-05:00",
-      "subdir": ".agents/skills/roadmap-planning",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/roadmap-planning",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:59.420375-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:a47a32e1012e7c223916bb5ed54541c873405f976b90fd4f5a991ac1ab72b198",
-        "examples/sample-industrial.md": "sha256:3c4b57f8a7a6e6a908abf090cb3461dde41e42ff8fc02decaf028c1519d5fc56",
+        "SKILL.md": "sha256:328eaabe14e66f19afaa96fd4c4d33425a57c3f200c2110d3e539091081377d7",
+        "examples/sample-industrial.md": "sha256:b2834cbe74e58a3bb396a8eee77a89df7432ac40020d716bb0b988c20c59e1c1",
         "examples/sample.md": "sha256:2ed573c99d67b6a7ce4819cea5255207a283701c2214ce4de8d1dfcdb3cb5a6b",
         "template.md": "sha256:12f5121aacf8320cfa7af73c264ebc3b9ddc73637b26e1eb8115dcf53e1359ad"
       },
       "layout": "directory"
     },
     "saas-economics-efficiency-metrics": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/saas-economics-efficiency-metrics",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:08.387996-05:00",
-      "subdir": ".agents/skills/saas-economics-efficiency-metrics",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/saas-economics-efficiency-metrics",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:59.502061-05:00",
       "file_hashes": {
         "SKILL.md": "sha256:0e6d093d140ea56e0bf733b671d7a22415c67f8a2b0dcde8a3f129587be8660e",
         "examples/cash-trap.md": "sha256:acc3f0b9938d998577854008772524b1c166b495c4eae714bbb581828bf6046c",
@@ -920,10 +856,9 @@
       "layout": "directory"
     },
     "saas-revenue-growth-metrics": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/saas-revenue-growth-metrics",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:08.445042-05:00",
-      "subdir": ".agents/skills/saas-revenue-growth-metrics",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/saas-revenue-growth-metrics",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:59.573157-05:00",
       "file_hashes": {
         "SKILL.md": "sha256:db11f14d62c3740c29cfa9a18e90f1bb282433413b9f1938ac8638226f61bb70",
         "examples/healthy-saas.md": "sha256:d8913c3a9eff73e14afd3c92575915fb39bbafd92ccbcf2dd50b6ada89996565",
@@ -933,12 +868,11 @@
       "layout": "directory"
     },
     "sales-value-narrative": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/sales-value-narrative",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:08.490531-05:00",
-      "subdir": ".agents/skills/sales-value-narrative",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/sales-value-narrative",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:59.631974-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:24e9c012ed6647f2979109c0ba7e3240ab6528ac1f7187277f8252cf36fc05d8",
+        "SKILL.md": "sha256:6d76a88c344bc6cd0c42531bcb32ffcefefc1858ac0dd5c27248421d2cff3b9a",
         "examples/sample-industrial.md": "sha256:77b12383d2a803c50a9b011b527cac398a7a88a4296555057b9ce22db4e3a1bc",
         "examples/sample.md": "sha256:bd76906a7d4b9155ab5564e9658a641a2f3c1c9d2172043e6a0ceace77b79318",
         "template.md": "sha256:c2f885a7eb1007eda165b6f28fd0b4146eb9f582c6306f9920ea7e29ee5debee"
@@ -946,24 +880,22 @@
       "layout": "directory"
     },
     "skill-authoring-workflow": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/skill-authoring-workflow",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:08.533732-05:00",
-      "subdir": ".agents/skills/skill-authoring-workflow",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/skill-authoring-workflow",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:59.686276-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:64688c6e54ea792e64e00c42674e412966703237e74f92855f41dcbe961fbe36",
+        "SKILL.md": "sha256:e0ea9764ec2c0b83b23e28b86f7e68d8c78c6644651f99b414e41e438e0187f9",
         "examples/sample.md": "sha256:2b141a2d1f153dce763782acc960bd30a6b8cc8b5ff6eef29cfe34671be2b95c",
         "template.md": "sha256:65a2e18a29796caa1a23023ce5daeb2a3003b9c76b7d45ebdb9aa5ea16f3aed3"
       },
       "layout": "directory"
     },
     "sprint-planning": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/sprint-planning",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:08.574237-05:00",
-      "subdir": ".agents/skills/sprint-planning",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/sprint-planning",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:59.737145-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:bbf76c2ab5e42088a7ac055b64d25233d7d62c2bdfd810053b9df24c92f52107",
+        "SKILL.md": "sha256:712d9838e7639776b73e31d278cdbd08431e493e0739802bb013b1d0df9d4e43",
         "examples/sample-industrial.md": "sha256:218a28caa77a4d4f1c20a4736a3cef2ba80b37b25fe728c310b84015a9955f5f",
         "examples/sample.md": "sha256:4042a3091156c42c0b39a36b8f788b2ff1675a3ac6f335d818a0f0676e462ddc",
         "template.md": "sha256:2316dc2e1142b7fe2c2306eb8ffbf9ceebcb8093ad0af4537b273a501d19cf9f"
@@ -971,22 +903,20 @@
       "layout": "directory"
     },
     "stakeholder-engagement-advisor": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/stakeholder-engagement-advisor",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:08.613751-05:00",
-      "subdir": ".agents/skills/stakeholder-engagement-advisor",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/stakeholder-engagement-advisor",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:59.787971-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:1546cde1f8e3ac0645e1a38d92063a2887114621ff236114f22246dc4669a8d1"
+        "SKILL.md": "sha256:0817bf8012a8ac441213d39b849fb686ad7dad1516dae72d42f98b3ea6098b97"
       },
       "layout": "directory"
     },
     "stakeholder-identification": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/stakeholder-identification",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:08.661027-05:00",
-      "subdir": ".agents/skills/stakeholder-identification",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/stakeholder-identification",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:59.846652-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:ff19d748bce63bfa4f0115dc66defc1f8df2f4773f526d673bd7f1c53753531f",
+        "SKILL.md": "sha256:ed1af12b0e744ad147314b873ad19cb9a875b292384f804f0fb4f98e673ae1ad",
         "examples/sample-industrial.md": "sha256:781357ac2e59c28654e110b5bbf58cbddbe460eb9902a48e31ceb8486e191b4c",
         "examples/sample.md": "sha256:7c6cad91be93597f4fcd7bd70f7069feadcc89dc6a9df0135f57be151c527c39",
         "template.md": "sha256:9a312a2f082ff773bc8a8ad43570515cb4ccebfe4e61008b9d6f2669dae7c89c"
@@ -994,12 +924,11 @@
       "layout": "directory"
     },
     "stakeholder-mapping": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/stakeholder-mapping",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:08.710498-05:00",
-      "subdir": ".agents/skills/stakeholder-mapping",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/stakeholder-mapping",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:59.907926-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:782e057eea19fc295fee346ae34045bf4cc7f61efb4761636a6ac77c6ca807d6",
+        "SKILL.md": "sha256:cc6fc669af1630b6c8bf6de81dd9c0d37ce0be10fde851aae209affd9a208e17",
         "examples/sample-industrial.md": "sha256:ac5ab2749a5aa50c1d896f162a93872588211eb03a79222d2cb22c6630c5f1d3",
         "examples/sample.md": "sha256:4d69abd0a625f22c7051b39825945a51eb1a723fde9327fa45a4d22bbcc34186",
         "template.md": "sha256:a58041e26829c13f3f07f79475bfe715f5c8d20e0622e4d96d49e429b7ba6642"
@@ -1007,10 +936,9 @@
       "layout": "directory"
     },
     "storyboard": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/storyboard",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:08.759645-05:00",
-      "subdir": ".agents/skills/storyboard",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/storyboard",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:59.966771-05:00",
       "file_hashes": {
         "SKILL.md": "sha256:abbf0a812fb5240115316da646bf6358a5421c6062f2904b1ddd0a6b34f75796",
         "examples/sample-industrial.md": "sha256:5502ba282dd706069604ea74c38aaf5a43d1119cb024fd6e5f9d56475c5a0935",
@@ -1020,22 +948,20 @@
       "layout": "directory"
     },
     "survey-design-advisor": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/survey-design-advisor",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:08.798335-05:00",
-      "subdir": ".agents/skills/survey-design-advisor",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/survey-design-advisor",
+      "type": "local",
+      "installed_at": "2026-12-01T15:47:00.016385-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:05304a6fe5fb23a540762eaf2afa764274d094c32f35daedabdb7e0048299d1c"
+        "SKILL.md": "sha256:2c5da86a37290fd20eaa6c9dd27298d3e0570f0c938edf72dc2c5f5f3e1c96fc"
       },
       "layout": "directory"
     },
     "swot-analysis": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/swot-analysis",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:08.845043-05:00",
-      "subdir": ".agents/skills/swot-analysis",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/swot-analysis",
+      "type": "local",
+      "installed_at": "2026-12-01T15:47:00.074602-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:e98ebd21a9bbb091734b65e37642b92e31164a3295f086bb9c06b18181a5e099",
+        "SKILL.md": "sha256:a6b342f9348c4c7f7a3ffea1b02576f42a930508a0205d8def43f99de739c7b4",
         "examples/sample-industrial.md": "sha256:8cd77f5e7b742798104cdbe71099d07c813b3b0da5c85234ad37477c1161c54b",
         "examples/sample.md": "sha256:a65f5eebdab4c8e975b637211fb27840040bea6852050ad2199795f245e3f682",
         "template.md": "sha256:18be42bfe73f2e94e34094709f74304334804b175ba9c541c344776f7efd3a26"
@@ -1043,12 +969,11 @@
       "layout": "directory"
     },
     "tam-sam-som-calculator": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/tam-sam-som-calculator",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:08.89804-05:00",
-      "subdir": ".agents/skills/tam-sam-som-calculator",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/tam-sam-som-calculator",
+      "type": "local",
+      "installed_at": "2026-12-01T15:47:00.138207-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:5fc9c12d6d79e3f64c6ed16174f2534bc0b87597344c94302b5e3fd4504c6a86",
+        "SKILL.md": "sha256:864ec4d60916e1967d3ffe8a86bd27d7c7494786e58275351138b0ff998932bc",
         "examples/sample.md": "sha256:1a1dcea22fcfef28eed41b13560f76103b4bb97c1950f77546ce40f890f7b57c",
         "scripts/market-sizing.py": "sha256:9473f635b474062cff6aff1d986277fa5e74f624620286ce831561980d9b8f6f",
         "template.md": "sha256:667be432004ee7576d399e9e6416ab3dae5438ea21f0285632d1a7b8d2f6d6b5"
@@ -1056,12 +981,11 @@
       "layout": "directory"
     },
     "usage-data-investigation": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/usage-data-investigation",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:08.941803-05:00",
-      "subdir": ".agents/skills/usage-data-investigation",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/usage-data-investigation",
+      "type": "local",
+      "installed_at": "2026-12-01T15:47:00.21674-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:f0d9eb5558ffbd3cd1894513f2637b750547f73f05c695ca71051f845a82571a",
+        "SKILL.md": "sha256:8550078841191d11800aead1b00a56dc46d248745205c67b2a5cf810e88aa819",
         "examples/sample-industrial.md": "sha256:2af63ca0a17bc06c928224131f7cd366b7c9b48d6489ffcf5082dff6bb39a431",
         "examples/sample.md": "sha256:302189bf8fb9b10b22237608ed7e05912b961a0d6e37b4febb37bed98e84eff8",
         "template.md": "sha256:a879f455c045f8b09ed44181eb0f49550bdeb0a6a569176606ab797810cd191b"
@@ -1069,10 +993,9 @@
       "layout": "directory"
     },
     "user-story": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/user-story",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:08.9905-05:00",
-      "subdir": ".agents/skills/user-story",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/user-story",
+      "type": "local",
+      "installed_at": "2026-12-01T15:47:00.2774-05:00",
       "file_hashes": {
         "SKILL.md": "sha256:8c2f2a32969bee146514d9270dbb88a4368392874c21e5a2523e8168db0bd2df",
         "examples/sample-industrial.md": "sha256:1cb37d1887c3d824264a0f3bda05bb4db1c7b672af89421710129a083fd394c7",
@@ -1083,10 +1006,9 @@
       "layout": "directory"
     },
     "user-story-mapping": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/user-story-mapping",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:09.034724-05:00",
-      "subdir": ".agents/skills/user-story-mapping",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/user-story-mapping",
+      "type": "local",
+      "installed_at": "2026-12-01T15:47:00.333079-05:00",
       "file_hashes": {
         "SKILL.md": "sha256:4c2b20da16594cf6a0975b188a725357e4d15f782a2fb10b6327000aed53aa8d",
         "examples/sample-industrial.md": "sha256:137c5b3a1c76ff01dc4fbb5a045a1ee6fa642893efe0019ba6a42809b7aa0227",
@@ -1096,21 +1018,19 @@
       "layout": "directory"
     },
     "user-story-mapping-workshop": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/user-story-mapping-workshop",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:09.077353-05:00",
-      "subdir": ".agents/skills/user-story-mapping-workshop",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/user-story-mapping-workshop",
+      "type": "local",
+      "installed_at": "2026-12-01T15:47:00.388419-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:036ccadc23b0319d6c62c8e90d949e710af6faa6a5dbf4b353054d09022f9132",
+        "SKILL.md": "sha256:8289256a066669d6398fb5d124ef060767ebca4e308a42654cbb4b45425279ec",
         "template.md": "sha256:b5fdd252c8f80b355a1f988bd5e550e71ea9941f3ac82dac9226c9de265155a2"
       },
       "layout": "directory"
     },
     "user-story-splitting": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/user-story-splitting",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:09.123456-05:00",
-      "subdir": ".agents/skills/user-story-splitting",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/user-story-splitting",
+      "type": "local",
+      "installed_at": "2026-12-01T15:47:00.447163-05:00",
       "file_hashes": {
         "SKILL.md": "sha256:794946c875c8f4835cdd7b013d4e0a8769dde053f79c1e248d4352b0ec4a3ca4",
         "examples/sample-industrial.md": "sha256:03e2d5b8efd48948574ceb4f806a80b19712a0ec06653fe02ce005ad1960f2cd",
@@ -1120,26 +1040,1213 @@
       "layout": "directory"
     },
     "voice-of-customer-miner": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/voice-of-customer-miner",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:09.170678-05:00",
-      "subdir": ".agents/skills/voice-of-customer-miner",
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/voice-of-customer-miner",
+      "type": "local",
+      "installed_at": "2026-12-01T15:47:00.506153-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:83ff730d8b73a8d5e02b9c60fa8d53cc65a603b18e4b2db5d96bb8363d0c9b31",
+        "SKILL.md": "sha256:2613319425b66eef8da052c6b6cec48c8a2222181ba4a01c50fdd4554585da41",
         "examples/sample-industrial.md": "sha256:5e5eec751280769a49b8f603540a2a7148fdcae3c1daec6a0fa253c74e468273",
         "examples/sample.md": "sha256:d927fcc463a1e4c995a570e1b290f64b020791460a407af043e3b1d57843f84c",
         "template.md": "sha256:557a63a54e4630fd8d53d6839512658e2f06d0fe582d7ffd4cecbe66d23f9827"
       },
       "layout": "directory"
     },
-    "workshop-facilitation": {
-      "source": "/Users/SundwEW1/.codex/skills/pm-skills-codex/.agents/skills/workshop-facilitation",
-      "type": "local-subdir",
-      "installed_at": "2026-12-01T15:35:09.235542-05:00",
-      "subdir": ".agents/skills/workshop-facilitation",
+    "vp-cpo-readiness-advisor": {
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/vp-cpo-readiness-advisor",
+      "type": "local",
+      "installed_at": "2026-12-01T15:46:38.88193-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:b7dadb6f3e1a6ae00d5748e307ed942f9a22146b707518e14171dfda0efb8295",
+        "SKILL.md": "sha256:d9317f298c885521d3aa10652f63c7c87cfe92b4297cbeea1f88d255b6c7617c",
+        "examples/conversation-flow.md": "sha256:780420aa90cfa76f708f2c11022b5edc4b4dee672a1c55e4d71cf2431850fa56"
+      },
+      "layout": "directory"
+    },
+    "workshop-facilitation": {
+      "source": "/Users/SundwEW1/Documents/GitHub/wp-authoring/pm-skills-codex-skillshare/skills/workshop-facilitation",
+      "type": "local",
+      "installed_at": "2026-12-01T15:47:00.558801-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:08d3094b300ab8ec53ca5f2f1d3eb79ce7385319205523d426be37836c8cda1d",
         "examples/inline-input-flow.md": "sha256:843c707a30360be91dc2676d0ce608f588253159f203baaba10db67524e70bfb"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/documents/skills/documents": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-primary-runtime/documents/26.1130.11929/skills/documents",
+      "type": "local",
+      "group": "codex-plugin-skills/documents/skills",
+      "installed_at": "2026-12-01T15:48:50.684643-05:00",
+      "file_hashes": {
+        "LICENSE.txt": "sha256:8813425a1a5e8b7e85ab614e67ccdba9887dd24eddd5c23ec7a65774fd9512e6",
+        "SKILL.md": "sha256:4d0d14251466713b13a82eda8eee03c63497c4b7596ab4eab81d4286dcb5fc7e",
+        "agents/openai.yaml": "sha256:18088c7e9b946f38824f0834988da9b61b6986578c19e5aa46920534e1d68eba",
+        "assets/file-document.png": "sha256:faec8ad51ed2c8db6bb7ba51aa4be1d5d88b80974f7f3c167d56781fbb8d3218",
+        "examples/end_to_end_smoke_test.md": "sha256:f22a157a989b179c0837ee125e224989d53f6d69430ab27fd47bc52a2bb7ddd8",
+        "manifest.txt": "sha256:a0dd0291f34bdfeece0ba6bf507144f6156f51d2fcc1e4dbca3a85d32fbfda22",
+        "ooxml/comments.md": "sha256:92b0eb16648d904794849bdafe1839c92546183b07086e0152569ee3189f8581",
+        "ooxml/hyperlinks_and_fields.md": "sha256:470b6c722d12f614fdd8bd9da66aa9983a3f5c4494c76b5def6ebec668327af6",
+        "ooxml/rels_and_content_types.md": "sha256:0ced7d74f478f6b0ce22648c0f3191b89e863c86af3347288872bb2444e1e365",
+        "ooxml/tracked_changes.md": "sha256:ce323acd138ed056b3a3fcee8825db14737fc881a4a10af1f74fead0e4e2d77c",
+        "references/consulting.md": "sha256:9b7bf0077b563eceb442cb80fc6d862a32782146e9d8069e7f52706a89a8d577",
+        "references/finance.md": "sha256:c36c2d96053150783794872827fe36740ecd7410ed1a7d388f5926eed8856344",
+        "references/gtm.md": "sha256:23ffd7d3d9d72787fd410957db2803231e51ecb93a88ae5317a0f963acd2b96a",
+        "references/legal-tax.md": "sha256:71ddf4cc0748d98bdadc8dacb3dc892648a3e4fa3580277b889d9f9cd963e7a5",
+        "references/template-elicitation.md": "sha256:68075a056ef85cd29bcae982d617cfb4722fe06ec7b38aaacc10a493a45394a5",
+        "render_docx.py": "sha256:876d5993324e2faaaa96a68a4f7504642e9a07e6df265b385b2baa03b231369e",
+        "scripts/a11y_audit.py": "sha256:92b9a62771b6175e6b071afde877515a9e9e4cf665161cad50bf617e19470d3d",
+        "scripts/accept_tracked_changes.py": "sha256:44c51cf86cb731c1a8823512dbf609556b51b3761e6f5785ac92d1a684095d88",
+        "scripts/add_tracked_replacements.py": "sha256:0570b107023c5f474ff70e6f1d692906da275fb19e584284d7ad3ad799c7bf2f",
+        "scripts/apply_template_styles.py": "sha256:9b7c26dbaf86d0cbb6bf025f838be21d10227585c22edbdd46819d55fe862382",
+        "scripts/captions_and_crossrefs.py": "sha256:edd301fbbef36124231fc8b554bf2e04c41564fd97158e3351ea7eeeefd3b6d0",
+        "scripts/comments_add.py": "sha256:3bdd93009ce708d7c743175f570c81af7e443c5c8d1daa3eb58ad2276b073841",
+        "scripts/comments_apply_patch.py": "sha256:a4e883b291186614242e8d4a05af7e5566dadb1af83ce23d6bc23e4ef50db005",
+        "scripts/comments_extract.py": "sha256:7dbe95897a260bdf1be924dcaee9c297114a5b98beddb6966cbc3b107a58ddb6",
+        "scripts/comments_strip.py": "sha256:ebfb3b200d687bbcc3c9dfec02af2d71fec212a8aa2cafe7d002ebc14846ead2",
+        "scripts/content_controls.py": "sha256:db91dd3ebccca52b101d4d21f2ee521d461d9e72f12bc0bcf8bc730f8362e38b",
+        "scripts/docx_ooxml_patch.py": "sha256:de6d8289ab4cc7e1f24fbd20e9d32a38a743bdf2e14e3976a9bd802af2289f44",
+        "scripts/docx_table_to_csv.py": "sha256:09aa8765e93343cc9d3de9640b95d6bb55491c8f2400c0cbc1f24eb18a8ddd15",
+        "scripts/fields_materialize.py": "sha256:edcff5cc4fb6a41225dc61363fab4f2455f5394e57973605e100f44a7c1ab78f",
+        "scripts/fields_report.py": "sha256:7ebcfc4762b8a1747dc6eb3eed1e3a5ca0f986ac032044cb8a52b0e40b73eb14",
+        "scripts/finish_word_chart.py": "sha256:636cba491da389b361b14e7b645a3d0567938f42ad4bc0933e165f6e0b51b13e",
+        "scripts/flatten_ref_fields.py": "sha256:a4b9ae631a7715e21ea0cfb6ffd8ea154daf82b5d146249a4ee722962ca30981",
+        "scripts/footnotes_report.py": "sha256:1d985c93c9905ae125e3b124bc71c2097070231707fddd2f9416180b63457921",
+        "scripts/heading_audit.py": "sha256:f25a46b33251904576486047eca9c46dfdd2039fbedc2c843b5275bf5c4ea3dd",
+        "scripts/images_audit.py": "sha256:7cca37d683392df99571ef5fdc916c8de99e289099c804344eb5b2548582baf6",
+        "scripts/insert_note.py": "sha256:545ba4fba49fe86b384e52cc17610ec7bbd914fd90e6cc020864f40ce6056f23",
+        "scripts/insert_ref_fields.py": "sha256:05092d89dffb78ce372edab1209d6e687ba1b04a1f42de18ffafaeb3493dbfd9",
+        "scripts/insert_toc.py": "sha256:64a6f75c8bdad0f587bf17a6837ecf41a0e32f9a80640f37410890581cdb0742",
+        "scripts/internal_nav.py": "sha256:e2952c87a98a51470624375b7303b671191e185421d082f0199a90e4d8efe285",
+        "scripts/make_fixtures.py": "sha256:712ee1c5974b5ff9a68f936d4cc07161b99c7bf217fdf3101265bf2ee98a65f2",
+        "scripts/merge_docx_append.py": "sha256:f0a9a2df6e2d4c8658336280953ab314524fa719cc58d8e0a917d3c6e8f84ccf",
+        "scripts/privacy_scrub.py": "sha256:3fe272d94eb1cfc3eb9b320e1f353cab67717310a2c2f1dde0dfb84580703013",
+        "scripts/redact_docx.py": "sha256:b710db4bebbbcd131cb2195b7207b618633325b4d8218eb23c132b6f4803e8df",
+        "scripts/render_and_diff.py": "sha256:ea05e15461d14cf7361492f011364fbc18b257b99e3b96b61ca783bf65058f07",
+        "scripts/section_audit.py": "sha256:ad3d11349bd30bbf430734a2db06fd9c8fd373b63640cfa5335176e467e7c2bd",
+        "scripts/set_protection.py": "sha256:a5b52f017c7ff51ab943e6c91388f66b8e5e6d0237b16c30e2ca40b8396937d2",
+        "scripts/style_lint.py": "sha256:52d762eb3535e641c547fbca458a5b6f2a252c4216d55d840a109d9215ffe4f8",
+        "scripts/style_normalize.py": "sha256:c18a2512a0220b4f2b2ba7627c19c34b9d5df637bba1a02a28a56eff895bcb20",
+        "scripts/table_geometry.py": "sha256:b5f450761e7d73f9459ba4d3de01b0c0959a7c22ad55247c08a63593d56f8a8d",
+        "scripts/watermark_add.py": "sha256:9e4deeb2f19e546216cf5aea38a8b22f32a479858aa08cecfa9ebfbf6ac1b9cb",
+        "scripts/watermark_audit_remove.py": "sha256:3d3e79b6d8d901228ef05e7a6cfd0b6f61c33efa71658180ace3429e2688b4be",
+        "scripts/xlsx_to_docx_table.py": "sha256:dc80fa6575f95bd44d76c68a137cc7d838b04db49954b9c34815aa63d43db6b0",
+        "style_guidelines.md": "sha256:47569dee72f7beb19528f6bf4a768c64cdce83cbec3ffb130c52eba45eaa8eb0",
+        "tasks/accessibility_a11y.md": "sha256:de0497cb7a985230f1242bd5431c83bbc4e991936ef0ce55b2586689c52ee116",
+        "tasks/captions_crossrefs.md": "sha256:609915b650b0dffc0e464313c5af5d23d28ce7912405f7132ef1533f4467edf0",
+        "tasks/clean_tracked_changes.md": "sha256:c6da6ee2286845978c3a42b37b6fcfeb0a81d47f73e849c9bb718290f7d13d39",
+        "tasks/comments_manage.md": "sha256:86c0681608da60c5f35715832d3880a0f4bf83c2317f6821a68ef6f08e01b4e2",
+        "tasks/compare_diff.md": "sha256:7d4b790e225c85fbcdfb35f38a13bd00af7c4e46cad4cc8e4c1a38364ca1afdd",
+        "tasks/create_edit.md": "sha256:d3892a7b6e4ab3f304d8e145e7b86916aa82438b8b8b422364a404c5e3584261",
+        "tasks/equations.md": "sha256:b47c2806369f47440b95a2e6ac5c254d419faa69e8bb98da446aa9dd4594ca74",
+        "tasks/fields_update.md": "sha256:7ebf8e25e9f32e7264489cb5e3a3f07e678cc6731552eeadd5bc270e9f00a7fb",
+        "tasks/fixtures_edge_cases.md": "sha256:8f6876d3e21ae5fd7ceb698209bdedae510d608e1a43484ddaafcf862c907777",
+        "tasks/footnotes_endnotes.md": "sha256:381ee7d71c270f2d3a574e1b1b5ffd182884d0d6a5a2e3ab9ebee94b1f1bfb74",
+        "tasks/forms_content_controls.md": "sha256:35e16ae7b345a842a889e6a7902ac52271bdffec9a8114e625a3aa7a3e68b2a9",
+        "tasks/headings_numbering.md": "sha256:2ab97eb4f50358e9839f7fa5a91632c2b7e673356a20104e588ef54c67b9ca0b",
+        "tasks/images_figures.md": "sha256:b6ed689a4ab0395421332ee04835fde24c6696559883e69d32ebc179730e0450",
+        "tasks/multi_doc_merge.md": "sha256:3f515b84a9221ecc80ecf1794bf54c3415fbd60d3b14477d96b8ef1eaee5c0d1",
+        "tasks/navigation_internal_links.md": "sha256:73bd1a3a9eff83f2c92b209e6e4643df7afe033f27559babf233547f073f6705",
+        "tasks/privacy_scrub_metadata.md": "sha256:addca3e2431464692bd38b9172c315e88f17db830aae2280942daaddfa8a5ead",
+        "tasks/protection_restrict_editing.md": "sha256:b009fddecd27766b7797b73352ec1e1c07ee256e06a804758a3dd380da1ff841",
+        "tasks/read_review.md": "sha256:ebfd07f69851194d0d56c83c8949ff9b261dd5e4248b5992bf87cd1942dcd67d",
+        "tasks/redaction_anonymization.md": "sha256:fbf82b9051e0a0859eb697be5cee7245f0fa3375edbb46a31e8a6f0db7b92dfc",
+        "tasks/sections_layout.md": "sha256:02b82fe5e0bb797d6eaae85c4698ce5878b2ae80f99c95f1a4bf1312412d6df0",
+        "tasks/style_lint_normalize.md": "sha256:e0481b71668ce984774191d2c62a78a742930122177d707ae9ba157db65c216c",
+        "tasks/tables_spreadsheets.md": "sha256:ee72358263200a6a9dddda815c46415b34b7163e58ccaa755d8746a8fd38fb47",
+        "tasks/templates_style_packs.md": "sha256:6c05c04d7eca83dc346f799d738735cad9c4726b0b25ef56de7d2b7f5fcac25e",
+        "tasks/toc_workflow.md": "sha256:2f2a4627e321cd3c8a8695059c18c0ff3d04bf02f8e94eb4000a6cb4eb4bc8c4",
+        "tasks/verify_render.md": "sha256:6bbc5f7bc18575e11a21fb0cd820db88f2ddaef36ae17fab180d80e7c6005d29",
+        "tasks/watermarks_background.md": "sha256:be60c53ac12c10128cdcc3ff436e48fe73b9b79f90c16f584d133a9e69b8c6aa",
+        "template-create.md": "sha256:c44f4c75715fe105e4395904709d60ea46a24e09a9bbd447e1089f4d6c4a362b",
+        "template-distill.md": "sha256:f9b829cd868732d56c3218473a1afa234ceca4aa808fbe0f96a1ab5470d768a1",
+        "troubleshooting/libreoffice_headless.md": "sha256:75fae2e3069b84d112e61a8d97d5776002492d083fe351a746571af1339b19d8",
+        "troubleshooting/run_splitting.md": "sha256:b593437135fc973fdf2ec4234befe8e115fd6077995428c983ad89f824a9883e",
+        "writing_quality.md": "sha256:1e165b40b785dbfcc321fd67eca2ed958dbdb3cb16d1df76f8fe13ba56150b35"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/openai-templates/skills/artifact-template-analytics-dashboard": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-analytics-dashboard",
+      "type": "local",
+      "group": "codex-plugin-skills/openai-templates/skills",
+      "installed_at": "2026-12-01T15:48:46.813528-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:cf5360fd8b197673bb237c52c603c97fa319c875c3dfa2cd8efff52d4422f513",
+        "agents/openai.yaml": "sha256:392f620a50c2a39bb3b3e80e376a27385d312ba7a8abf14cfabb7f02f761a273",
+        "artifact-template.json": "sha256:7aea630ddafb1add3869c6c046e2b8c83464771a29f7e47a59d482480d13d0be",
+        "assets/preview.png": "sha256:b5c458e744d46ef4211d167d3451864148853aa73708323068504da956ce03b3",
+        "assets/reference.xlsx": "sha256:ab655c867ea1c9eed617ec0eeec643946c1e49e9d5227e9db740c95daba26e46"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/openai-templates/skills/artifact-template-business-review": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-business-review",
+      "type": "local",
+      "group": "codex-plugin-skills/openai-templates/skills",
+      "installed_at": "2026-12-01T15:48:46.845432-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:27721fc1d67d1b41949caa75ac8f94f81952ff124406878af6524047929e60d2",
+        "agents/openai.yaml": "sha256:cde1beac06ca33c9a0a12c1cbf2b5834dd208a5f732069fd790d7bf9483bcbdd",
+        "artifact-template.json": "sha256:809c64b42be1f603434873698306295e5344a7871d8a173d6665b89470f62b78",
+        "assets/preview.png": "sha256:af6b092987472013920bb251e0e9d60b97fdb02cc1fd3109abf2b0951bc6aa3c",
+        "assets/reference.pptx": "sha256:595b9a314c7e8e9b5f22180e7c7db167afba2437c8623d57e3f9dbc20af392c1"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/openai-templates/skills/artifact-template-design-report": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-design-report",
+      "type": "local",
+      "group": "codex-plugin-skills/openai-templates/skills",
+      "installed_at": "2026-12-01T15:48:46.885468-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:563722f53854e606f8a9f87e37e72d7ef70a22d46d5836b8e4d6abfb1b79e9e0",
+        "agents/openai.yaml": "sha256:bd8e8ba79937d8fc087ced20bab5f25fa9a160303762f7567ef2bdcb739d3f9a",
+        "artifact-template.json": "sha256:54586c722449d873eb16ed211e8591a179f31da5e245dcc82800df649380b127",
+        "assets/preview.png": "sha256:19cd1f36fbc8d7efbf27a674004f2c22145514e77bee3459fb8cc4a89caf870d",
+        "assets/reference.docx": "sha256:ba1e11258ff52659318a321462a5e598c7bed33cf991329eb91150788fcd1a7b"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/openai-templates/skills/artifact-template-experiment-analysis": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-experiment-analysis",
+      "type": "local",
+      "group": "codex-plugin-skills/openai-templates/skills",
+      "installed_at": "2026-12-01T15:48:46.919373-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:0b05effc47df0a14f8e0c3e3597e6722224747435546385d38a2cae279bd20b9",
+        "agents/openai.yaml": "sha256:861a34c68d0d899bb17029316ca8a3d3951a20c206cb8c1890652c2ff06ca626",
+        "artifact-template.json": "sha256:54586c722449d873eb16ed211e8591a179f31da5e245dcc82800df649380b127",
+        "assets/preview.png": "sha256:847743ae181c5547e9244823c236408765cff5038e2264e3d72c9e958d30929c",
+        "assets/reference.docx": "sha256:d823cd0115186b34c01c6e4b4da3be28b64ee73cac849dbd62d6f4bb6385b0fb"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/openai-templates/skills/artifact-template-financial-budget": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-financial-budget",
+      "type": "local",
+      "group": "codex-plugin-skills/openai-templates/skills",
+      "installed_at": "2026-12-01T15:48:46.951607-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:c0b6b7a62a15597aaf2b1ec679e21da48f533b756127f0aef957cdfe9f3da738",
+        "agents/openai.yaml": "sha256:ac5c29e75dc2e335aa4cab9999d291c081cb07b3eaab6eaaae7f6e6068aba2a4",
+        "artifact-template.json": "sha256:7aea630ddafb1add3869c6c046e2b8c83464771a29f7e47a59d482480d13d0be",
+        "assets/preview.png": "sha256:ed0298a7e15051887ad2e9ca775314de1dfae41de33f7f82fee89f39cdcf20e3",
+        "assets/reference.xlsx": "sha256:b15aecd03ee94fc3e29fb5c6de33c6090b75287845ab337afe0376cc0330e052"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/openai-templates/skills/artifact-template-investment-committee-memo": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-investment-committee-memo",
+      "type": "local",
+      "group": "codex-plugin-skills/openai-templates/skills",
+      "installed_at": "2026-12-01T15:48:46.983197-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:68abd08cfe5e073e3c446a3f675f44c5bf98f57434dba679e8acd8a763379a8b",
+        "agents/openai.yaml": "sha256:0264537a7b51ef28e41907d34bd09c3e0259045a84f0591e13fd2efd44a3ac69",
+        "artifact-template.json": "sha256:54586c722449d873eb16ed211e8591a179f31da5e245dcc82800df649380b127",
+        "assets/preview.png": "sha256:4f5efed31db5f4468e8619e6ca579be1c57d84d4a023fe9a7c5ec0deafb0812a",
+        "assets/reference.docx": "sha256:0a8a4c5b8b1d8c055e19c9eadcc7eac898899f067cbbd20602c4e7c078e545de"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/openai-templates/skills/artifact-template-legal-memorandum": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-legal-memorandum",
+      "type": "local",
+      "group": "codex-plugin-skills/openai-templates/skills",
+      "installed_at": "2026-12-01T15:48:47.021293-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:51fb9d21baf6119c4ccb1903638a6bac0e859210de63460fffa7025d52e997e0",
+        "agents/openai.yaml": "sha256:bfd77de2f34d5222e9db4b469aab576426c73b0850f5c3a628e4a5e8f8587887",
+        "artifact-template.json": "sha256:54586c722449d873eb16ed211e8591a179f31da5e245dcc82800df649380b127",
+        "assets/preview.png": "sha256:362e4d26521d6eadc5be3c0dec37d7000ef8c967883485e94db60149e4f28660",
+        "assets/reference.docx": "sha256:d3006f9074e46823d103fe283be19901f55f75c19811558455d7a16c61797355"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/openai-templates/skills/artifact-template-market-trends-report": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-market-trends-report",
+      "type": "local",
+      "group": "codex-plugin-skills/openai-templates/skills",
+      "installed_at": "2026-12-01T15:48:47.054619-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:d58d019b89cb6f292ac3ab991d561489eef477ff53ce05fb024a0c936f5af26a",
+        "agents/openai.yaml": "sha256:fe84725e0c898778a5ed33bfab12a99beb171b08e98a834ebdc55860ac0d4efd",
+        "artifact-template.json": "sha256:809c64b42be1f603434873698306295e5344a7871d8a173d6665b89470f62b78",
+        "assets/preview.png": "sha256:a27d80525678a8b0b4e2242dd13aca95f7920ac790b1a66e96d8b39cc4a74e8f",
+        "assets/reference.pptx": "sha256:52396c3a70dc11d35989bb4e3f9a96d2c728c5eba8a1aad96920cfe24cff59fa"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/openai-templates/skills/artifact-template-minimal-letterhead": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-minimal-letterhead",
+      "type": "local",
+      "group": "codex-plugin-skills/openai-templates/skills",
+      "installed_at": "2026-12-01T15:48:47.087159-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:880ef094d4d0c89a7bde5ce9bbe4086625c186651e9e6efc8ba8bdd7cc77f9d5",
+        "agents/openai.yaml": "sha256:f5b9311a53150e4d19c5c90664942a1537a73cec687b128dc6c6301261b803ad",
+        "artifact-template.json": "sha256:54586c722449d873eb16ed211e8591a179f31da5e245dcc82800df649380b127",
+        "assets/preview.png": "sha256:827df9ab20cdcf07a62955c568343c27f1c597336444c84ad98d7c0ca7983b6b",
+        "assets/reference.docx": "sha256:5dd55e0f5bbdb603d98db5b8560b8babc6005cbb7f31ce8ed63569417c5cae86"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/openai-templates/skills/artifact-template-operating-calendar": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-operating-calendar",
+      "type": "local",
+      "group": "codex-plugin-skills/openai-templates/skills",
+      "installed_at": "2026-12-01T15:48:47.119281-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:33bb660791a0b9a21628a42c34934932220203b6aabd84e98cb1b45327d0384c",
+        "agents/openai.yaml": "sha256:cd41437c7fd39159b21d5decedcb3b53c9737e3854b7f9e46efcddfb73f610d5",
+        "artifact-template.json": "sha256:7aea630ddafb1add3869c6c046e2b8c83464771a29f7e47a59d482480d13d0be",
+        "assets/preview.png": "sha256:9511212decb870cdded2c5ef0388c1bf4b3ee1747020a61f1c3a7078b2cfa6f2",
+        "assets/reference.xlsx": "sha256:fef758154889db179aa701a3916d6e6d30c61935b92ad259dd603322888e7f5f"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/openai-templates/skills/artifact-template-operating-review": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-operating-review",
+      "type": "local",
+      "group": "codex-plugin-skills/openai-templates/skills",
+      "installed_at": "2026-12-01T15:48:47.152597-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:6d63c5cd025ffe936e7bab5db3023672bbaec26af55c2bb8b057d38c202c9c32",
+        "agents/openai.yaml": "sha256:871a705a344c2461bb3fa43495ac9fb9724ee583649cafce9b97a054702b6cae",
+        "artifact-template.json": "sha256:809c64b42be1f603434873698306295e5344a7871d8a173d6665b89470f62b78",
+        "assets/preview.png": "sha256:e8f1dd91d1258c3bb06d2b1d0c52a49fce454e6682732e2e8f43b37c494e3c19",
+        "assets/reference.pptx": "sha256:ec2084d143a4d52857cc06c24129abbb45c45d04b90cca06e319ac26d3cadd4f"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/openai-templates/skills/artifact-template-project-kickoff": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-project-kickoff",
+      "type": "local",
+      "group": "codex-plugin-skills/openai-templates/skills",
+      "installed_at": "2026-12-01T15:48:47.195367-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:aa893ebd89e7c8d1db4261d01cc2b1add35d78d00785871ccaaa5fc8db783ec9",
+        "agents/openai.yaml": "sha256:3f62c61df6cd23f81c6f412994f40ff176b006d40b913b3c423480279eb4aff5",
+        "artifact-template.json": "sha256:809c64b42be1f603434873698306295e5344a7871d8a173d6665b89470f62b78",
+        "assets/preview.png": "sha256:02823427c2552cc894d333fb96fd2fb3e3ac04503904ab6f73643ca877362df5",
+        "assets/reference.pptx": "sha256:b1b15cb0c23ad524f9832749ec31b775719bae2bdba897de9c9d8556ca00a44c"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/openai-templates/skills/artifact-template-project-tracker": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-project-tracker",
+      "type": "local",
+      "group": "codex-plugin-skills/openai-templates/skills",
+      "installed_at": "2026-12-01T15:48:47.229872-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:d97d5be20189b7f53dd269b6e1c5f694eaf53e5a72f6559fcb1578911b7cda82",
+        "agents/openai.yaml": "sha256:e858f66b2cd5a17a12ce7059be560d47c429faf34c1665b716c62e67b6b10496",
+        "artifact-template.json": "sha256:7aea630ddafb1add3869c6c046e2b8c83464771a29f7e47a59d482480d13d0be",
+        "assets/preview.png": "sha256:02811cec6d9b7d493342e03e08b6b56719af1eb6087a50dc6696c600ada90381",
+        "assets/reference.xlsx": "sha256:dd8bd283784a189061a328040e845a6d26807e2ee1005a9a195e6dc7baeefe80"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/openai-templates/skills/artifact-template-sales-pipeline": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-sales-pipeline",
+      "type": "local",
+      "group": "codex-plugin-skills/openai-templates/skills",
+      "installed_at": "2026-12-01T15:48:47.263577-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:15cfeeedf440021f16ed3f3ad8c7c1ef6d48898b9447741e223d2fb41cfc9800",
+        "agents/openai.yaml": "sha256:ea4d9150379ec34447137c436a7459c5f8863e7532a6a87ef1d0871412ee4410",
+        "artifact-template.json": "sha256:7aea630ddafb1add3869c6c046e2b8c83464771a29f7e47a59d482480d13d0be",
+        "assets/preview.png": "sha256:3208ad8051412202774cfe3f34de468d89a6c1e27cf00166933085f6a167cabe",
+        "assets/reference.xlsx": "sha256:a6ac1045a0602cbb4d90878949c2970d0e815dd9f98fe34d0ff92b69ebbb4db3"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/openai-templates/skills/artifact-template-simple-dark-mode": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-simple-dark-mode",
+      "type": "local",
+      "group": "codex-plugin-skills/openai-templates/skills",
+      "installed_at": "2026-12-01T15:48:47.302866-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:b7c8d0c05f75878b9bc21e56a57c41ec1aa29700aca0a24822be0f9f1bd53207",
+        "agents/openai.yaml": "sha256:a5c3103290b5e28efec73cf5ad7af7c5a9212ff422256e2e831f11b456e995b9",
+        "artifact-template.json": "sha256:809c64b42be1f603434873698306295e5344a7871d8a173d6665b89470f62b78",
+        "assets/preview.png": "sha256:2082897b4e30c9a2ed137e51fa32503b1e85afb53c8555521ba374b75df622ec",
+        "assets/reference.pptx": "sha256:042ef2fcb8726524a1e773e3c73bf8b8c10b98f67ae675eb01c4501b9365a897"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/openai-templates/skills/artifact-template-simple-light-mode": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-simple-light-mode",
+      "type": "local",
+      "group": "codex-plugin-skills/openai-templates/skills",
+      "installed_at": "2026-12-01T15:48:47.339621-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:7c68430c6cf57b55b457d4735dbd1a46b889bef135a32222902dd0848b6e1752",
+        "agents/openai.yaml": "sha256:82d2ce0edb52134049718151db345ad1748a358ae1d20c2efe9e274404a1d029",
+        "artifact-template.json": "sha256:809c64b42be1f603434873698306295e5344a7871d8a173d6665b89470f62b78",
+        "assets/preview.png": "sha256:9c12751105bbdea9e74df059b0b86c6eef22b3af34ba38c090edb7e2e4acf3ac",
+        "assets/reference.pptx": "sha256:2ae8105571f68403f438458cd51e6ad14f0d989c7af64239e280437a4ac2a633"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/openai-templates/skills/artifact-template-strategy-memorandum": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-strategy-memorandum",
+      "type": "local",
+      "group": "codex-plugin-skills/openai-templates/skills",
+      "installed_at": "2026-12-01T15:48:47.377164-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:51d7882ac94e8e57b323394825728c33925af878806e37277217c2dc12a912e5",
+        "agents/openai.yaml": "sha256:1a277cd3a6fd6be41fee1546183f5ea1119ea7c661e1cf156c6cce9b55c65bd3",
+        "artifact-template.json": "sha256:54586c722449d873eb16ed211e8591a179f31da5e245dcc82800df649380b127",
+        "assets/preview.png": "sha256:2a615bd6c983a2a747b8cb5ea82e47e92ff3b1736a1d94742c57a9ce42aa1d55",
+        "assets/reference.docx": "sha256:13bd3ae7aef4b3ae76c5d65200acd654c922782974dac18672e973fad93bd453"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/openai-templates/skills/artifact-template-system-design": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-system-design",
+      "type": "local",
+      "group": "codex-plugin-skills/openai-templates/skills",
+      "installed_at": "2026-12-01T15:48:47.412221-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:87f7b7ed1b0d8410f5e5971cd7f7db9a4165e2f37069e97e52dbfb469b75a57c",
+        "agents/openai.yaml": "sha256:fe728562ab2857373f460a25b5954ef532034ab21e10c38b36c739bc5c5ffd77",
+        "artifact-template.json": "sha256:54586c722449d873eb16ed211e8591a179f31da5e245dcc82800df649380b127",
+        "assets/preview.png": "sha256:703c8a85a22ebaaa129dc99f82e530532b5b46ad862d7cb253716e9759d5dfe0",
+        "assets/reference.docx": "sha256:13504f6c221a42c1726460a9e865e563355539ff97d702d6c9b2267b4b261d76"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/openai-templates/skills/artifact-template-team-alignment": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-team-alignment",
+      "type": "local",
+      "group": "codex-plugin-skills/openai-templates/skills",
+      "installed_at": "2026-12-01T15:48:47.451024-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:26d7cafdcd1899a937b325c5d02ac57c162d45002153be33a934d35f81eb6110",
+        "agents/openai.yaml": "sha256:dea3d32230b1e7e62d3f4844d3b1ddceb5f2855cd5fbe31e0849e51e1aa11c1d",
+        "artifact-template.json": "sha256:809c64b42be1f603434873698306295e5344a7871d8a173d6665b89470f62b78",
+        "assets/preview.png": "sha256:8b91c66156be4dec9eca517ca330c246ca8e863ee9b97b3b93cc159eee362c2d",
+        "assets/reference.pptx": "sha256:72b9f23a07bfd679cde36757acb11ec99900b4be0f5d393a5b4e8c6fdce4286d"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/openai-templates/skills/artifact-template-three-statement-forecast": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/openai-templates/0.1.1/skills/artifact-template-three-statement-forecast",
+      "type": "local",
+      "group": "codex-plugin-skills/openai-templates/skills",
+      "installed_at": "2026-12-01T15:48:47.488111-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:74f4a5cccec0107b861548b157e04c51d9b58ec13a990c86394b4c529b8ecf41",
+        "agents/openai.yaml": "sha256:240d75e1e7b2f33a16a10538e125342ee6c701637e12c0fbe0d8aad5919b48eb",
+        "artifact-template.json": "sha256:7aea630ddafb1add3869c6c046e2b8c83464771a29f7e47a59d482480d13d0be",
+        "assets/preview.png": "sha256:2fb61600384025e1266d5f8b9c641cba4b535b78a03173b5d051662f4df48e68",
+        "assets/reference.xlsx": "sha256:4a4709ff9b860f762f4c3bb224c5084e9820d9a8d8085395aa121728c899d0c2"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/pages/skills/maintain-space": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/pages/0.1.26/skills/maintain-space",
+      "type": "local",
+      "group": "codex-plugin-skills/pages/skills",
+      "installed_at": "2026-12-01T15:48:47.526482-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:53570e6cb8663d370dce15ed0d67208876c3b13015832c352daa759213e7378e",
+        "agents/openai.yaml": "sha256:3c7b43e378888955e9be6f02133b7522a0614f94f86d7066d72322ce2dc71325"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/pages/skills/manage-schedules": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/pages/0.1.26/skills/manage-schedules",
+      "type": "local",
+      "group": "codex-plugin-skills/pages/skills",
+      "installed_at": "2026-12-01T15:48:47.566783-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:e0a464a83f15a6e896c5536cab775f667ebd0dd61eb64fe3c877a41935d64bd9",
+        "agents/openai.yaml": "sha256:502b266f394596a35919f7d77948e803fecc8f0ab7044893918b87a6fa8e45f6"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/pages/skills/organize-space": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/pages/0.1.26/skills/organize-space",
+      "type": "local",
+      "group": "codex-plugin-skills/pages/skills",
+      "installed_at": "2026-12-01T15:48:47.609015-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:fe553fb15809c972ae528d64917489e958f8cbf9432629caa79fd6da6b207da4",
+        "agents/openai.yaml": "sha256:a6e28b204d44f1312cdf715a73c9dacfda8b3d742ed5a57ef926bf4a15219f8f"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/pages/skills/write-page": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/pages/0.1.26/skills/write-page",
+      "type": "local",
+      "group": "codex-plugin-skills/pages/skills",
+      "installed_at": "2026-12-01T15:48:47.685805-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:39cb2ab7aa056cd00a38067f833cf5a7f19206e104e58320fc113ba699c14493",
+        "agents/openai.yaml": "sha256:b33464c83ab6cf5506a5097fb96ff13a0e3956a4ddf852b5c538b46580fa27a0",
+        "references/artifact-runtime.md": "sha256:862275f55b7937cda4618d07dd612a515b48619c01e5bd95b05a492a0eb546b6",
+        "references/edit-requests.md": "sha256:b57bcdede9f3ebd132949a0171f0506e5dafa32c6a2b44d67618e35aef7bf2e9",
+        "references/page-content.md": "sha256:9b8dda798dee0bca977746111fac1bd21a7486a55dd828d371f34dca3dee7e07",
+        "writing_quality.md": "sha256:13923774ee99756b3cce6ee94b7378f6db94fc5f632bb814ff4cba82c73eee8a"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/pdf/skills/pdf": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-primary-runtime/pdf/26.1130.11929/skills/pdf",
+      "type": "local",
+      "group": "codex-plugin-skills/pdf/skills",
+      "installed_at": "2026-12-01T15:48:50.740205-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:cf00a6ecae684265a7694cb4f5a6c74bdf182dd11f873bdb2f8415969ee42f6a",
+        "agents/openai.yaml": "sha256:74623eb0387951f4c6d0d02e6daf1c8a2dd449599c92a0edcafd12a2049c1a00",
+        "assets/file-document.png": "sha256:bbb3c29874cb3bc706eef9ba4436c7ef8ef33462a173c4c3d4deeec774e4da79"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/plugin-management/skills/plugin-management": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/plugin-management/0.1.0/skills/plugin-management",
+      "type": "local",
+      "group": "codex-plugin-skills/plugin-management/skills",
+      "installed_at": "2026-12-01T15:48:47.722466-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:653841cc21205269f08b0ce135891e1518dac616a766bcfb0b57d788d3f68b10"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/presentations/skills/presentations": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-primary-runtime/presentations/26.1130.11929/skills/presentations",
+      "type": "local",
+      "group": "codex-plugin-skills/presentations/skills",
+      "installed_at": "2026-12-01T15:48:51.324138-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:0b651931242b9da1c9aecadb41d2214de1e2dfe85c64f20a8569ea21c4a18cb5",
+        "agents/openai.yaml": "sha256:13700be18c1cfbcfdf2d2439b73b5bebca744818ebfe3e634bfdf2bc14589e6f",
+        "assets/file-presentation.png": "sha256:a3c03edcadfe5af5a06c709b264d276d7e8ac6e150d69729c502459998b2a680",
+        "container_tools/__pycache__/runtime_helpers.cpython-312.pyc": "sha256:79e8c6d8bad9d227be05612ec2e7315b73eb77e6266861a4a07cc8c2a5891342",
+        "container_tools/artifact_tool_utils.mjs": "sha256:d334fccaab8983abce295225a4155b609e96b8376fa6bf9e2d1cb2ea97aab752",
+        "container_tools/chart_workbook_fonts.py": "sha256:e0214fad58dfe6bc79b2914daa5563d1dc1ce0dff8014310f99d92879a61d896",
+        "container_tools/create_montage.py": "sha256:4e992386bab29f9b8b16b1705d2692f8e8b8fd27112d41e7cb56c886859711e0",
+        "container_tools/ensure_raster_image.py": "sha256:88a5783010907a474fb41e7bfb8d31d0056641fcf38fbc1fc60d58e3a7d0f39f",
+        "container_tools/evidence_panels.mjs": "sha256:7156a4f58c70d81c37bbf69d60fac5641cfc4412461943d30d1264749b9c233a",
+        "container_tools/inspect_evidence_panels.py": "sha256:6905a1b15bb8cee65fe0cd2255550ac3a1a8b03b1b04ec077664f0e328674375",
+        "container_tools/inspect_presentation_layout_geometry.py": "sha256:96946065d1eab4c34b28e0c9b47c3010971d265c9975e5da77ac4b5ab1dfc80d",
+        "container_tools/inspect_presentation_package_integrity.py": "sha256:0211c115805642094652fb1d464838559b95e4615d15170d22b29d4a23cc9f9f",
+        "container_tools/materialize_literal_chart_workbooks.py": "sha256:33e5878dd6256147b824a1ddb7908bbf7d811cc0b7f7eaf917c8afbb60643a1d",
+        "container_tools/native_chart_title_gate.py": "sha256:436c1cfe0b0624d89301734d0cb4c5d429a3b5ec821ae3f1e026e39e96460970",
+        "container_tools/native_layout_slots.mjs": "sha256:385af71530e0e0f0761ce277224c50c4579030c5c1f9bde92465a80049a35889",
+        "container_tools/native_quantitative_chart_gate.py": "sha256:f2fb89991a6a2e171ebd70f8cc6e8d4cdb8c18c8ace9bc8134725e27032974b2",
+        "container_tools/native_table_arithmetic_gate.py": "sha256:de3db1596db2fea90261990e867c9713510f3133b65a7dc36269991de5783976",
+        "container_tools/rasterize_svg.mjs": "sha256:95e973b2750820e1c0c2a63d403bd227c8f0197ae215d0a67bff1cbe12be694a",
+        "container_tools/read_guides.py": "sha256:d8a30e48dbaac49cc40209b499acea802f5f1b750ed7e1477ffd0756abca11d4",
+        "container_tools/render_presentation.mjs": "sha256:edd464cd7bb79bcf7528637ae201c716f1c6b74b135d674302e77552736c38c9",
+        "container_tools/render_slides.py": "sha256:ab4965cd3e7338767c83217780ed0efadc219b38f1ca7e824765400fbcf69705",
+        "container_tools/runtime_helpers.mjs": "sha256:587fb61b967842bddb886be6539c8939ad0828779352bf96a3df2d0ed7c9c227",
+        "container_tools/runtime_helpers.py": "sha256:0524d854d0518e562613590a293dd23da8c2622e08c82026b0da469752c3ceff",
+        "container_tools/subtitle_rule_gate.py": "sha256:791359a9caf0e995adb1ec4cf5a55f047416f2e9e3ca1b14e9ef2b73ec6f96c0",
+        "container_tools/template_source_fidelity_gate.py": "sha256:8a8f064b43c99cc524ada5e55618474e7bea2e54c0ee1b627650849699198550",
+        "container_tools/tests/test_cover_exhibits.py": "sha256:08cc8ce125023297d5ef333ba84d30092674541983206d3f6fd8fc25f6935a6b",
+        "container_tools/tests/test_font_size_grid.py": "sha256:a86555c716549e045d64410bc2385ab488e92b508bc16d2a63ec360fe63cb69c",
+        "container_tools/tests/test_inside_bar_label_color.py": "sha256:e558e00cf0bdbf891e5d7484e813df4ef0317fef40114a1290cbb8f653a129c3",
+        "domain_guidance/consulting.md": "sha256:6e4fad9f2763b4418ef5edd912ef1fe3436eb4b05c68e672c8fc1c6fbd26abe8",
+        "domain_guidance/finance.md": "sha256:ddacfd5296eef817f5a9a85caf8f9cd9eb80d46e2d41bfde61e2b30d0bc6ade6",
+        "domain_guidance/gtm.md": "sha256:37b6509b6ea65a66c7deedc3718e3485fc1546889a14346449e6250d51215cb3",
+        "references/artifact_sessions.md": "sha256:5b651c5a3fa2488b60f76057d98119d6e1b690fe24f4747fb0be52592d551eda",
+        "references/cover_art_direction.md": "sha256:c7447d906f56acb92019055f48aba452608fc68f43d29ce89ee038726fbd4b40",
+        "references/finalization.md": "sha256:91353ebaf4e2204592fa8fa24144f5ceff0bc66b6f3ee3c04358598de2fbe689",
+        "references/implementation.md": "sha256:c95da10cc399c3d59ccfb75b95797c62a4ff871ccb8797284d3f3dc4d64d55c1",
+        "references/native_bullets.md": "sha256:b3ad8adac9e8cd4b38808f01c3629017465e3aef7e06746cf6623bc3c8bad228",
+        "references/native_evidence.md": "sha256:1a9e92f0d10981ddae4901fd4a46beea6baa5646321b5d23534cb8f919c46499",
+        "references/template-elicitation.md": "sha256:320b64453f88d78302445ac3751f6c70a3077ec16a161aa6227db2838b55319c",
+        "references/template_following.md": "sha256:4c514f3d5b48c2acee263e79d4a4994d3befa8b30a7a9235169f720b492371b3",
+        "routing/google_slides.md": "sha256:ae1627a41804f503602ab491169925e0c26969727fa65d72757d5950e5f09293",
+        "style_guidelines.md": "sha256:37e4ff0e74dca23085f981dfbe15088745ee19d7b888141673b40926e51fd950",
+        "writing_quality_instructions.md": "sha256:db12dada13f02b2a1b68cb8b9f5fcc46b6c9e1dd7f3282db71b10dcca33cec2a"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/product-design/skills/audit": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/product-design/0.1.56/skills/audit",
+      "type": "local",
+      "group": "codex-plugin-skills/product-design/skills",
+      "installed_at": "2026-12-01T15:48:47.768474-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:087f798c3fe02e91b4cca18cc0f42c358a4dc2c02ccf37a348b476fb19b64aa3",
+        "agents/openai.yaml": "sha256:ec598dcf404a2ed68a32090e281e3168917caa497e08341e3f2cb034be0a529e",
+        "references/design-audit-framework.md": "sha256:6b5643df54a2c47089fe2769886487eb6e2c828d275a0697c015aca8b146f149"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/product-design/skills/design-qa": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/product-design/0.1.56/skills/design-qa",
+      "type": "local",
+      "group": "codex-plugin-skills/product-design/skills",
+      "installed_at": "2026-12-01T15:48:47.819665-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:19303684c7c84e279f3582d784493a6f09d207d92a29e9b15b7056020bcf306e",
+        "agents/openai.yaml": "sha256:6f4843bdf9070e8051cf1f7a135b77b16aec32d680d7e2278e97c5a5a24b2dab",
+        "references/qa-rubric.md": "sha256:da1d1a830e20518588efcf12e7d7eb6fdf9d228e189066b213fc7257158d3ae0"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/product-design/skills/get-context": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/product-design/0.1.56/skills/get-context",
+      "type": "local",
+      "group": "codex-plugin-skills/product-design/skills",
+      "installed_at": "2026-12-01T15:48:47.856971-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:151267c873003b7b03715c0842ef798369420464844218492f732edd2f6f7fd1",
+        "agents/openai.yaml": "sha256:becc8df7120f949850fe84c80bc4f5bc52d94aad0614c264f9312c8edf18611a"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/product-design/skills/ideate": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/product-design/0.1.56/skills/ideate",
+      "type": "local",
+      "group": "codex-plugin-skills/product-design/skills",
+      "installed_at": "2026-12-01T15:48:47.903497-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:649e8782ca93d5aece712964fae5be2b111cc3143577e1507b98df7f9d8e6bde",
+        "agents/openai.yaml": "sha256:e18c27c01f2af51f6e0081a686cd546de04a4cfc414ea341bdfd788eef23598a"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/product-design/skills/image-to-code": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/product-design/0.1.56/skills/image-to-code",
+      "type": "local",
+      "group": "codex-plugin-skills/product-design/skills",
+      "installed_at": "2026-12-01T15:48:47.946118-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:694b4102bc339e3038173f8063d83a19e08d2a2cfab1f2e478d6412870a61ff0",
+        "agents/openai.yaml": "sha256:59c47914a3198056d443c6b65cb1e5603af481faaaee447e498ac5380a84b47a"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/product-design/skills/index": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/product-design/0.1.56/skills/index",
+      "type": "local",
+      "group": "codex-plugin-skills/product-design/skills",
+      "installed_at": "2026-12-01T15:48:47.99076-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:8e9916d9e5dc3b6a394bedcaa38cd9c8833a1f3b0c4538b75647cf9f62f779fc",
+        "agents/openai.yaml": "sha256:61ff54c05daef11e1b1e8d29bf7fc9a18e18962cc22cc59d8c2a6ff1e2413d66"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/product-design/skills/research": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/product-design/0.1.56/skills/research",
+      "type": "local",
+      "group": "codex-plugin-skills/product-design/skills",
+      "installed_at": "2026-12-01T15:48:48.028672-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:bf824e72dd93941c8d591e4af13bb7e3a09380cd6ed7dd8c1f61a295648fa023",
+        "agents/openai.yaml": "sha256:fd15d66ee36c8208e683530247ff0417af3cc21582bdce6256e24dacde5999fe"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/product-design/skills/share": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/product-design/0.1.56/skills/share",
+      "type": "local",
+      "group": "codex-plugin-skills/product-design/skills",
+      "installed_at": "2026-12-01T15:48:48.06905-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:19327c50a52f3b9e2ebfcef47d394d988bd6f4c64524c98f665d43bdf5f02c45",
+        "agents/openai.yaml": "sha256:ffd85746d130d12b6298e5737d86575623d7541062f8d2522d668d262c474131"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/product-design/skills/url-to-code": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/product-design/0.1.56/skills/url-to-code",
+      "type": "local",
+      "group": "codex-plugin-skills/product-design/skills",
+      "installed_at": "2026-12-01T15:48:48.112908-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:2624d0e2ec5f14ba2a4bf74fe05aaa23520b4fb76ca57973c9dadd54fd4b09d2",
+        "agents/openai.yaml": "sha256:dfdee3faf497f6f753568e72901195f823d6be48e56c11810851c366ea01edaf"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/product-design/skills/user-context": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/product-design/0.1.56/skills/user-context",
+      "type": "local",
+      "group": "codex-plugin-skills/product-design/skills",
+      "installed_at": "2026-12-01T15:48:48.16643-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:5690a7f99cf896970493f5d0bd7f35f62ab9cbe21744352acf84dc0ceea4194c",
+        "agents/openai.yaml": "sha256:0218955b3a361ac630601fdf6f8d256c36235d67abde655a0406600a094464e5",
+        "plugin-author-config/user-context-template.md": "sha256:c925a17d42b97c0bf1c53137211692d50b4d7af1852640708e9a2edc4b505dac",
+        "references/onboarding.md": "sha256:0215ef54801aaa1e40222aaac7393d2e5ff8697edd7d8e5467cae44ddde47b49",
+        "scripts/init_user_context.py": "sha256:102ad6d6535840c7d5d06a166e20c50c56a803c37a00c6ff58083fb18950e481",
+        "scripts/user_context_preflight.py": "sha256:3195ea2f41f5db4a4fa1a6b18f911137ffbabf6e3176a49de489f2d33da87bc4"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/sites/skills/sites": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/sites/1.1.7/skills/sites",
+      "type": "local",
+      "group": "codex-plugin-skills/sites/skills",
+      "installed_at": "2026-12-01T15:48:48.783863-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:b3b6c890c559c422387882e8b2324487b2dc179d9881b933c63043ef1eea1ed1",
+        "agents/openai.yaml": "sha256:bc8d5487d5f8ac41ff8af079d569f46f00120a9cdac4c1aa30d8fa7df868ba34",
+        "references/app-integrations.md": "sha256:a80725b71e0e3308fa0827e21d6a3c9428d43685579d059a47091c376c91c220",
+        "references/browser-agent-support.md": "sha256:02aed5c7077d24745de1aefba14039873acb6a3920a82af4c3a8cde5fe1c8c7e",
+        "references/design/presentation-led.md": "sha256:e5ba3863c71d0397e90d7adee8424eb37feb10aab0245f46c3934f7f1cd2c00f",
+        "references/identity-and-secrets.md": "sha256:0ade4af1dad4cef94ba104781bfdbd466a26f6a0227d366ec02c6447453d108f",
+        "references/preview/local.md": "sha256:63534bdbc795f590707374c4484d7d13a0c2dd758df8179058cc78b9a20fd720",
+        "references/preview/managed.md": "sha256:5edbe06d3dd94872bc4ea352ba4ae295dd4138ec063af01c4b412f18b2db4cb0",
+        "references/recurring-updates.md": "sha256:08bd1618634109053e1316519a220c14b06333ff04acd2334e12f42f8ea00b01",
+        "references/site-mcp-server.md": "sha256:b1d304a65d7cdffab4a0b2234cebcddd44c6af52a84f8ee9ca360b1b2403999e",
+        "references/storage.md": "sha256:608efea142e68b80e88a466bd4b1523a19c6c4c74af6662aff9718caa605ce16",
+        "references/troubleshooting.md": "sha256:419f31d19da7541b46009788464916bae6bff9bc9b197ba9240ab79e5808f8ea",
+        "scripts/prepare-site-build.cjs": "sha256:32496143dcc6f7e7c5410444e319469e2525c1d2eda0d2ed7c65e7c67995dbe3",
+        "templates/vinext-starter/.gitignore": "sha256:5ca3c39bdc1288c108a1931b3f6bc5795464b6253e9457390617774259deed0c",
+        "templates/vinext-starter/.npmrc": "sha256:a3909ac0447c469fda12c57374993be70f47ce73e49fd3124678c7c047f2214d",
+        "templates/vinext-starter/.openai/hosting.json": "sha256:d532abb65cf9ae20634b464d954cb4a08a0de9f3cd3cdf7f9c3ec8948826d947",
+        "templates/vinext-starter/README.md": "sha256:6a8169063d2b024fcbe791837621e0f2bd9863968b5d654d2a0975e76e2ad7f8",
+        "templates/vinext-starter/app/chatgpt-auth.ts": "sha256:4265a2e7c2dcb3a6f4b7026f762bf5b6e4caec76cc13c0a45987ee9a9f2e42cc",
+        "templates/vinext-starter/app/globals.css": "sha256:8546d9b115f0addd582f7ceaaa6b1c069310bcc77c43ee7b8acfe0020be3afd7",
+        "templates/vinext-starter/app/layout.tsx": "sha256:fb20da0ae67bb49128afe28c32dba4ff1588e70d6c913a64ef8a0b95f94d63da",
+        "templates/vinext-starter/app/page.tsx": "sha256:c2293d77b0cff0d149cc153eae96eb6f807f0967b12a177b387f8d9b695f6d7f",
+        "templates/vinext-starter/cloudflare-env.d.ts": "sha256:8b0eca84aa3364cc7ccc43cc3af6beb88dd34ebd410de08690bf094ce39fbcb0",
+        "templates/vinext-starter/components.json": "sha256:31f4ca67a4a62572571003d3d5aac85ee6fbfca67a192924bac6b168d95e98fd",
+        "templates/vinext-starter/components/connector-error.tsx": "sha256:2d0d04559952ce9c9a327cca499f4b99f35d885cccfce375230e116695d3f155",
+        "templates/vinext-starter/components/ui/accordion.tsx": "sha256:a4f153089ba886dfcf73fac26b5c01ca933fa12fbe88df6fb723912bfffdfbb0",
+        "templates/vinext-starter/components/ui/alert-dialog.tsx": "sha256:9a8d950f2b9b4352d5ebb762fb44d5c28c2d353aa29712071973656a8736e311",
+        "templates/vinext-starter/components/ui/alert.tsx": "sha256:2cc59b5f7bda91c1670884b1bf46bfc8a2a6f226cef184f5762acc037188885b",
+        "templates/vinext-starter/components/ui/aspect-ratio.tsx": "sha256:b1c157886236782cb92d8fbcd4749532aaf6d8aabefd6e157ca40358f902f407",
+        "templates/vinext-starter/components/ui/attachment.tsx": "sha256:ae8a25dd1a896d3964e3ef54d97e51221b418cde287dfd794428b89951c5c790",
+        "templates/vinext-starter/components/ui/avatar.tsx": "sha256:58a846bf1617b94b9681921db9b8461d0145f311424663d11678a06b6153cb34",
+        "templates/vinext-starter/components/ui/badge.tsx": "sha256:46a0de5224f6a5d5d63d45246534288518dce888f031064bff925bbc7fe6ad97",
+        "templates/vinext-starter/components/ui/breadcrumb.tsx": "sha256:d4c0831bba2212e778248f54a6ace6ef378df8bba4616d1abf27787a31eabae5",
+        "templates/vinext-starter/components/ui/bubble.tsx": "sha256:870cc0c5cfc8a515053f7e41e706a6bd017a909b45f1305fd3b164a52cc4483b",
+        "templates/vinext-starter/components/ui/button-group.tsx": "sha256:784c89d8ee683e1bc972ae69e6ea8225a7f63abe22aa1b5fc3423ae8a2a399c0",
+        "templates/vinext-starter/components/ui/button.tsx": "sha256:cc36af0f8b5019c33cc039fbf03bb952a513072b15b55b53c592b78af3e5f4c4",
+        "templates/vinext-starter/components/ui/calendar.tsx": "sha256:3855fbe0d3f8ad3a4b93071f98b76a9f6782d46ec8b05f5d2ddbee1e4e39bc84",
+        "templates/vinext-starter/components/ui/card.tsx": "sha256:c48dd3b96be90a7066f1aebf294f0af9d00ebcdc367d5d4aca55429ade570c1c",
+        "templates/vinext-starter/components/ui/carousel.tsx": "sha256:b7ea0dda3903d972c186f739e23da61f547bc83b5a0bf13b16856577846d5fc3",
+        "templates/vinext-starter/components/ui/chart.tsx": "sha256:45aa5ea4a386f4fb5b8869ff4bab3a08cf89255190ee322043baf84c3e950b6a",
+        "templates/vinext-starter/components/ui/checkbox.tsx": "sha256:b23ab9d4deeedf2ac8f512c368361ede681aa383437ef48563a6f9b7dbe95f27",
+        "templates/vinext-starter/components/ui/collapsible.tsx": "sha256:c6598e5584f4258b5d9fefadbc5ad6a66888ad58729f4b634a0bb2d9c513188b",
+        "templates/vinext-starter/components/ui/combobox.tsx": "sha256:2d68e78b2dc7e38a085f222dede60a80b4f8229a6e91732c484605e204d46735",
+        "templates/vinext-starter/components/ui/command.tsx": "sha256:361193df1e3d64a9e9b5048f045264782fcb387aab3f00f2b805fdcbf538b16a",
+        "templates/vinext-starter/components/ui/context-menu.tsx": "sha256:2cf1fcf59df0649a3e2a126d1df2f639145f6b6bf5689ee54af1f40ab1245017",
+        "templates/vinext-starter/components/ui/dialog.tsx": "sha256:dce39c6adc47d997bd2567f8b7a72f466b0134715105cd42f9194007b8ecdb14",
+        "templates/vinext-starter/components/ui/direction.tsx": "sha256:84ae2ad658207f0e0f367978e5508cd8027cd00c29c41d3d13db21a708c3d1e6",
+        "templates/vinext-starter/components/ui/drawer.tsx": "sha256:cb6eaf58eb0757ca91af284e5d925b89a42ad7eb19cb3f44c575a3487aa9350f",
+        "templates/vinext-starter/components/ui/dropdown-menu.tsx": "sha256:98f0dcdae38225b73734aceeb9213dd751fea2c72ea520df31003cd133deac8a",
+        "templates/vinext-starter/components/ui/empty.tsx": "sha256:ae95bdcf367a076ae02e7925f14522a148798f72d9651749c6d55497dba584c0",
+        "templates/vinext-starter/components/ui/field.tsx": "sha256:ba67d76f017ac059fc86cf8c344e0b2991c4322d3619e125498c19b87f6eefbd",
+        "templates/vinext-starter/components/ui/form.tsx": "sha256:315b46bb75ab7d1c6061b5d750aa4bedf6e7a455e15e2d7f9182f053d5972b1e",
+        "templates/vinext-starter/components/ui/hover-card.tsx": "sha256:f5d8df42c59370ec14d61bcc54f7d68e9bb7dfa0d6a872b2f7cffc2aafbf23b8",
+        "templates/vinext-starter/components/ui/input-group.tsx": "sha256:6afbd58fea4c438e6252dc4568bddc122e84ababead4ad5cee50ace01100c9a0",
+        "templates/vinext-starter/components/ui/input-otp.tsx": "sha256:161946daa89f0eda2575b9271c0494e35807c4ffb55598a49f67160c17fec299",
+        "templates/vinext-starter/components/ui/input.tsx": "sha256:8c4612a7c41319ac5049daa3b34b080f9784b6245c17780eb87c127e58e473db",
+        "templates/vinext-starter/components/ui/item.tsx": "sha256:6e2144d6d87142dbbe56d568810bf546318c8aa661447ebb0d76ebbf382cb45f",
+        "templates/vinext-starter/components/ui/kbd.tsx": "sha256:6088c3a5432338b1719c17e9b5d0e1fa74fd1f66060f248fc88909d33a82cd13",
+        "templates/vinext-starter/components/ui/label.tsx": "sha256:a476e41f08b9de5bd447de66a33d8bc2ad18f2fa6b96c064778bab4b6f439f4c",
+        "templates/vinext-starter/components/ui/marker.tsx": "sha256:3d798763f094b2bb5e7ade2d5cd1b9bab498bc8ca7fd4cfaf4e5835bdedc34a0",
+        "templates/vinext-starter/components/ui/menubar.tsx": "sha256:9243af8afcea03703398ccd1c2a8c0a87ad6cbaf2bd272fb609f5b79fe46aebb",
+        "templates/vinext-starter/components/ui/message-scroller.tsx": "sha256:bb7660a248e4e9589c3816c7c1c199ea1381a70d2c8476ae895b567a7a4d86cf",
+        "templates/vinext-starter/components/ui/message.tsx": "sha256:9d2952bf3b641081f09aa2739535e6bbd1be0a4946789752a2c20d8aaef43185",
+        "templates/vinext-starter/components/ui/native-select.tsx": "sha256:007516b111fca8c98a6c40c94ab91bb68cc5b52afce1ed1f5e510c3d86e7347c",
+        "templates/vinext-starter/components/ui/navigation-menu.tsx": "sha256:889d358a77de88e9cb6f39ea4895ea4c76eaf01d731b74e44f1c41e97a78a044",
+        "templates/vinext-starter/components/ui/pagination.tsx": "sha256:374ad135c3d4ff3ec080a0009cd9745cdd0e12faa89d2b0e86074f11e5127fd1",
+        "templates/vinext-starter/components/ui/popover.tsx": "sha256:31c350309ff5d3034e6ecf1b0eda75ba8855bdbf987fc7ad6d71f0ef07c5a447",
+        "templates/vinext-starter/components/ui/progress.tsx": "sha256:c8c26e8f5f041c3cdf4915347dc1d9c022f9448f149990fadcaf303e952fa57d",
+        "templates/vinext-starter/components/ui/radio-group.tsx": "sha256:fe5ce39636d0818c2bf9c4eebddff893d1225fa2c81b5fa4bb8cbb39a8c913ce",
+        "templates/vinext-starter/components/ui/resizable.tsx": "sha256:bc63958467aa00557c551bb0d96a5ae4c965c1e1ba2380e595949d933b132f7c",
+        "templates/vinext-starter/components/ui/scroll-area.tsx": "sha256:8bd9d986b2844c9a87de825c6de4787b6739b36c3dc9a05ccf3eb107160e4043",
+        "templates/vinext-starter/components/ui/select.tsx": "sha256:0b796a108a4eb5ba52d9ad938b7aea36dc56ae66c703a6d0a23dbc24f96daff3",
+        "templates/vinext-starter/components/ui/separator.tsx": "sha256:6da346505c8629a4668420d2a5ca48891383bbe0b0ceb14163537c671879427e",
+        "templates/vinext-starter/components/ui/sheet.tsx": "sha256:63863cf2df8f8973e52b3459ac9bdbf81be1262dbc70eb53d5271ffb03488e16",
+        "templates/vinext-starter/components/ui/sidebar.tsx": "sha256:4a8d73e7730a2b1fcecfca31299ed26db65c2307b84197a59c6ec7c01c7ad28e",
+        "templates/vinext-starter/components/ui/skeleton.tsx": "sha256:ba48dd5be5a6a1378bd4e011028654b5bf419f1e7d20ee4b9f8330c1264e7239",
+        "templates/vinext-starter/components/ui/slider.tsx": "sha256:0e37484f4b416e79ac18c655cac961aefacf6e67085cfc2b320ea8af545635a3",
+        "templates/vinext-starter/components/ui/sonner.tsx": "sha256:13ccc9b0fe4248e622f83a1d3b2f0566b72b5e04162d7d0c8db8945ecc71b55f",
+        "templates/vinext-starter/components/ui/spinner.tsx": "sha256:3e6e6e8d37fb4069f8e43e55318f8db06fbc36e6c8be0096da3c9337c1c798b9",
+        "templates/vinext-starter/components/ui/switch.tsx": "sha256:386d4d4deb39f34126f9700fe9bf5393d238485dd94018bba9d154dda84c62ae",
+        "templates/vinext-starter/components/ui/table.tsx": "sha256:20e5a7f224959c6b75802995706a97e9da171f693d4b6b1b436388fcd9df96f3",
+        "templates/vinext-starter/components/ui/tabs.tsx": "sha256:865d0194331b9b2be36723fa79d3575dc83078b4cb941cafee87cb72fc2cff46",
+        "templates/vinext-starter/components/ui/textarea.tsx": "sha256:253cdeb487c73beaaccdf47fc163e36e7d5b7ae6ddf09a4f64998a109a112979",
+        "templates/vinext-starter/components/ui/toggle-group.tsx": "sha256:69f643e889e933f05c1439084480d8646f66a161c7d1cf0730ee926382ade35e",
+        "templates/vinext-starter/components/ui/toggle.tsx": "sha256:ba4d0b0a2b2fee75dc36dfc19e32082e721024b919050c97fd5dc70faa924e16",
+        "templates/vinext-starter/components/ui/tooltip.tsx": "sha256:a0784eb77831a799fad7991df4f1b666f876201565a80175e1aa68733574a2e4",
+        "templates/vinext-starter/db/index.ts": "sha256:dc7610b00b918e0ffff1360a63626f16655ced3064b2eaf96095a4101fb14bcd",
+        "templates/vinext-starter/db/schema.ts": "sha256:13ddacbf0be50e054d450a6c642b7fdc1aa943fd6b99084711e07e58b600390d",
+        "templates/vinext-starter/drizzle.config.ts": "sha256:af081f7384aaeb0082cf422e29f139d137ca2f6a57c69b2c37b9fb1f8479867b",
+        "templates/vinext-starter/drizzle/meta/_journal.json": "sha256:90cb374e093894d0efce6f1830d873a42aadd8ba49d2f024495e5cb2e1c8c303",
+        "templates/vinext-starter/eslint.config.mjs": "sha256:eeda7faabe9560fa9fdb26675b0011fa78461ca7061989732f5da9245b87e315",
+        "templates/vinext-starter/examples/d1/app/api/notes/route.ts": "sha256:a3d4a74fd53b7bf53e2df41f169d9d9d44a8b22aeb6d92f4e754956079af8909",
+        "templates/vinext-starter/examples/d1/db/schema.ts": "sha256:d89eabd95716ce404f5f7ca2a254220435be8ddce7c899d7ef461ff22ec80454",
+        "templates/vinext-starter/hooks/use-mobile.ts": "sha256:ad0936f84f1df79d3697bfbff9c18f8ad58431c1cbaf2359c6a853b0fcc9f28b",
+        "templates/vinext-starter/lib/connector-context.ts": "sha256:bbddff68689cb0f6926fecd4b8b96f12f2054277c296e97b0df07d4ad5ece24e",
+        "templates/vinext-starter/lib/connector-contract.mts": "sha256:e1a7b24a8793af34b595690d9b1300c897c7321c14f215cedf58ad95799d7c3e",
+        "templates/vinext-starter/lib/connector-errors.mts": "sha256:a22edf13d6873ae832c4a2a0d579fc666c73ec996ef0722d39172649d38f0871",
+        "templates/vinext-starter/lib/connector-preview.d.ts": "sha256:abd69a94f7f61f1359063bb557574faae35e8ff5a028cc4c04b9ee248ef52642",
+        "templates/vinext-starter/lib/connectors.ts": "sha256:1c93d747e384c8e17e3e3dd5361b24412babf5eba2a11d2ae7a75f4e0924112c",
+        "templates/vinext-starter/lib/utils.ts": "sha256:53f3d3d070f0a9082934da25b875f9499855c2b0693868dd28be8c23d8730f68",
+        "templates/vinext-starter/next.config.ts": "sha256:614bce25b089c3f19b1e17a6346c74b858034040154c6621e7d35303004767cc",
+        "templates/vinext-starter/package-lock.json": "sha256:eedaeab6870c0f70f9db869fcaa24abae9b0f945cbc9acb8a43b6e7ed6bcbfca",
+        "templates/vinext-starter/package.json": "sha256:eb7b53ec5bdce1db5a8576b2ffc3b63ddd8c5fdee0f97dcb341674abbf69843a",
+        "templates/vinext-starter/postcss.config.mjs": "sha256:dfac7ac2d86d326a0e5adb024e7943c181393ed17a5fcb8f0315b24c7da6ddde",
+        "templates/vinext-starter/public/favicon.svg": "sha256:e6d2e59b7b5bbb0342e0fb496dfc262decbfe4426bbb7b047aec8d467d1dc6f7",
+        "templates/vinext-starter/scripts/build-verified.sh": "sha256:2ae5329ac860076070c9217a43106a15cb5ecf907a0f7baeb9ef903f76b53c68",
+        "templates/vinext-starter/scripts/connector-preview/connector-preview-session.mjs": "sha256:57224ad185a25115a14fccc68d3217e55b199260c3dd98a2c807beffec1a0a9b",
+        "templates/vinext-starter/scripts/connector-preview/host-binding.mjs": "sha256:9e44ab6864133a5c82f834a5904ebb7d6104cb783c24efba3c0fe1a161182cea",
+        "templates/vinext-starter/scripts/connector-preview/protocol.mjs": "sha256:111e062ebf08d3f180130f5bc3dcb3c1414c1d7be3c032c9d675a61c0c7513a8",
+        "templates/vinext-starter/scripts/connector-preview/worker.mjs": "sha256:bd9c98fc68f29d975fe10508dfc9029bb681dc5789a62861d5c938bdea2064bb",
+        "templates/vinext-starter/scripts/execution-profile.mjs": "sha256:2e71116f4d2b70cff8bb70436f8dd5c709ec7ff62893424530f404e0193d3630",
+        "templates/vinext-starter/scripts/install-ci.mjs": "sha256:4a5a92d60a08d0ba54effd8373da2da06284312c55b767287c68a0bec7200da7",
+        "templates/vinext-starter/scripts/install-ci.sh": "sha256:10d8764a61be50351dc3496e13588270de7956f0aa5f1189c49cabb2d89fe5c0",
+        "templates/vinext-starter/scripts/install-pnpm.sh": "sha256:a684c02c2b493dfbf262a66252a5cd36f81ca995a4024761728662ae63aa40c0",
+        "templates/vinext-starter/scripts/npm-install.mjs": "sha256:9715c6a32d1d4a0289ef6376a0e819c3b6a6416b8a9877733d9fb4339ce626b6",
+        "templates/vinext-starter/scripts/pnpm-install.mjs": "sha256:a83164e344c1947053def83b546be8115deaa827314bbaead7afe6b6451c5cdf",
+        "templates/vinext-starter/scripts/run-framework.mjs": "sha256:9bf9f41a29314cabe0238b8e9c540ec3f7b5a6adafc7c8fb6c3940722d061dca",
+        "templates/vinext-starter/scripts/sites-env.mjs": "sha256:21d7bde6acb9f716287e652c1b0e43ae4803d79be367ca2192fcba14740b5338",
+        "templates/vinext-starter/scripts/sites-env.sh": "sha256:d18af7b222db748c9de257d5955b9d7f77ec350dab6321f114f0bc44c20388ac",
+        "templates/vinext-starter/scripts/tool-environment.mjs": "sha256:6da99286e0eb7905595ca851e68983bedf94a0f93814819d61f2b1f3a0342ba2",
+        "templates/vinext-starter/scripts/vite/connector-preview-plugin.mjs": "sha256:a6a9fe2086e302f94a3f91e3c1a68a45bb3aa07d4a79faf01b14732191eb4e80",
+        "templates/vinext-starter/scripts/vite/sites-vite-plugin.LICENSE": "sha256:7de1e115d165f176e68f962acdb809b5ab8d8ae78d3981e0701392b2ac50c713",
+        "templates/vinext-starter/scripts/vite/sites-vite-plugin.ts": "sha256:07af20e7097d9ed1d76f7c446d02997550b8fc5ca89668b249e25eabd62c6834",
+        "templates/vinext-starter/tsconfig.json": "sha256:a4c1cc83b63ef9d39641d3babaefffa063dccbbc93338e18017b5013d713163e",
+        "templates/vinext-starter/vendor/shadcn-tailwind-4.13.0.LICENSE.md": "sha256:1564074e13439397221ffd522e2e504d56561994a23d371aa5e3ad43e4f5423f",
+        "templates/vinext-starter/vendor/shadcn-tailwind-4.13.0.css": "sha256:bc7d83425702955b4cb67cb14ede9d603f9d912376d57a2d81d661094d2a782a",
+        "templates/vinext-starter/vite.config.ts": "sha256:22ff558b1636d251e076f74c1697c7166079861667af10922d6bc505cb8f8290",
+        "templates/vinext-starter/worker/index.ts": "sha256:a0a10229cdda6f5fdb32234e3539007412233bb4938a671866c9295a44a3bdb6",
+        "templates/worker-esm-starter/.gitignore": "sha256:d0fc69648a6324ef66f032712b68ae1f0f24a2a954daa8308da38a45c6a6057b",
+        "templates/worker-esm-starter/.openai/hosting.json": "sha256:d532abb65cf9ae20634b464d954cb4a08a0de9f3cd3cdf7f9c3ec8948826d947",
+        "templates/worker-esm-starter/README.md": "sha256:a96449d81e90c01df1eb3a51e1178df813577712d00ca3695b77bd9a81714e99",
+        "templates/worker-esm-starter/package.json": "sha256:5314513e9a77e1bf5602ae4db24ef674bbaf6e6dbc9a006eccd852b33b66f5a5",
+        "templates/worker-esm-starter/scripts/build.sh": "sha256:76bddebeb2accb38b37de0673778d7bf3119bc7da7ed5ae4c1d4c9884969848f",
+        "templates/worker-esm-starter/scripts/validate-artifact.mjs": "sha256:39d9df53ac2461962466d5965c5f4d06f08024ceca40605952d8b753b88d41fd",
+        "templates/worker-esm-starter/worker/index.js": "sha256:2917434bd856c428f5ea636148dfd0161804c14a2f81e019980d573af28ef883"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/sites/skills/sites-remix": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/sites/1.1.7/skills/sites-remix",
+      "type": "local",
+      "group": "codex-plugin-skills/sites/skills",
+      "installed_at": "2026-12-01T15:48:48.836005-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:34a249750d98e38f676fa391819593ab5c14e5f46f9137832a8c49180d47022d",
+        "agents/openai.yaml": "sha256:bc8d5487d5f8ac41ff8af079d569f46f00120a9cdac4c1aa30d8fa7df868ba34"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/spreadsheets/skills/excel-live-control": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-primary-runtime/spreadsheets/26.1130.11929/skills/excel-live-control",
+      "type": "local",
+      "group": "codex-plugin-skills/spreadsheets/skills",
+      "installed_at": "2026-12-01T15:48:51.473809-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:1c27488fa2a59ce2cc8925a12527ee9c7aa40ccf0701f3f2719ab17858586e8b",
+        "agents/openai.yaml": "sha256:70dc592d07c97d2703481d0794ad0c8d16a518a3cc4b790e02bf5a552f5e261f",
+        "domain_guidance/financial_models.md": "sha256:e01796e46470c9750b600eff185c90ec1f63f6b8f08fe9317dbeb026b31099e0",
+        "domain_guidance/healthcare.md": "sha256:df5b9dcb9df988c197fcb377e0b9798f582e9cd30d1c103fd7cd8957a215dff9",
+        "domain_guidance/marketing_advertising.md": "sha256:bd6a715ac7d9ad2c830dff146e48321ccc4330c0024f471e85be66c5bb65b014",
+        "domain_guidance/scientific_research.md": "sha256:a95381e624c4c9562efee3e4a5cdd41bd52e1d3330545ab64d2a85242b10c0af",
+        "features/charts.md": "sha256:f85e0fa9ba2505f9ee3dd9c4529d1c529b0ce7c9c5e95a919409025c0217c470",
+        "officejs.md": "sha256:9379f52d8f7644eed600f5a544318fe9a3e8619ef0c4088c80c3c85d4b072113",
+        "references/image-references.md": "sha256:148690f09a1f33a8d61a3f28df8b9c872a6bc16f0eaa2ea561bcc4dcd07bc2cc",
+        "references/read_only_qna.md": "sha256:687beb1ce4c32164fd8f8f17e0a2c6a4371798ab1d47835a0a74efe7b8f980a6",
+        "style_guidelines.md": "sha256:52f91ee6bc4c0a3b633b35df33924092a07e48c45cc839942288592989e33063",
+        "workflows/create_workflows.md": "sha256:92e3d0910bde06d210718f47f88f24a51d33bf03b4560cca3e280fbcde22a47d",
+        "workflows/edit_workflows.md": "sha256:f75917488c75b5a7b9e194c57131163d54ad23405802944e1d59eece990d27d8"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/spreadsheets/skills/spreadsheets": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-primary-runtime/spreadsheets/26.1130.11929/skills/spreadsheets",
+      "type": "local",
+      "group": "codex-plugin-skills/spreadsheets/skills",
+      "installed_at": "2026-12-01T15:48:51.774799-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:d9064bf9527b74046d880c235e1ace377791ea8d59f5958c07b31fa6df23944c",
+        "agents/openai.yaml": "sha256:8dc6dfa3a1c6fd33ecb3088fe4d4e24689fc47685c43a9bac360fcee2af02a40",
+        "assets/file-spreadsheet.png": "sha256:3a1c5e6c52a1877942b8ef8654247fbe1c4a82f6df8ef464dc99983fc72cd6fb",
+        "container_tools/check_formulas.py": "sha256:dcf608887d9222d34981e90568f48e2dcf9854558aa3d81a592857096309fc63",
+        "container_tools/check_required_input.mjs": "sha256:8f52929862227ed3e3e2a79c29515cb9bd217c3568ca076886cd34284ff559d0",
+        "container_tools/check_style.py": "sha256:e4aae71b65e86b0d6816e875f58c82718f6aca13f926f329260becac86f348f1",
+        "container_tools/check_worksheet_order.py": "sha256:a595a68c35c95d301e26e9fc1acdd33d094043f071c0d6bb150ea6564f4ec58e",
+        "container_tools/cover_colors.mjs": "sha256:1301a12e86f9fb53d32a604627ee9aa5e0b63f2d9306b7d5ecb0bbc9ece54407",
+        "container_tools/cover_grid.mjs": "sha256:afe7bd70b9b166cf403eedbbeb259c9d63b1354b91d94fff87ddf0b0249d71b5",
+        "container_tools/paint_cover_style.mjs": "sha256:98071c96c887ceb5d93b89d51eb39f95987edc0f405ef325872274f5198dd5f2",
+        "container_tools/paint_cover_wave.mjs": "sha256:16c0f0a538cab23e37cb9595ae82d7cb220ab48cb6ced328d99798337840dd6a",
+        "container_tools/print_layout.py": "sha256:cf54cac11b2fadfd9086d4bf7a3cd9ea6280549f8d34f5e0d847cf9a54e17e19",
+        "container_tools/read_guides.py": "sha256:e42f85fa6587a3c0f02166b31fb3e2820fcf7e15e4339bf8b63a87063f79cd27",
+        "container_tools/set_default_font.py": "sha256:48ba765c2b6b71500eccf03c2bfadcab3b31cd24d90abcc97342c0509b185281",
+        "cover_instructions.md": "sha256:8b112457f6c85d73e66e135b44d59e2236dcb110a18eb9ca43155900abda28d0",
+        "domain_guidance/financial_models.md": "sha256:2240aba15733327fb95bd0ab8c6d859a5d513901166afba17170e4eb1040cdb6",
+        "domain_guidance/healthcare.md": "sha256:58d2d334e1577d41ed63c6bb5ee53e6da5de09538bb6c5f0f6236a31f21e4ebf",
+        "domain_guidance/marketing_advertising.md": "sha256:e3041be03005c65a5ad7d20dffe09a5aafb5a4830f926f646cc78a1a0c317623",
+        "domain_guidance/scientific_research.md": "sha256:77e4f26d5af1684f28568347cd11cc5bdc33884591e2e52b9c5459d4389e67ca",
+        "features/charts.md": "sha256:ed59995a9bb1517ff0c8d8746bfdd5e48bdca73c8aa69746934e00e950ed3d3c",
+        "formula_guidelines.md": "sha256:c2ec9e6e94dbd5b2aa779f3247d6c6a053f4b9ffb2ddfcb32952bd505571b9af",
+        "references/image-references.md": "sha256:148690f09a1f33a8d61a3f28df8b9c872a6bc16f0eaa2ea561bcc4dcd07bc2cc",
+        "references/read_only_qna.md": "sha256:687beb1ce4c32164fd8f8f17e0a2c6a4371798ab1d47835a0a74efe7b8f980a6",
+        "references/template-elicitation.md": "sha256:60b0ea3e373eef4f2a11fa419a7214f6580ac8e9b91028e7ba0968d4106e69ad",
+        "references/workbook_structure_examples.md": "sha256:905dbe499c725df867305ff47b11f469c2c4e3ebb3d9cc97f29f4dc956ef7f87",
+        "routing/google_sheets.md": "sha256:e59dcc3a474ac69708114c1f6592c52675e36c19adf5832c7695e478c12f078d",
+        "style_guidelines.md": "sha256:e423e4d8f2de30ce577595ae2c1702cd6dcd7c2beca6adf2845e078cd5937ac1",
+        "workflows/create_workflows.md": "sha256:92e3d0910bde06d210718f47f88f24a51d33bf03b4560cca3e280fbcde22a47d",
+        "workflows/edit_workflows.md": "sha256:ca029cae5eea55f44cbe2493df1ea1ac222ee37a8e38d9ccd9e58a6073ea9c89",
+        "writing_quality_instructions.md": "sha256:c18a0c4be36d0007d33dd1dc5b53b73d00347c3730a2d162b93c8c73693f47b9"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/superpowers/skills/brainstorming": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/brainstorming",
+      "type": "local",
+      "group": "codex-plugin-skills/superpowers/skills",
+      "installed_at": "2026-12-01T15:48:48.918097-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:61a7ef918652108c76a3fd01e02dd92d39996c6b46d4cb2819cbd03f6c45e46a",
+        "agents/openai.yaml": "sha256:90585d2a09289aaff7eba1271596e8500c7328437b94839f2d39699a41689195",
+        "builder-check-prompt.md": "sha256:36d51a4723d6f0a3ce5811a0ea3b3a8424f07533947e1355f5d8cb8cce40c55e",
+        "scripts/frame-template.html": "sha256:6a8a4e58bd6a44b904e2e3c57de774481d909204597e1498de53f1b2fecc4c4e",
+        "scripts/helper.js": "sha256:43c6d69954a46ec34a2a262bcc62a9a7e83e839c739f199cb72646d397c686e3",
+        "scripts/server.cjs": "sha256:763abf96510e0b892a1141397b31aa82ef900cf87ed34dde94bc8782baf4a7ca",
+        "scripts/start-server.sh": "sha256:a4e5ae84275bcaacd2f84345afeabe59cf7b00ba080e123da7cc1fb226f12847",
+        "scripts/stop-server.sh": "sha256:0b5ccbbd57f62d3ed88993f7940b5ee0e5c0fc9b21c550c623da4f6292e47daf",
+        "visual-companion.md": "sha256:6ffcb038b53254bd31debaa15e12dcd4ff24bd63d690e0b644ac6396701cf2e2"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/superpowers/skills/diagnosing-superpowers": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/diagnosing-superpowers",
+      "type": "local",
+      "group": "codex-plugin-skills/superpowers/skills",
+      "installed_at": "2026-12-01T15:48:48.997186-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:3143de8695c5a2d63e8b1675f33837578076f464deb127c2ebdd0b46fceef886",
+        "agents/openai.yaml": "sha256:870134aaf221d744d6f6a7c81d5175453bdd912362e03f1979fb77afd2820993",
+        "prompts/analyst-common.md": "sha256:88801c36070be2a54a8a9a29632b01ab21db053e2e76ee49b5252a9b74ca4090",
+        "prompts/cost-and-time.md": "sha256:fe97a66d4db3b436816ef82694bda413b522b3a862dd41978da01e358fffecc4",
+        "prompts/plan-adherence.md": "sha256:1dcbab82033598a2e9c9ee42e950d4b1822d2c871c02cef9e102cdd5cbbda113",
+        "prompts/quality-evidence.md": "sha256:749d11cf678f379ed77a29274cad456634e0284aa523639a1a214a9f2b986eb1",
+        "prompts/repeated-work.md": "sha256:895027f2dfa4b1b8bcdb7ac9aec8d45a80bff212fad6ec6cad5ab38fa68322f5",
+        "prompts/request-conflicts.md": "sha256:e800e38d8b7752c212c76c5c3ed75cd78b749684263ea0c313586f26af6f4b5c",
+        "prompts/scrub-audit.md": "sha256:5cc48f05a7f81f5f7e05e0c7ceafc0fb8774bcaf75fe88dcb5c7e408026c70ad",
+        "prompts/scrub.md": "sha256:854cb3320cc5377b493cea2f72519d67983464882db68a0f408a7d0a0f040b8c",
+        "prompts/similar-session.md": "sha256:b190f713b463df2bb5ec3914647e204074d1bd50643a53159db6d13cace916c1",
+        "prompts/skill-timeline.md": "sha256:45d604d583b57a77b9033eced8eb875ef342af70fcd66cf7d15c6dc89964890f",
+        "prompts/stumbles.md": "sha256:1f2d1f048aff7b8b400006301f1ce8c232ecc7e9d5f705af27a849b2c03ea2e7",
+        "references/context-safety.md": "sha256:e6be2bd3495f454d4bedee9484d728d245d1fa656e11fc4ceec5693c16e4730a",
+        "references/github-issues.md": "sha256:d26ef9197b4a6ae5159ae6d11abd162bcc624d95fc7ccf508e07b68f916a1b19",
+        "references/redaction-policy.md": "sha256:96b16f47074838fe2d7e609577d6f8b0ad460f8378b281a3f96ee23cb5a08bde",
+        "references/session-discovery.md": "sha256:6d1dced083e5d978448a78df298cf515531b0eb39b2854a4a2afbffeb69a7435",
+        "templates/bundle-README.md": "sha256:2e6ddc6b106028d5ebd00a50ad93a77111d675c219ee1273cd0857869e8d51ec",
+        "templates/case.md": "sha256:597892462be83bc478536ec91f7c285f6dd25d119c560734a3a180fe8471301d",
+        "templates/issue.md": "sha256:afd21779e5de5bc5adfe2f5a50a04e44ab8d50d9ad0f829243de248d6f023eed",
+        "templates/report.md": "sha256:38295d0fd785e8608f330815c59ebd7047942002ec7085aecbed54681f56b0c1"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/superpowers/skills/dispatching-parallel-agents": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/dispatching-parallel-agents",
+      "type": "local",
+      "group": "codex-plugin-skills/superpowers/skills",
+      "installed_at": "2026-12-01T15:48:49.043264-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:1968923066f3b707eb01d1992cdf4c42284c3855f70253b9cd5000ff45fca13c",
+        "agents/openai.yaml": "sha256:55e5cdae31b34dcafb3cdeb7ca6e154ad3a1ab56da7e6b0d4cc8e1e098ecb5da"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/superpowers/skills/executing-plans": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/executing-plans",
+      "type": "local",
+      "group": "codex-plugin-skills/superpowers/skills",
+      "installed_at": "2026-12-01T15:48:49.103877-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:e4649e59880ef2643d1da128e3d607e87e3f969410d72095a5bf65811b6036dc",
+        "agents/openai.yaml": "sha256:c9884a11c9c4721b838ad0b526590efdf677065fb20af0ac3b2bd2ea55cf8786",
+        "scripts/task-done": "sha256:d0d4f2397c85a4426443ea955e699ef12568b41b408ec6122d4ec2433ee3a5f6",
+        "scripts/task-start": "sha256:f833693c8fce3700fc9f841562d80f8015cd40f652c168a3405ac3e46947a1fe"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/superpowers/skills/finishing-a-development-branch": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/finishing-a-development-branch",
+      "type": "local",
+      "group": "codex-plugin-skills/superpowers/skills",
+      "installed_at": "2026-12-01T15:48:49.151372-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:8db5a922b242dd4e1bf824cb91c13b3e8d8e8a86d6ceaf7f0774eb9cce909d65",
+        "agents/openai.yaml": "sha256:74ab618a66f23e8e29015f4ab14db2dd0f639e98c6fdc25fb912fb6a82ed593d"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/superpowers/skills/receiving-code-review": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/receiving-code-review",
+      "type": "local",
+      "group": "codex-plugin-skills/superpowers/skills",
+      "installed_at": "2026-12-01T15:48:49.197784-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:091df1629510af1b92fc4abd6f96732ebedb4cb2c0f3457e8f2740b0504a2438",
+        "agents/openai.yaml": "sha256:f5515fdf668d22fffc4fd367f990318b2c1ba1a73d9b3ba5661c40e02deedfbc"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/superpowers/skills/requesting-code-review": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/requesting-code-review",
+      "type": "local",
+      "group": "codex-plugin-skills/superpowers/skills",
+      "installed_at": "2026-12-01T15:48:49.247078-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:2180e14a448e9410bec88e6646a2d1f0ce7fdd58de27388c1e052e929679d2bc",
+        "agents/openai.yaml": "sha256:1917e3cf2c957e7512343e622b002a873f325fbf931bed77d71afb5a02ca431d",
+        "code-reviewer.md": "sha256:82e370be6b3447523816286195571e4216ba56ba1ad6ad0e87862294c4c78dcb"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/superpowers/skills/subagent-driven-development": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/subagent-driven-development",
+      "type": "local",
+      "group": "codex-plugin-skills/superpowers/skills",
+      "installed_at": "2026-12-01T15:48:49.342621-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:ba41f697136cba88a7962d60c8e2f97488ba04a8688b1d0fbeb27f6953808e75",
+        "agents/openai.yaml": "sha256:58ef494a996998f2a486a0764b769bdf02e9c148b050b38603dbcdb364ae2771",
+        "implementer-prompt.md": "sha256:81dd9d5a3fb0b09b96b5829f03b9796842f3199ef7591d1ba1c2db2a515f64d0",
+        "re-review-prompt.md": "sha256:0828a5e9cbb12ba49f14621dd8c3953c48c0fc383e75bb5494f055ed0d6d824f",
+        "references/batching.md": "sha256:b54dc7e23dbfb90db89bcb2fb3af591aabf6a271a165fbc0da4c6f9439980eac",
+        "references/cannot-verify.md": "sha256:e698713a15e0eabf1a2ab26ffe1bb04bf70c9d6d2e2060d44a0f9a1bdd4408bf",
+        "references/final-review.md": "sha256:2fd999d86e5dd0b9b32aaf93f2a41663ef30b3e3cb78fb2fd5cb450eb59eb9de",
+        "references/fix-loop.md": "sha256:eafff1f801af2ced86e8761f3eeef04b701860d986ba5d0a8b20d506a75104bb",
+        "references/handling-reports.md": "sha256:8f759cdd4936220c38aab05b6d6c48c6df8ac8f146b0f37a6d2facbf87133c67",
+        "references/preflight.md": "sha256:3ea21c5fc1af1a190ac8a9d19ceb0849b47bf2ffe27b87dffcc21b6a0539776c",
+        "references/resuming.md": "sha256:ff6e38bde2276faa2a7e93513086caded0ea10edbf2ec7f349a7e3b0d7c668c4",
+        "scripts/review-package": "sha256:f9275175b2276b1d5fdb1bae0bedaadd2a950659b7c6f311ea37ff85e1861b1f",
+        "scripts/sdd-workspace": "sha256:4fd9770e7a49b6bde488c0e92bac1b3bd01fcbdaf8f06b6c4efbe3a1abd99f86",
+        "scripts/task-brief": "sha256:cc563538e09abf719b34ddf4b2fa7a65cf3b301729039dbfa923cb060f729146",
+        "task-reviewer-prompt.md": "sha256:bfed55c8f19d0ff6ed57b0fe09127c92890e9311c6c73917129598826bf9ebe8"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/superpowers/skills/systematic-debugging": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/systematic-debugging",
+      "type": "local",
+      "group": "codex-plugin-skills/superpowers/skills",
+      "installed_at": "2026-12-01T15:48:49.423475-05:00",
+      "file_hashes": {
+        "CREATION-LOG.md": "sha256:c24733a5b1821bd6bed1fc950261f0b9f4e90097e0bbb96459d8179713730789",
+        "SKILL.md": "sha256:51c6435d98c83c42c96ba7c35725a0b2c376cd487fb1a4e6bd0ddbe7e33ef202",
+        "agents/openai.yaml": "sha256:a1ec2b63eb6ac4f79bdea5e0ac4dd9688ead473dbc0ff8aa791f9142778b5386",
+        "condition-based-waiting-example.ts": "sha256:40ae5ebe497fdf310200e43fe986552546d0a22837c0d39e855db1cfd33eb88e",
+        "condition-based-waiting.md": "sha256:e89fec8400d6cd50f43407cec9fab50976ba4d55d0ec2eb51c0bd68036b54c26",
+        "defense-in-depth.md": "sha256:1e175fb86fc357e58c6aebf5441e481e1b7868b4380c0456b63a17eefbd18ba7",
+        "find-polluter.sh": "sha256:dd7b8f13c4cc2a24b33ff87b18da9248f3e1c80a085c3316224f69ff0fa5c43c",
+        "root-cause-tracing.md": "sha256:75b933b6a8c40bdb2031b10f21654395b56ec6ab6bc7b018c18d3fe57aeb7fb8",
+        "test-academic.md": "sha256:fe2ba480d78ac0d686dc025f41c2a32a43d642bf533f91b0c6053a04d35d6486",
+        "test-pressure-1.md": "sha256:0b6a915db0054577819834c79be9eb614e97bddba10d73768e1fbe91cfed048a",
+        "test-pressure-2.md": "sha256:b2030aeffba07050e8ad573ddf87486457c4a016a786bb326235bebd856f2016",
+        "test-pressure-3.md": "sha256:96b50a52e2c7989c9cf20fb752c47c1e9a3a70dc362f8f7989f8f5b64dac7708"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/superpowers/skills/test-driven-development": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/test-driven-development",
+      "type": "local",
+      "group": "codex-plugin-skills/superpowers/skills",
+      "installed_at": "2026-12-01T15:48:49.481397-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:64b03fce4aee5a97a93160cea8111f3ba13a17b7c001db4bd5836d67fd10705d",
+        "agents/openai.yaml": "sha256:d1fd223b137ce6eca628d521031213a2dc002a97865f00e2f6fce03529b9ca05",
+        "writing-good-tests.md": "sha256:51471c853306ff92ca8bb41dcaea05f31c0e46b03651f8f3c99754b7172f4ae1"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/superpowers/skills/using-git-worktrees": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/using-git-worktrees",
+      "type": "local",
+      "group": "codex-plugin-skills/superpowers/skills",
+      "installed_at": "2026-12-01T15:48:49.529264-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:8cfb86f121269e8f7f12361e6795c4f6738828340e28964c9229d365666c9edd",
+        "agents/openai.yaml": "sha256:00bb3e4d6f3448a0c406d3bffc714d5ed597248514646c2f13ef532b93041773"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/superpowers/skills/using-superpowers": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/using-superpowers",
+      "type": "local",
+      "group": "codex-plugin-skills/superpowers/skills",
+      "installed_at": "2026-12-01T15:48:49.589507-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:82c5c8866ad7f5dd4440ce66bd7806ba48a2f13771beae5cf112e53f08fe36ba",
+        "agents/openai.yaml": "sha256:3c5813a85ca812acc399c3081ab73699dce4740b068ab0be73710a58465bfeaa",
+        "references/antigravity-tools.md": "sha256:4880f6de3da4e32f9659ebe7a72b9e0ebfff04e028c2ed96173f86d0387a04c0",
+        "references/claude-code-tools.md": "sha256:21479a3fee27448cab8748a3b5687e53bb257883bda9c070426f9a1ab5cebf1b",
+        "references/codex-tools.md": "sha256:1a38ad9b188c393052f58d95657a1c35ea6aafc8b5a27f198f3922912f70bbe7",
+        "references/gemini-tools.md": "sha256:62b9157bcb0ee3c6784e3d0da0798ddfa5872f9e0c34bea48f3079dabea71965",
+        "references/hermes-tools.md": "sha256:e2185c976a3c87503910e05e2aea58cc89bc8e569bb624b93df9958ac47a9190",
+        "references/muse-tools.md": "sha256:5a1da5c575fe18456ca71cd47ebfd8a38c745f8d82a67fe64d5b83080000eeb3",
+        "references/pi-tools.md": "sha256:703dbc83d23ecab9c6f388460c38abc482e9dee2fe6772a8c7a255152ad3a4d5"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/superpowers/skills/verification-before-completion": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/verification-before-completion",
+      "type": "local",
+      "group": "codex-plugin-skills/superpowers/skills",
+      "installed_at": "2026-12-01T15:48:49.633744-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:2befe7fc55bcadaa3d97dd9e8efeb633d2561c0ebe74c5a8b17c4d9e7e4520b3",
+        "agents/openai.yaml": "sha256:0eaad1a982ab8c95d8b938f1567f207dbc6fd9d172707b1e268e0cc8ab999705"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/superpowers/skills/writing-plans": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/writing-plans",
+      "type": "local",
+      "group": "codex-plugin-skills/superpowers/skills",
+      "installed_at": "2026-12-01T15:48:49.686635-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:a6c67c1900064347c2a329990dd3c555657c51c3ec53b259a08aa01a2c26139a",
+        "agents/openai.yaml": "sha256:de6a2f3d9de78d9c5027512ab1abab998f9acbef70960ecdbad525f4dce2e1bb"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/superpowers/skills/writing-skills": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/writing-skills",
+      "type": "local",
+      "group": "codex-plugin-skills/superpowers/skills",
+      "installed_at": "2026-12-01T15:48:49.822256-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:8cb3ac68c6d8c4bb46886b998b09af7989643cab8bd0e46ee86dd62e64546bbe",
+        "agents/openai.yaml": "sha256:c4fafd8a5f3d60328fbf000562dce12d99ec0f25dd016fc0d362ecce9fc02042",
+        "references/CLAUDE_MD_TESTING.md": "sha256:0b379a3415e185d3c434b3ad283d8aa132f3022c2a4f210f168865b5986bcef0",
+        "references/anthropic-best-practices.md": "sha256:217629b356c09c9bd11017c9788e8fc654ca1b32c92d4a51cd490e16dd65e59a",
+        "references/bulletproofing.md": "sha256:9397023e6bc85b556a57f3097371363bf03e28e755c57f403f470bcda90e0a23",
+        "references/discovery.md": "sha256:c6bbc74af3be90f693f7cbc986af6fa94e8df75f65109b52e96032587f5b92af",
+        "references/flowcharts.md": "sha256:8b1f542391f274f0d33f3457ac099a3d317d6877eaa3b8d3b1ebef151b55fda7",
+        "references/graphviz-conventions.dot": "sha256:e2890a593c91370e384b42f2f67b1a6232c9e69dddea7891a0c1c46d7b20b694",
+        "references/persuasion-principles.md": "sha256:a51bc9bf75189ea73a27b3fb504a2fdfdb966fb1f7f1cdf03203230a216ccc03",
+        "references/testing-skills-with-subagents.md": "sha256:ed8a6862c085900135962390530d9dc7637ad6d650b4324ce3b051287a5c3f22",
+        "render-graphs.js": "sha256:c7f412cc629461c4d10287e668731874c0497707023e3e3f74a5355eb2cee196"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/template-creator/skills/template-creator": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-primary-runtime/template-creator/26.1130.11929/skills/template-creator",
+      "type": "local",
+      "group": "codex-plugin-skills/template-creator/skills",
+      "installed_at": "2026-12-01T15:48:51.841088-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:f1d14fd2847a2e879611a8b8f872f5dc4676a0607958d015274d2dc61e812deb",
+        "agents/openai.yaml": "sha256:d0ba924efb8ac6311a198cd1074c5834215420fe9b9aabf866f5fa32299bcb4a",
+        "assets/site-preview.png": "sha256:0f644a80c9832957d40fb50ba72fc13a75c4f7f6085f59aaa62fdd5f361ae871",
+        "host/export-google-workspace-file.mjs": "sha256:c9866e8725d6ab2cfc1785d619a1b932569707d752f7672df280427542972ccd",
+        "host/google-workspace-export-stdin-receiver.mjs": "sha256:a1364bd609a7f17b8b46d082e39d1533691017c7909dc78806da15e6f07df9d5",
+        "scripts/create-template-skill.mjs": "sha256:06f283c237a23225f633e42a790c75f679e9537abd909dfb85400c2c5263f866"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/visualize/skills/visualize": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-bundled/visualize/1.0.114/skills/visualize",
+      "type": "local",
+      "group": "codex-plugin-skills/visualize/skills",
+      "installed_at": "2026-12-01T15:48:46.781735-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:4a24dd004e9a255b96ef03bfc854e0f0f74a0d8d9e7166b0f880658b47d8e7bb",
+        "agents/openai.yaml": "sha256:47abbdea0198c9efc6c11fd99ff82f0762e9da4f61538dba77a851de6f3691a8",
+        "assets/calendar.js": "sha256:a23b082ef728e2616b8e24d27f72073388014a446c81e5e0f2aa30de21bd00de",
+        "assets/dashboard-sources.js": "sha256:87a43eab826460fe216833a7336f236f93490bbe7da022ea245353c5a8057d79",
+        "assets/share-shell.css": "sha256:9907aabef5ef59224a054c023876d58ecf570b3f5489aec89e9fa7e1bc653840",
+        "assets/share-shell.js": "sha256:d59b7c78572f23322f02251889a6c0d0e441523861f90879b6354b548fcfa975",
+        "assets/standalone-host-bridge.js": "sha256:a48b318f53a49748dfa8c98ee9b5f0f2d58037f9eec5b9f44c20978e6a28bb4e",
+        "assets/standalone-shell.js": "sha256:a87b5c3f5066cac1537b04ba98f8eccac0e03537922e701f8722704f3cbd1f67",
+        "assets/visualize.css": "sha256:9eecf751b882dba77cd488490cad9823a0330a43774708fe0937fe4cb3dca585",
+        "assets/visualize.html": "sha256:5a81e154d24448e77b78cf3edced94c595e286ae637e80ee6c1d968042c2f202",
+        "charts/annotations.md": "sha256:f78d71cbd37324adec3c39c3cd98859d2ef5d12c96c9534517c4b4bd079ce3fa",
+        "charts/area.md": "sha256:9e165ef29b6536b35c96098508cb3cef7aeef5c0bd6ba0f3ac980e8711fb7bfe",
+        "charts/bar.md": "sha256:20e76387747b3a6dddfe8c770e69e7a10960d0ef8c26a2c63d12508b7f21b53c",
+        "charts/box-plot.md": "sha256:1d5357525999a9da0566e7e81b1f253b753689d210ce38188ed0ba0d766dd545",
+        "charts/cartesian-inputs.md": "sha256:c970a709fc29cdba84fdebbb524a6dccdf8e052bd7f9fbf71c1a47315b39cce6",
+        "charts/composition.md": "sha256:03723a12bffa8f8aae8b78949414e9c70408a1bde0f353f521c003cbc787fce4",
+        "charts/controls.md": "sha256:8efda741134362b27d07cb70c97133a45159d8a3e0e33a7890426f81a48302ea",
+        "charts/coordinated.md": "sha256:5e71d6f6bb5c7f497b09e9400a9ae15ee60632b32c5df1f0cf03a5dc4af36c38",
+        "charts/funnel.md": "sha256:399e03acf66d033401ad55907b43ad2c079aac5ee26f847aff0ff4d07d735d5f",
+        "charts/heatmap.md": "sha256:61bea8ad6ce2eb594ecd2d6ebf0cab317dcbcb2b93a358c54474c20ee43bf7f7",
+        "charts/histogram.md": "sha256:8a915627e5b9bb39b0c0beb0126d1b3d4128bdc259405e6e394dcd4866ee1d06",
+        "charts/instructions.md": "sha256:336af1ee1483523a6541e83f41b3fd2f556f7283afe08ea930bd8a886ae0b101",
+        "charts/line.md": "sha256:e694ae4807e3d05194cd3f236c7eca9003273d51dd606c3819b7f56316f9112c",
+        "charts/pie.md": "sha256:b1bdf7549e657884111c0c7874d2771a75b6c11cbc714cf4e42542398237d4c0",
+        "charts/public-api.d.ts": "sha256:b99333086d0a09431a6a5e9cd995e1491867c4d20fd9ad8d35200dd8e46ac72b",
+        "charts/ranking.md": "sha256:38129e16e1821eb8058630ffc05d03050b30075e6b441817b72841dd0063479c",
+        "charts/sankey.md": "sha256:4ff5b744257221efa6f2f09bebca3b9ad84a0d211decf3cb621e242542085b67",
+        "charts/scatter.md": "sha256:dd8b609788fb613c8a87a4104f8349d697a73960c283db6014b92dbf1acd34a0",
+        "charts/sparkline.md": "sha256:543495dc76982ff467ef1d0636d6954e3b0c87c82b5e851a924c0fcbb5c9d7fb",
+        "charts/waterfall.md": "sha256:db174ebd76a11a563a30532ecb5b0c8b5639fe771c0daa36d60f7c7120d2e1a4",
+        "maps.md": "sha256:721f2723d09d6dc31b2c9283e8faf9aacc9d76c6db0bce7a19a996b8b9168dbc",
+        "mockups.md": "sha256:07988a559e7915830a741fe6d95474a8ea52b0e6aaf0ddbe0e8e132e436aeea5",
+        "scripts/chart_check.NOTICES.txt": "sha256:49af0edc450916ef3e61ebbb874e81474bcde9c6c255eefe1ed658fe4b77ee9f",
+        "scripts/chart_check.mjs": "sha256:d20f20c137f14eb7bfc49ae7f28e4db5a489b330aca949586fa72d0931a8cd38",
+        "scripts/chart_structure.py": "sha256:22246223dce06856fe1fcac2e0db2f77febe992a97b34a8ab384ade8ddc92e96",
+        "scripts/connector_mocks.py": "sha256:50d6753b333551886770407673098e1fe5af3ca59f3c5ae1dfada8d0b820b1ac",
+        "scripts/dashboard_check.py": "sha256:81c8f491f18ab0d0381d2792fc45e843c64a54ec1d02e39847fa18e2ff679eba",
+        "scripts/render.py": "sha256:9a735762742beccf9f85c1f48664c2cfbe9305d411b9a87d33bc124028c8341a",
+        "technical-illustrations.md": "sha256:4a55ba7e2e4ed9dd1138f62dfce119d8e9d01a4bff79c0d6cab99d51d475491c",
+        "tweak.md": "sha256:7d914a63d761f0f7663cc74d2b91e53fcdce57c5f5a840b87e2f162917f22237",
+        "widgets/calendar.md": "sha256:2b11c832a7f736dd450bb11dfc93c3dedb9fcb7b9b3aa2561305f69df480ae15",
+        "widgets/flamechart.md": "sha256:b4bd9d8eaf69e818188c6ea6d429e6ebde6ca429bce93abe3189c1f20016b4d3",
+        "widgets/stacktrace.md": "sha256:24d0bf8f1cb711cef593f0480bacb947849063fe1aa2f058a6cdb6e5b52879a7",
+        "widgets/waterfall.md": "sha256:e555bea0b40bbb44a42a1d6176a7161c7766d8a1495416ec9042b8d391dc201b"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/work-pets/skills/create-pet": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/work-pets/0.1.6/skills/create-pet",
+      "type": "local",
+      "group": "codex-plugin-skills/work-pets/skills",
+      "installed_at": "2026-12-01T15:48:50.065133-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:841354fb8116f8fdfd3b643b30828f5180196c594d3fed9b669b948b88892af1",
+        "agents/openai.yaml": "sha256:16690f3d631222d7479bd052c7fda536b4553224a61109fe663f414605d3e27a",
+        "references/animation-rows.md": "sha256:d27b08d599e73cf6a65a03d2b8ad49e9ad408e18292636164e7b2d2f1815615f",
+        "scripts/assemble_extended_atlas.py": "sha256:a8684c22e9409f1add388688218c8fa7e267b88b91fcb3edc3280dc87ebf1c3e",
+        "scripts/combine_direction_blind_verdicts.py": "sha256:4dad56adaad032a4e6d070494b0ab2ca316429cf69363450f9fbf7135d1c2d42",
+        "scripts/compose_atlas.py": "sha256:d690f42252746b3306007b269168e62cff08b36d58e9aef246b78d986b6a10d5",
+        "scripts/compose_cardinal_anchor_strip.py": "sha256:e67ac9816a909cad136189bf23eddf8b16e0fcb430ade2262556bbd12db2bca5",
+        "scripts/derive_running_left_from_running_right.py": "sha256:ae42859720220fe8a407fc0dfff06e8344e535c6c8019220b1f63db7714baa77",
+        "scripts/despill_chroma_edges.py": "sha256:dc93a5e752f4100e55010205462a8e7272bac451ee7e29b525abd6157a7fe309",
+        "scripts/extract_cardinal_anchors.py": "sha256:55434d06bc328b1879d98c821f2586963910f89926f4dcbe92682b25555a8cde",
+        "scripts/extract_strip_frames.py": "sha256:af2cfea385189df30674c91f4658a49e5b51e58471057fbca0b3319cf932c75e",
+        "scripts/inspect_frames.py": "sha256:d8a43f01970c511c74f77d256c2c81d41e70cfb7ec234f5bbd76b60b3ebbdfe4",
+        "scripts/make_contact_sheet.py": "sha256:721399a805ae58d91a85a4d27e8bb3503eb20f4132fe4261e83acc166adc6a56",
+        "scripts/make_direction_blind_qa_sheet.py": "sha256:52f2a29251872449fed51c7744c3f9f503274ee288eb23efc29a2c568b0d52bd",
+        "scripts/make_direction_qa_sheet.py": "sha256:ed09a31b3bc9b68f929a7a85be367c5b7d5639215260f98af6c97df896197908",
+        "scripts/measure_direction_continuity.py": "sha256:e24b7065af82eab5638f1fcdeb627d497391a2f1e9ba19801827d1db3a6d8c2d",
+        "scripts/prepare_pet_run.py": "sha256:cf806ef4bed67b6ca0a568fdc3a47b178272a82d1ce5949ebc2b3c59e4f253d9",
+        "scripts/render_animation_previews.py": "sha256:5fe50707052f815964cc5bfc35addc79b2d55f3331fc7562645e56835211a400",
+        "scripts/validate_atlas.py": "sha256:cd28f7e3ed4fc7d879239cbf4d4a5ae1fb603f457b14560ef2c8e15899507b6b",
+        "scripts/validate_direction_blind_verdicts.py": "sha256:7871667432918e0ffcdbb9beaf88a01c0af4b9e2809c5000f7b533a9ddc6e13d",
+        "scripts/validate_pet_quality.py": "sha256:2e83db1c5a2a16d4ddc3ef22c4c9856310c438a8426bad99f962f99e9597e555"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/work-pets/skills/pets": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/work-pets/0.1.6/skills/pets",
+      "type": "local",
+      "group": "codex-plugin-skills/work-pets/skills",
+      "installed_at": "2026-12-01T15:48:50.113775-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:1bf5d45fd6a6390aab777229293fb05cef7cf898aac882f8955e40c378e52fcd",
+        "agents/openai.yaml": "sha256:2570b140c41a0080edcdb323235690ae8f18b0e3c40dbe08a7dc57ce006b8cf2"
+      },
+      "layout": "directory"
+    },
+    "codex-plugin-skills/work-pets/skills/update-pet": {
+      "source": "/Users/SundwEW1/.codex/plugins/cache/openai-curated-remote/work-pets/0.1.6/skills/update-pet",
+      "type": "local",
+      "group": "codex-plugin-skills/work-pets/skills",
+      "installed_at": "2026-12-01T15:48:50.195364-05:00",
+      "file_hashes": {
+        "SKILL.md": "sha256:c63c98d67b6ad781a72a8f9837ba1fb5e2d2a8054a2562e4025890a97d8a0e67",
+        "agents/openai.yaml": "sha256:b031edf7b860302fc56ff938ee90906dd09e9d6c3e44447847a068417eaf80b9"
       },
       "layout": "directory"
     }

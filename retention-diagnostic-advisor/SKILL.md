@@ -63,7 +63,7 @@ says so and names the cheapest way to find out.
 
 | Cause | What it looks like | Typical timing |
 |---|---|---|
-| **Never activated** | Customer signed up or bought but never got first value ([`activation-design`](../activation-design/SKILL.md)) | Early: first weeks or months; usage never started |
+| **Never activated** | Customer signed up or bought but never got first value (`activation-design`) | Early: first weeks or months; usage never started |
 | **Never a fit** | Wrong customer: wrong size, use case, or expectation set in the sale | Early to mid; leaves after a trial or first renewal |
 | **Value faded** | Got value, then stopped: needs changed, usage dropped, a champion left | Mid to late; usage falls before the exit |
 | **Something changed** | Budget cut, merger, a competitor, a regulation, a product being retired | Any time; often not about your product |
@@ -81,7 +81,7 @@ value or outside change. A usage drop that precedes cancellation by weeks is you
 
 Cut by **customer size, industry, source (direct, partner, self-serve), plan, and the version they
 bought**. Retention that is 95% in one segment and 60% in another is two problems, and the weak
-segment might be customers you never should have sold to ([`sales-value-narrative`](../sales-value-narrative/SKILL.md)
+segment might be customers you never should have sold to (`sales-value-narrative`
 decides who you tell the story to).
 
 ### Stated Reasons Are Weak Evidence
@@ -96,7 +96,7 @@ Watch the signals that move before the exit: **usage trend, breadth of use (how 
 features), support sentiment, champion turnover, and missed milestones.** For contract businesses
 add: engagement with the service, unused entitlements, and who the renewal decision-maker is. A
 simple health view built from these is better than waiting for a cancellation. See
-[`launch-metrics`](../launch-metrics/SKILL.md) for leading and lagging pairs.
+`launch-metrics` for leading and lagging pairs.
 
 ### Who to Save and Who to Let Go
 
@@ -112,7 +112,7 @@ data hasn't confirmed. Recommend a level and let the user move it.
 
 ### Facilitation Source of Truth
 
-Use [`workshop-facilitation`](../workshop-facilitation/SKILL.md) as the interaction protocol:
+Use `workshop-facilitation` as the interaction protocol:
 heads-up, one question per turn, numbered options, and best-guess mode on request.
 
 **Default entry mode:** Guided · set in `pm-skills.config.yaml` (library-wide default or a per-skill override); the user's own choice in the session always wins. On the first turn, offer all three modes, then open in the default without waiting for a pick: Guided asks the first question, Context dump invites the paste, Best guess asks for a one-sentence minimum and drafts with every assumption labeled.
@@ -215,7 +215,7 @@ accounts under 100 technicians that came in through the March promo."
 
 **Diagnosis:** *Never activated, with a fit component.* Confidence: suggestive (we have the
 timing and the usage, not why). A loyalty program would target customers who never got started. The
-move: fix the path to first value ([`activation-design`](../activation-design/SKILL.md)) and look
+move: fix the path to first value (`activation-design`) and look
 at who the March promotion brought in. What would change my mind: if the leavers had real usage
 before leaving.
 
@@ -230,7 +230,7 @@ told the NFA-200 is being retired." **(Q4):** "Mostly plants with 1-2 units."
 **Diagnosis:** *Something changed: the product's end-of-sale announcement.* Confidence: strong
 (timing matches the announcement; the leavers share a trait). The move is not a loyalty program but
 a clear transition path: contract terms through 2028, a migration offer for the NFA-500, and the
-messaging from [`eol-message`](../eol-message/SKILL.md). Save plays for plants with 3+ units; let
+messaging from `eol-message`. Save plays for plants with 3+ units; let
 the rest migrate on their schedule. What would change my mind: if non-announced plants also drop.
 
 ---
@@ -272,13 +272,13 @@ the rest migrate on their schedule. What would change my mind: if non-announced 
 ## References
 
 ### Related Skills
-- [`activation-design`](../activation-design/SKILL.md): fix the path to first value
-- [`usage-data-investigation`](../usage-data-investigation/SKILL.md): read usage and cohorts
-- [`launch-metrics`](../launch-metrics/SKILL.md): leading and lagging indicators and triggers
-- [`saas-revenue-growth-metrics`](../saas-revenue-growth-metrics/SKILL.md): churn and retention definitions
-- [`eol-message`](../eol-message/SKILL.md) and [`eol-process`](../eol-process/SKILL.md): when retirement is the cause
-- [`organic-growth-advisor`](../organic-growth-advisor/SKILL.md): growth paths beyond retention
-- [`workshop-facilitation`](../workshop-facilitation/SKILL.md): interaction protocol
+- `activation-design`: fix the path to first value
+- `usage-data-investigation`: read usage and cohorts
+- `launch-metrics`: leading and lagging indicators and triggers
+- `saas-revenue-growth-metrics`: churn and retention definitions
+- `eol-message` and `eol-process`: when retirement is the cause
+- `organic-growth-advisor`: growth paths beyond retention
+- `workshop-facilitation`: interaction protocol
 
 ### External Frameworks
 - **Cohort retention curves:** standard product and customer analytics practice.

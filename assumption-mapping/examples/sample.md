@@ -29,7 +29,7 @@ legal assumption nobody had written down, and it outranked everything.
 | # | Assumption | Kill condition | Test |
 |---|---|---|---|
 | 7 | Customer legal approves location use under current DPA | Two of five customers' counsel require a new addendum before pilot | Ask Legal and three customers' counsel; a week |
-| 2 | Dispatcher optimizes a day in under 5 min unaided | More than 2 of 6 need help | Clickable prototype with 6 dispatchers ([`pol-probe-advisor`](../../pol-probe-advisor/SKILL.md)) |
+| 2 | Dispatcher optimizes a day in under 5 min unaided | More than 2 of 6 need help | Clickable prototype with 6 dispatchers (`pol-probe-advisor`) |
 | 5 | Routing under 2 seconds at peak | Over 4 seconds at 3x expected load | Load test |
 ```
 

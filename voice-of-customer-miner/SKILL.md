@@ -48,10 +48,10 @@ onboarding — informs whether our Q1 bet is a migration tool.`
 
 ## Key Concepts
 
-- **Governing protocol:** honors the [`autonomous-investigation`](../autonomous-investigation/SKILL.md)
+- **Governing protocol:** honors the `autonomous-investigation`
   contract — question budget of 3, search-plan gate, Fact/Inference/Assumption labels, Just Enough
   Mode, stable schema, 4-option Final Step. Discipline: OSINT's review-and-community layer (see
-  [`intelligence-collection-disciplines`](../intelligence-collection-disciplines/SKILL.md)).
+  `intelligence-collection-disciplines`).
 - **Theme by need, not by feature.** "Exports are broken" is a feature complaint; "I can't get my
   data where my team works" is the underlying need. Theming by need is the same solution-free
   discipline as JTBD and painstorming — and it's what makes themes portable into discovery.
@@ -64,7 +64,7 @@ onboarding — informs whether our Q1 bet is a migration tool.`
 - **Honest frequency.** *Recurring across sources* ≠ *concentrated in one thread* ≠ *isolated but
   vivid*. Say which; one articulate ranter is not a theme.
 - **When NOT to use:** no meaningful public footprint (early-stage, niche enterprise) → run
-  [`discovery-interview-prep`](../discovery-interview-prep/SKILL.md) instead; you need *your* users'
+  `discovery-interview-prep` instead; you need *your* users'
   voice on a private area → mine your own tickets and research; statistical confidence required →
   this is qualitative theming.
 
@@ -117,9 +117,9 @@ A copy/paste fill-in version of this schema, with quality checks, lives in [`tem
 
 ### Final Step (offer exactly 4 options)
 
-1. Generate discovery interview questions from the top theme ([`discovery-interview-prep`](../discovery-interview-prep/SKILL.md))
-2. Feed the weaknesses into a competitive battle card ([`battle-card-builder`](../battle-card-builder/SKILL.md))
-3. Build an opportunity solution tree from the top hypothesis ([`opportunity-solution-tree`](../opportunity-solution-tree/SKILL.md))
+1. Generate discovery interview questions from the top theme (`discovery-interview-prep`)
+2. Feed the weaknesses into a competitive battle card (`battle-card-builder`)
+3. Build an opportunity solution tree from the top hypothesis (`opportunity-solution-tree`)
 4. Re-run scoped to one theme in Verbose Mode
 
 Accept `1`, `2`, `3`, `4`, `1 and 2`, `Verbose Mode`, or a custom path.
@@ -160,11 +160,11 @@ shows the thin-voice case — what honest mining looks like when the market bare
 
 ## References
 
-- [`autonomous-investigation`](../autonomous-investigation/SKILL.md) (Workflow) — the governing protocol
-- [`intelligence-collection-disciplines`](../intelligence-collection-disciplines/SKILL.md) (Component) — OSINT review-mining sources and bias tradecraft
-- [`jobs-to-be-done`](../jobs-to-be-done/SKILL.md) (Component) — the solution-free framing themes should land in
-- [`discovery-interview-prep`](../discovery-interview-prep/SKILL.md) (Interactive) — where the validation happens
-- [`opportunity-solution-tree`](../opportunity-solution-tree/SKILL.md) (Interactive) — structures the opportunity hypotheses
-- [`battle-card-builder`](../battle-card-builder/SKILL.md) (Workflow) — consumes the weak points
+- `autonomous-investigation` (Workflow) — the governing protocol
+- `intelligence-collection-disciplines` (Component) — OSINT review-mining sources and bias tradecraft
+- `jobs-to-be-done` (Component) — the solution-free framing themes should land in
+- `discovery-interview-prep` (Interactive) — where the validation happens
+- `opportunity-solution-tree` (Interactive) — structures the opportunity hypotheses
+- `battle-card-builder` (Workflow) — consumes the weak points
 - Adapted from `market-intelligence/voice-of-customer-miner-prompt.md` in the
   `https://github.com/deanpeters/product-manager-prompts` repo.

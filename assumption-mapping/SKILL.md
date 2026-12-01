@@ -35,10 +35,10 @@ idea, and the dangerous ones are usually the ones nobody wrote down because they
 The sentence to keep in your head: **you don't need to test everything, you need to test the
 assumption that would hurt most if it were wrong and that you know least about.**
 
-It sits between discovery and de-risking: [`research-synthesis`](../research-synthesis/SKILL.md)
+It sits between discovery and de-risking: `research-synthesis`
 tells you what you've learned, this skill tells you what you're still taking on faith, and the Define
-skills ([`pol-probe-advisor`](../pol-probe-advisor/SKILL.md),
-[`derisk-measurement-advisor`](../derisk-measurement-advisor/SKILL.md)) test it.
+skills (`pol-probe-advisor`,
+`derisk-measurement-advisor`) test it.
 
 ## Input
 
@@ -83,8 +83,8 @@ Sort each assumption by the kind of way the idea could fail:
 
 Four of these come from the common product-risk framing (value, usability, viability, feasibility).
 The fifth is added here because AI and location-data products fail on it, and nobody writes it
-down. See [`recommendation-canvas`](../recommendation-canvas/SKILL.md) and
-[`lean-ux-canvas`](../lean-ux-canvas/SKILL.md) for related framings.
+down. See `recommendation-canvas` and
+`lean-ux-canvas` for related framings.
 
 ### Generating Them: Ask "What Would Have to Be True?"
 
@@ -112,18 +112,18 @@ The top-right cell is the work. Everything else is either known or doesn't matte
 Rank evidence by how close it is to real behavior: observed behavior and paid usage beat stated
 intent, which beats expert opinion, which beats your own conviction. "Everyone I talked to loved it"
 is weak evidence unless they paid, scheduled, or did something that cost them. Label what you hold as
-Fact, Inference, or Assumption, as in [`autonomous-investigation`](../autonomous-investigation/SKILL.md).
+Fact, Inference, or Assumption, as in `autonomous-investigation`.
 
 ### Pick the Few, and Name What Would Change Your Mind
 
 For each top assumption, state the **kill condition**: what result would make you change or stop.
 Without it, the test only reassures. Then hand the top two or three to a test:
-[`pol-probe-advisor`](../pol-probe-advisor/SKILL.md) for a proof-of-life probe,
-[`derisk-measurement-advisor`](../derisk-measurement-advisor/SKILL.md) for how to measure it.
+`pol-probe-advisor` for a proof-of-life probe,
+`derisk-measurement-advisor` for how to measure it.
 
 ### Facilitation Source of Truth
 
-Use [`workshop-facilitation`](../workshop-facilitation/SKILL.md) as the interaction protocol when
+Use `workshop-facilitation` as the interaction protocol when
 running this conversationally. Assumption mapping works well as a short team workshop: individuals
 write assumptions alone first, then the group places them.
 
@@ -223,14 +223,14 @@ Both show the boring assumption being the one that matters.
 - [`examples/sample.md`](examples/sample.md), [`examples/sample-industrial.md`](examples/sample-industrial.md)
 
 ### Related Skills
-- [`research-synthesis`](../research-synthesis/SKILL.md): upstream; what you've learned
-- [`opportunity-solution-tree`](../opportunity-solution-tree/SKILL.md): where assumptions about solutions get tested
-- [`pol-probe-advisor`](../pol-probe-advisor/SKILL.md) and [`pol-probe`](../pol-probe/SKILL.md): test an assumption cheaply
-- [`derisk-measurement-advisor`](../derisk-measurement-advisor/SKILL.md): how to measure it
-- [`lean-ux-canvas`](../lean-ux-canvas/SKILL.md) and [`recommendation-canvas`](../recommendation-canvas/SKILL.md): related framings
-- [`epic-hypothesis`](../epic-hypothesis/SKILL.md): turn the chosen assumption into a hypothesis
-- [`autonomous-investigation`](../autonomous-investigation/SKILL.md): Fact / Inference / Assumption vocabulary
-- [`workshop-facilitation`](../workshop-facilitation/SKILL.md): interaction protocol
+- `research-synthesis`: upstream; what you've learned
+- `opportunity-solution-tree`: where assumptions about solutions get tested
+- `pol-probe-advisor` and `pol-probe`: test an assumption cheaply
+- `derisk-measurement-advisor`: how to measure it
+- `lean-ux-canvas` and `recommendation-canvas`: related framings
+- `epic-hypothesis`: turn the chosen assumption into a hypothesis
+- `autonomous-investigation`: Fact / Inference / Assumption vocabulary
+- `workshop-facilitation`: interaction protocol
 
 ### External Frameworks
 - **Assumption mapping, leap-of-faith assumptions:** Eric Ries, *The Lean Startup*; David J. Bland and Alex Osterwalder, *Testing Business Ideas*.

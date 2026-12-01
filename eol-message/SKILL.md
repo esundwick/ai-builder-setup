@@ -282,7 +282,7 @@ message.
 ### Step 6: Present the transition solution
 
 **Replacement or Migration path** — use positioning statement format (see
-[`positioning-statement`](../positioning-statement/SKILL.md)):
+`positioning-statement`):
 
 ```markdown
 **For** [affected customer]
@@ -354,7 +354,7 @@ After delivering the draft, offer numbered options:
 1. **Pressure-test it** — I'll read it back as a skeptical customer and flag what's unclear
 2. **Resize it** — produce the Brief or Full version of this same message
 3. **Segment it** — variants for enterprise accounts, SMB, and partners, who need different things
-4. **Check the readiness case** — see [`eol-readiness-advisor`](../eol-readiness-advisor/SKILL.md)
+4. **Check the readiness case** — see `eol-readiness-advisor`
    if the decision itself still needs defending
 
 Pick a number, combine them, or tell me what you need."
@@ -445,11 +445,11 @@ These stand on their own — none is a prerequisite for this skill, and this ski
 prerequisite for them. If you ran a readiness assessment and landed on an intensity level, just
 mention it ("Level 2") and this skill will size the message accordingly.
 
-- [`eol-readiness-advisor`](../eol-readiness-advisor/SKILL.md) — the go/no-go decision and
+- `eol-readiness-advisor` — the go/no-go decision and
   intensity dial, if the retirement itself still needs a case
-- [`positioning-statement`](../positioning-statement/SKILL.md) — informs the transition solution
-- [`problem-statement`](../problem-statement/SKILL.md) — helps frame the customer impact section
-- [`proto-persona`](../proto-persona/SKILL.md) — defines the affected customers for segmented
+- `positioning-statement` — informs the transition solution
+- `problem-statement` — helps frame the customer impact section
+- `proto-persona` — defines the affected customers for segmented
   variants
 
 ### External Frameworks

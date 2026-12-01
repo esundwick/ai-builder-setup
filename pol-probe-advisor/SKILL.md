@@ -85,7 +85,7 @@ Anything supplied with the invocation itself — text after the skill name, a pa
 
 ### Facilitation Source of Truth
 
-Use [`workshop-facilitation`](../workshop-facilitation/SKILL.md) as the default interaction protocol for this skill.
+Use `workshop-facilitation` as the default interaction protocol for this skill.
 
 **Default entry mode:** Guided · set in `pm-skills.config.yaml` (library-wide default or a per-skill override); the user's own choice in the session always wins. On the first turn, offer all three modes, then open in the default without waiting for a pick: Guided asks the first question, Context dump invites the paste, Best guess asks for a one-sentence minimum and drafts with every assumption labeled.
 
@@ -489,11 +489,11 @@ If executives need a demo, build it *after* you've validated the hypothesis with
 ## References
 
 ### Related Skills
-- **[pol-probe](../pol-probe/SKILL.md)** (Component) — Template for documenting PoL probes
-- **[problem-statement](../problem-statement/SKILL.md)** (Component) — Frame problem before choosing validation method
-- **[problem-framing-canvas](../problem-framing-canvas/SKILL.md)** (Interactive) — MITRE Problem Framing before validation
-- **[discovery-process](../discovery-process/SKILL.md)** (Workflow) — Use PoL probes in validation phase
-- **[epic-hypothesis](../epic-hypothesis/SKILL.md)** (Component) — Turn epics into testable hypotheses
+- **pol-probe (`pol-probe`)** (Component) — Template for documenting PoL probes
+- **problem-statement (`problem-statement`)** (Component) — Frame problem before choosing validation method
+- **problem-framing-canvas (`problem-framing-canvas`)** (Interactive) — MITRE Problem Framing before validation
+- **discovery-process (`discovery-process`)** (Workflow) — Use PoL probes in validation phase
+- **epic-hypothesis (`epic-hypothesis`)** (Component) — Turn epics into testable hypotheses
 
 ### External Frameworks
 - **Jeff Patton** — *User Story Mapping* (lean validation principles)

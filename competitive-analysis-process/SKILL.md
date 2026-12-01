@@ -55,9 +55,9 @@ decision: whether we defend down-market or push up. We have last quarter's lands
 - **Steps delegate; this skill orchestrates.** Each step below names the skill that does the work.
   This file holds the sequence, the frameworks, and the decision points — not the research mechanics.
 - **Evidence discipline throughout.** Every step honors the
-  [`autonomous-investigation`](../autonomous-investigation/SKILL.md) protocol
+  `autonomous-investigation` protocol
   (Fact/Inference/Assumption labels, real URLs, confidence stacking), drawing signals from the
-  channels in [`intelligence-collection-disciplines`](../intelligence-collection-disciplines/SKILL.md).
+  channels in `intelligence-collection-disciplines`.
 - **Named frameworks, cited.** Each step stands on published strategy work — Porter's Five Forces,
   the Kano model, Jobs-to-be-Done, the Business Model Canvas, Ries & Trout positioning, Hamel &
   Prahalad strategic intent. The frameworks are defined where used; agents shouldn't assume prior
@@ -68,7 +68,7 @@ decision: whether we defend down-market or push up. We have last quarter's lands
 ## Application
 
 **Step 0 — Scope.** Confirm the decision, the competitor set (or run
-[`market-landscape-scan`](../market-landscape-scan/SKILL.md) to find it), and which steps matter.
+`market-landscape-scan` to find it), and which steps matter.
 Offer the six steps as a numbered menu; recommend a subset when the decision doesn't need all six.
 
 ### Step 1: Overview of the Competitive Landscape
@@ -77,7 +77,7 @@ Offer the six steps as a numbered menu; recommend a subset when the decision doe
 
 - **Frameworks:** Porter's Five Forces (industry structure); strategic group mapping (clustering
   competitors by GTM model, innovation pattern, or regional depth); market fragmentation indexing.
-- **Run:** [`market-landscape-scan`](../market-landscape-scan/SKILL.md) — segments, player map,
+- **Run:** `market-landscape-scan` — segments, player map,
   dynamics, whitespace with the dead-zone test.
 - **Decision point:** which 2-4 players deserve depth? Everything downstream narrows to them.
 
@@ -88,7 +88,7 @@ Offer the six steps as a numbered menu; recommend a subset when the decision doe
 - **Frameworks:** Kano model (which features delight vs. merely satisfy); Geoffrey Moore's Whole
   Product model (core product vs. the ring of services and integrations deals actually hinge on);
   JTBD-based capability maps (compare by customer job, not by feature name).
-- **Run:** [`competitive-research-snapshot`](../competitive-research-snapshot/SKILL.md) on the
+- **Run:** `competitive-research-snapshot` on the
   selected players — its comparison matrix is this step's artifact.
 - **Watch for:** feature parity theater. A capability map by job-to-be-done exposes what a feature
   checklist hides: two "identical" features serving different jobs badly.
@@ -99,7 +99,7 @@ Offer the six steps as a numbered menu; recommend a subset when the decision doe
 
 - **Frameworks:** Outcome-Driven Innovation (score against customer-defined outcomes); Value
   Proposition Canvas (their promise vs. the jobs/pains/gains that matter).
-- **Run:** [`voice-of-customer-miner`](../voice-of-customer-miner/SKILL.md) across the sources your
+- **Run:** `voice-of-customer-miner` across the sources your
   buyer reads — need themes, quoted verbatims, competitor weak points, and switching triggers, each
   with a source-bias note.
 - **Watch for:** vendor-authored "reviews" and case studies. Independent complaint clusters are the
@@ -111,7 +111,7 @@ Offer the six steps as a numbered menu; recommend a subset when the decision doe
 
 - **Frameworks:** Business Model Canvas (how the whole machine fits together); revenue stream
   breakdown; sales channel profiling (direct vs. OEM vs. VAR vs. platform).
-- **Run:** [`company-intel`](../company-intel/SKILL.md) per deep-dive competitor — its eleven-section
+- **Run:** `company-intel` per deep-dive competitor — its eleven-section
   output (financials, offers, org signals) is this step's artifact; FININT sources per
   `intelligence-collection-disciplines` do the heavy lifting.
 - **Watch for:** press-release accounting. Filings and earnings calls outrank announcements —
@@ -124,7 +124,7 @@ Offer the six steps as a numbered menu; recommend a subset when the decision doe
 - **Frameworks:** Ries & Trout positioning theory (the battle is for the buyer's mind); perceptual
   mapping (price vs. value-perception plots; find the uncontested space); Blue Ocean strategy canvas.
 - **Run:** contrast their *stated* positioning (Step 2 snapshots) against *customer language* (Step 3
-  review mining); draft or revise with [`positioning-statement`](../positioning-statement/SKILL.md).
+  review mining); draft or revise with `positioning-statement`.
 - **Watch for:** the promise-delivery gap — where a competitor's marketing writes checks their reviews
   say they don't cash. That gap is a positioning counter-move waiting to be claimed.
 
@@ -135,10 +135,10 @@ Offer the six steps as a numbered menu; recommend a subset when the decision doe
 - **Frameworks:** Hamel & Prahalad's strategic intent (read the ambition behind the moves); the
   Innovation Ambition Matrix (core/adjacent/transformational mix of their bets).
 - **Run:** the forward-looking disciplines in
-  [`intelligence-collection-disciplines`](../intelligence-collection-disciplines/SKILL.md) — TECHINT
+  `intelligence-collection-disciplines` — TECHINT
   (patent clusters, trademark filings, preprints), HUMINT (hiring surges, leadership moves), FININT
   (earnings language, M&A themes), MASINT (supply chain, facility buildout) — fused via the
-  confidence-stacking rule. [`competitive-intel-watch`](../competitive-intel-watch/SKILL.md) keeps
+  confidence-stacking rule. `competitive-intel-watch` keeps
   this step running on a cadence after the initial pass.
 - **Watch for:** single-signal panic. One patent is exploration; a cluster plus a hiring surge plus a
   subdomain cert is a committed bet. Stack before you brief.
@@ -147,12 +147,12 @@ Offer the six steps as a numbered menu; recommend a subset when the decision doe
 
 Close by building what the audience consumes — offer as a numbered menu:
 
-1. **Battle cards** for the field — [`battle-card-builder`](../battle-card-builder/SKILL.md)
+1. **Battle cards** for the field — `battle-card-builder`
 2. **Executive comparison matrix** — from Step 2's snapshot
 3. **Positioning counter-moves** — from Step 5's gap analysis
 4. **Threat assessment brief** — Step 6's fused signals, with confidence levels and recommended responses
 
-Then set the maintenance cadence: [`competitive-intel-watch`](../competitive-intel-watch/SKILL.md) on
+Then set the maintenance cadence: `competitive-intel-watch` on
 the schedule the artifact mapping in `intelligence-collection-disciplines` prescribes (weekly SIGINT
 layer for cards, quarterly deep passes for direction).
 
@@ -196,15 +196,15 @@ steps merged, one run out of order, cadence slowed — with each call's reasonin
 
 ## References
 
-- [`market-landscape-scan`](../market-landscape-scan/SKILL.md) (Workflow) — Step 1
-- [`competitive-research-snapshot`](../competitive-research-snapshot/SKILL.md) (Workflow) — Step 2
-- [`voice-of-customer-miner`](../voice-of-customer-miner/SKILL.md) (Workflow) — Step 3
-- [`company-intel`](../company-intel/SKILL.md) (Workflow) — Step 4
-- [`positioning-statement`](../positioning-statement/SKILL.md) (Component) — Step 5
-- [`competitive-intel-watch`](../competitive-intel-watch/SKILL.md) (Workflow) — Step 6 cadence + maintenance
-- [`battle-card-builder`](../battle-card-builder/SKILL.md) (Workflow) — Step 7 output
-- [`intelligence-collection-disciplines`](../intelligence-collection-disciplines/SKILL.md) (Component) — signal channels throughout
-- [`autonomous-investigation`](../autonomous-investigation/SKILL.md) (Workflow) — evidence discipline throughout
+- `market-landscape-scan` (Workflow) — Step 1
+- `competitive-research-snapshot` (Workflow) — Step 2
+- `voice-of-customer-miner` (Workflow) — Step 3
+- `company-intel` (Workflow) — Step 4
+- `positioning-statement` (Component) — Step 5
+- `competitive-intel-watch` (Workflow) — Step 6 cadence + maintenance
+- `battle-card-builder` (Workflow) — Step 7 output
+- `intelligence-collection-disciplines` (Component) — signal channels throughout
+- `autonomous-investigation` (Workflow) — evidence discipline throughout
 - External frameworks: Porter, *How Competitive Forces Shape Strategy* (HBR, 1979); Kano, attractive
   quality theory; Moore, *Crossing the Chasm* (Whole Product); Ulwick, Outcome-Driven Innovation;
   Osterwalder & Pigneur, *Business Model Generation*; Ries & Trout, *Positioning*; Hamel & Prahalad,

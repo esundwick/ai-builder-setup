@@ -90,7 +90,7 @@ it does.
 
 ### Facilitation Source of Truth
 
-Use [`workshop-facilitation`](../workshop-facilitation/SKILL.md) as the interaction protocol. Give
+Use `workshop-facilitation` as the interaction protocol. Give
 the heads-up at the start — four questions, about fifteen minutes — and let the user dump context
 to skip ahead.
 
@@ -229,14 +229,14 @@ Then offer numbered next steps:
 
 "Where next?
 
-1. **Run the retirement properly** — [`eol-readiness-advisor`](../eol-readiness-advisor/SKILL.md)
-   for the go/no-go, or [`eol-process`](../eol-process/SKILL.md) for the whole thing
+1. **Run the retirement properly** — `eol-readiness-advisor`
+   for the go/no-go, or `eol-process` for the whole thing
 2. **Build the replacement risk register** — see
-   [`product-lifecycle-plays`](../product-lifecycle-plays/SKILL.md), especially the seven hazards
-3. **Plan the extension** — [`organic-growth-advisor`](../organic-growth-advisor/SKILL.md) for which
+   `product-lifecycle-plays`, especially the seven hazards
+3. **Plan the extension** — `organic-growth-advisor` for which
    growth path the variant serves
 4. **Run this across the whole line** — the portfolio worksheet in
-   [`product-lifecycle-plays`](../product-lifecycle-plays/SKILL.md)
+   `product-lifecycle-plays`
 
 Pick a number, combine them, or tell me what you'd rather do."
 
@@ -393,14 +393,14 @@ somewhere better to be.
 These stand on their own — none is a prerequisite for this skill, and this skill isn't a
 prerequisite for them.
 
-- [`product-lifecycle-plays`](../product-lifecycle-plays/SKILL.md) — the framework behind this
+- `product-lifecycle-plays` — the framework behind this
   triage: the strategy grid, the seven hazards, the risk register, the portfolio worksheet
-- [`eol-readiness-advisor`](../eol-readiness-advisor/SKILL.md) — the retirement play's go/no-go
-- [`eol-process`](../eol-process/SKILL.md) — running a retirement end to end
-- [`organic-growth-advisor`](../organic-growth-advisor/SKILL.md) — which growth path an extension
+- `eol-readiness-advisor` — the retirement play's go/no-go
+- `eol-process` — running a retirement end to end
+- `organic-growth-advisor` — which growth path an extension
   serves
-- [`ansoff-matrix`](../ansoff-matrix/SKILL.md) — where the next tranche of growth comes from
-- [`workshop-facilitation`](../workshop-facilitation/SKILL.md) — the interaction protocol
+- `ansoff-matrix` — where the next tranche of growth comes from
+- `workshop-facilitation` — the interaction protocol
 
 ### External Frameworks
 - Product Life Cycle (PLC) — the five-stage economic model

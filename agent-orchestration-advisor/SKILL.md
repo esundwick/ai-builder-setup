@@ -27,7 +27,7 @@ This is not about prompt writing—it's about **architecting workflows where AI 
 ## Input
 
 **Works best with:** The workflow or recurring task you want to orchestrate — described in a sentence or two, however manual or messy it is today.
-**Also useful:** Where it breaks down now (too slow, too sequential, too dependent on you), the tools your team already uses, and whether you've worked through [context-engineering-advisor](../context-engineering-advisor/SKILL.md) first (it's the prerequisite discipline).
+**Also useful:** Where it breaks down now (too slow, too sequential, too dependent on you), the tools your team already uses, and whether you've worked through context-engineering-advisor (`context-engineering-advisor`) first (it's the prerequisite discipline).
 
 Anything supplied with the invocation itself — text after the skill name, a pasted context dump, or an appended `ARGUMENTS:` line — counts as answers already given. Use it and skip whatever it covers; don't re-ask.
 
@@ -764,10 +764,10 @@ Would you like me to:
 ## References
 
 ### Related Skills
-- **[context-engineering-advisor](../context-engineering-advisor/SKILL.md)** (Interactive) — **Prerequisite:** Build context foundations before orchestration
-- **[ai-shaped-readiness-advisor](../ai-shaped-readiness-advisor/SKILL.md)** (Interactive) — Assesses Agent Orchestration maturity (Competency #2)
-- **[pol-probe-advisor](../pol-probe-advisor/SKILL.md)** (Interactive) — Vibe Coding connection (rapid prototyping)
-- **[discovery-process](../discovery-process/SKILL.md)** (Workflow) — Use orchestrated agents in discovery phase
+- **context-engineering-advisor (`context-engineering-advisor`)** (Interactive) — **Prerequisite:** Build context foundations before orchestration
+- **ai-shaped-readiness-advisor (`ai-shaped-readiness-advisor`)** (Interactive) — Assesses Agent Orchestration maturity (Competency #2)
+- **pol-probe-advisor (`pol-probe-advisor`)** (Interactive) — Vibe Coding connection (rapid prototyping)
+- **discovery-process (`discovery-process`)** (Workflow) — Use orchestrated agents in discovery phase
 
 ### External Frameworks
 - **Dean Peters** — *The Product Manager as an Orchestrator* (Productside research)

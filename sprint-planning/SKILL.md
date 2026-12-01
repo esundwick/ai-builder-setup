@@ -90,8 +90,8 @@ and teach themselves to stop trusting the plan.
 Pull from the prioritized backlog only what serves the goal, in priority order, and stop when
 capacity (less slack) is reached. Each item should be **ready**: understood, small enough to finish,
 and with a clear "done." If it isn't, send it to
-[`backlog-refinement-advisor`](../backlog-refinement-advisor/SKILL.md) rather than guessing.
-Large items split by thin vertical slices ([`user-story-splitting`](../user-story-splitting/SKILL.md)).
+`backlog-refinement-advisor` rather than guessing.
+Large items split by thin vertical slices (`user-story-splitting`).
 
 ### Risks and Dependencies Are Planned Work
 
@@ -108,7 +108,7 @@ Carryover is expected where the lead time is real; the goal still sets the direc
 
 ### Facilitation Source of Truth
 
-Use [`workshop-facilitation`](../workshop-facilitation/SKILL.md) as the interaction protocol when
+Use `workshop-facilitation` as the interaction protocol when
 running this conversationally.
 
 **Default entry mode:** Guided · set in `pm-skills.config.yaml` (library-wide default or a per-skill override); the user's own choice in the session always wins. On the first turn, offer all three modes, then open in the default without waiting for a pick: Guided asks the first question, Context dump invites the paste, Best guess asks for a one-sentence minimum and drafts with every assumption labeled.
@@ -116,8 +116,8 @@ running this conversationally.
 ### Anti-Patterns (what this is NOT)
 - **Not a status meeting.** It decides what the team commits to.
 - **Not estimation by the PM.** The team sizes the work.
-- **Not a forecast of the roadmap.** See [`roadmap-planning`](../roadmap-planning/SKILL.md).
-- **Not the backlog's priority order.** See [`prioritization-advisor`](../prioritization-advisor/SKILL.md).
+- **Not a forecast of the roadmap.** See `roadmap-planning`.
+- **Not the backlog's priority order.** See `prioritization-advisor`.
 
 ---
 
@@ -208,12 +208,12 @@ supplier dependency).
 - [`examples/sample.md`](examples/sample.md), [`examples/sample-industrial.md`](examples/sample-industrial.md)
 
 ### Related Skills
-- [`backlog-refinement-advisor`](../backlog-refinement-advisor/SKILL.md): upstream; makes items ready
-- [`prioritization-advisor`](../prioritization-advisor/SKILL.md): the order of the backlog
-- [`user-story-splitting`](../user-story-splitting/SKILL.md): slice large items
-- [`release-readiness`](../release-readiness/SKILL.md): downstream; the check before shipping
-- [`roadmap-planning`](../roadmap-planning/SKILL.md): the longer horizon the sprint serves
-- [`workshop-facilitation`](../workshop-facilitation/SKILL.md): interaction protocol
+- `backlog-refinement-advisor`: upstream; makes items ready
+- `prioritization-advisor`: the order of the backlog
+- `user-story-splitting`: slice large items
+- `release-readiness`: downstream; the check before shipping
+- `roadmap-planning`: the longer horizon the sprint serves
+- `workshop-facilitation`: interaction protocol
 
 ### External Frameworks
 - **Sprint goal and sprint planning:** *The Scrum Guide* (Ken Schwaber and Jeff Sutherland).

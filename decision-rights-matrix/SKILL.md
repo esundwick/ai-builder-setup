@@ -129,7 +129,7 @@ the same failure as under-building it for a global one. Offer a level and let th
 
 ### Facilitation Source of Truth
 
-Use [`workshop-facilitation`](../workshop-facilitation/SKILL.md) as the interaction protocol when
+Use `workshop-facilitation` as the interaction protocol when
 running this conversationally. Draft the matrix as a proposal and have the named people confirm it.
 
 **Default entry mode:** Guided · set in `pm-skills.config.yaml` (library-wide default or a per-skill override); the user's own choice in the session always wins. On the first turn, offer all three modes, then open in the default without waiting for a pick: Guided asks the first question, Context dump invites the paste, Best guess asks for a one-sentence minimum and drafts with every assumption labeled.
@@ -138,7 +138,7 @@ running this conversationally. Draft the matrix as a proposal and have the named
 - **Not an org chart.** It's about decisions, not reporting lines.
 - **Not authority granted by the PM.** Leadership has to agree it, or it's a wish.
 - **Not a process for every decision.** Only the ones that hurt.
-- **Not stakeholder management.** See [`stakeholder-mapping`](../stakeholder-mapping/SKILL.md) for the people dynamics.
+- **Not stakeholder management.** See `stakeholder-mapping` for the people dynamics.
 
 ---
 
@@ -231,12 +231,12 @@ pricing in a matrix organization).
 - [`examples/sample.md`](examples/sample.md), [`examples/sample-industrial.md`](examples/sample-industrial.md)
 
 ### Related Skills
-- [`pm-role-charter`](../pm-role-charter/SKILL.md): the PM's own role boundaries
-- [`stakeholder-mapping`](../stakeholder-mapping/SKILL.md): the people behind each role
-- [`launch-plan`](../launch-plan/SKILL.md): the go/no-go decision this matrix assigns
-- [`eol-stakeholder-sequence`](../eol-stakeholder-sequence/SKILL.md) and [`eol-readiness-advisor`](../eol-readiness-advisor/SKILL.md): end-of-life decisions
-- [`prioritization-advisor`](../prioritization-advisor/SKILL.md): how the roadmap decision gets made
-- [`workshop-facilitation`](../workshop-facilitation/SKILL.md): interaction protocol
+- `pm-role-charter`: the PM's own role boundaries
+- `stakeholder-mapping`: the people behind each role
+- `launch-plan`: the go/no-go decision this matrix assigns
+- `eol-stakeholder-sequence` and `eol-readiness-advisor`: end-of-life decisions
+- `prioritization-advisor`: how the roadmap decision gets made
+- `workshop-facilitation`: interaction protocol
 
 ### External Frameworks
 - **RACI:** standard responsibility assignment practice with no single originator.

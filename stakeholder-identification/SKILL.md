@@ -156,9 +156,9 @@ The second list produces a PRD with different requirements, a different rollout 
 
 ## References
 
-- [stakeholder-mapping](../stakeholder-mapping/SKILL.md) — next step: prioritize the identified stakeholders using Power × Interest and Impact × Power grids
-- [stakeholder-engagement-advisor](../stakeholder-engagement-advisor/SKILL.md) — per-stakeholder engagement planning once priority targets are set
-- [discovery-interview-prep](../discovery-interview-prep/SKILL.md) — use identified stakeholders as the basis for research recruitment
-- [proto-persona](../proto-persona/SKILL.md) — once high-priority user stakeholders are identified, develop hypothesis-driven personas
+- stakeholder-mapping (`stakeholder-mapping`) — next step: prioritize the identified stakeholders using Power × Interest and Impact × Power grids
+- stakeholder-engagement-advisor (`stakeholder-engagement-advisor`) — per-stakeholder engagement planning once priority targets are set
+- discovery-interview-prep (`discovery-interview-prep`) — use identified stakeholders as the basis for research recruitment
+- proto-persona (`proto-persona`) — once high-priority user stakeholders are identified, develop hypothesis-driven personas
 - MITRE Innovation Toolkit — [Stakeholder Identification Canvas](https://itk.mitre.org/toolkit-tools/stakeholder-identification-canvas/)
 - MITRE Innovation Toolkit — [Community Map](https://itk.mitre.org/toolkit-tools/community-map/)

@@ -36,7 +36,7 @@ resell both.
 - **E2 — On-unit fault isolation** (the diagnosis-time problem; validated in discovery)
 - **E3 — High-channel-count I/O module** (closes the integrator range gap; needs new tooling)
 - **E4 — NFA-200 End-of-Sale execution** (not a feature, but it consumes real product and channel
-  capacity — see [`eol-checklist`](../../eol-checklist/SKILL.md))
+  capacity — see `eol-checklist`)
 - **E5 — Integrator configuration reuse** (reduces commissioning time; software only)
 
 **Phase 3 — Prioritize**

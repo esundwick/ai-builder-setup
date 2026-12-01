@@ -50,12 +50,12 @@ specifically watching for pricing moves. [snapshot]`
 
 ## Key Concepts
 
-- **Governing protocol:** honors the [`autonomous-investigation`](../autonomous-investigation/SKILL.md)
+- **Governing protocol:** honors the `autonomous-investigation`
   contract — question budget of 2 (this skill's tightest), search-plan gate, Fact/Inference/Assumption
   labels, Just Enough Mode, stable schema, 4-option Final Step.
 - **Discipline mix:** SIGINT first (site diffs, pricing pages, job posts — the freshest layer), with
   OSINT and HUMINT signals monthly and FININT on the quarterly pass — the fusion cadence in
-  [`intelligence-collection-disciplines`](../intelligence-collection-disciplines/SKILL.md) is this
+  `intelligence-collection-disciplines` is this
   skill's operating rhythm.
 - **The materiality bar.** Report a change only if a sales rep, pricing owner, or roadmap owner would
   plausibly act on it: pricing/packaging changes, launches and deprecations, positioning shifts,
@@ -69,7 +69,7 @@ specifically watching for pricing moves. [snapshot]`
 - **Do-not-invent list:** competitors, features, pricing, market share, customer wins, roadmap items,
   product claims. Every claimed change carries a URL *and a date*.
 - **When NOT to use:** no baseline exists and you want the full treatment → run
-  [`competitive-research-snapshot`](../competitive-research-snapshot/SKILL.md) first; the scope itself
+  `competitive-research-snapshot` first; the scope itself
   changed (new segment, pivot) → re-snapshot from scratch rather than diffing a stale scope.
 
 ## Application
@@ -128,7 +128,7 @@ A copy/paste fill-in version of this schema, with quality checks, lives in [`tem
 
 ### Final Step (offer exactly 4 options)
 
-1. Update the battle card sections flagged above ([`battle-card-builder`](../battle-card-builder/SKILL.md))
+1. Update the battle card sections flagged above (`battle-card-builder`)
 2. Deep-dive the most significant change
 3. Produce the refreshed full snapshot (new baseline)
 4. Adjust the materiality bar or competitor list for next run
@@ -178,10 +178,10 @@ reported as material.
 
 ## References
 
-- [`autonomous-investigation`](../autonomous-investigation/SKILL.md) (Workflow) — the governing protocol
-- [`intelligence-collection-disciplines`](../intelligence-collection-disciplines/SKILL.md) (Component) — the fusion cadence this watch runs on
-- [`competitive-research-snapshot`](../competitive-research-snapshot/SKILL.md) (Workflow) — produces the baseline this skill diffs against
-- [`battle-card-builder`](../battle-card-builder/SKILL.md) (Workflow) — consumes the update flags
-- [`pestel-analysis`](../pestel-analysis/SKILL.md) (Component) — the macro-environment sibling of this competitor-level watch
+- `autonomous-investigation` (Workflow) — the governing protocol
+- `intelligence-collection-disciplines` (Component) — the fusion cadence this watch runs on
+- `competitive-research-snapshot` (Workflow) — produces the baseline this skill diffs against
+- `battle-card-builder` (Workflow) — consumes the update flags
+- `pestel-analysis` (Component) — the macro-environment sibling of this competitor-level watch
 - Adapted from `market-intelligence/competitive-intel-watch-prompt.md` in the
   `https://github.com/deanpeters/product-manager-prompts` repo.

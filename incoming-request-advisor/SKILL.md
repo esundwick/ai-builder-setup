@@ -70,7 +70,7 @@ Every bullet in the breakdown is 4 to 8 words, ASCII only, short and scannable �
 
 ### Facilitation Source of Truth
 
-Use [`workshop-facilitation`](../workshop-facilitation/SKILL.md) as the default interaction protocol for this skill.
+Use `workshop-facilitation` as the default interaction protocol for this skill.
 
 **Default entry mode:** Context dump · set in `pm-skills.config.yaml` (library-wide default or a per-skill override); the user's own choice in the session always wins. On the first turn, offer all three modes, then open in the default without waiting for a pick: Guided asks the first question, Context dump invites the paste, Best guess asks for a one-sentence minimum and drafts with every assumption labeled.
 
@@ -227,11 +227,11 @@ Then: "Is the board meeting date fixed? Do they need working software or a credi
 ## References
 
 ### Related Skills
-- [`workshop-facilitation`](../workshop-facilitation/SKILL.md) — Facilitation protocol for this interactive skill (source of truth)
-- [`jobs-to-be-done`](../jobs-to-be-done/SKILL.md) — Deepen the job-to-be-done read surfaced in Section 4
-- [`stakeholder-mapping`](../stakeholder-mapping/SKILL.md) — Extend the Sender Read into a full power/stake map
-- [`opportunity-solution-tree`](../opportunity-solution-tree/SKILL.md) — Use when option 3 (reframe as discovery framing) is chosen
-- [`problem-statement`](../problem-statement/SKILL.md) — Turn the Underlying Problem Space into a shareable framing
+- `workshop-facilitation` — Facilitation protocol for this interactive skill (source of truth)
+- `jobs-to-be-done` — Deepen the job-to-be-done read surfaced in Section 4
+- `stakeholder-mapping` — Extend the Sender Read into a full power/stake map
+- `opportunity-solution-tree` — Use when option 3 (reframe as discovery framing) is chosen
+- `problem-statement` — Turn the Underlying Problem Space into a shareable framing
 
 ### Source Material
 - Original prompt "Incoming Request Breakdown" by Dean Peters (July 8, 2026)

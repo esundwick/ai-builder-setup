@@ -50,12 +50,12 @@ EU-only — this supports a Q4 market-entry decision.`
 
 ## Key Concepts
 
-- **Governing protocol:** this skill honors the [`autonomous-investigation`](../autonomous-investigation/SKILL.md)
+- **Governing protocol:** this skill honors the `autonomous-investigation`
   contract — question budget of 3, search-plan gate, Fact/Inference/Assumption labels, Just Enough
   Mode, stable schema, 4-option Final Step.
 - **Discipline mix:** primarily OSINT (analyst and review coverage, press, communities) with
   GEOINT/DEMOINT for segment reality-checks and FININT for funding signals — see
-  [`intelligence-collection-disciplines`](../intelligence-collection-disciplines/SKILL.md).
+  `intelligence-collection-disciplines`.
 - **Buyer-view segmentation.** Map the market as *buyers* experience it, not as vendors or analysts
   carve it — and note where the two disagree. Analyst quadrants are a map someone else drew for their
   own purposes; the disagreement between vendor categories and buyer reality is often where the
@@ -127,9 +127,9 @@ A copy/paste fill-in version of this schema, with quality checks, lives in [`tem
 
 ### Final Step (offer exactly 4 options)
 
-1. Run [`competitive-research-snapshot`](../competitive-research-snapshot/SKILL.md) on the deep-dive players
-2. Run [`tam-sam-som-calculator`](../tam-sam-som-calculator/SKILL.md) sizing on the most promising segment
-3. Draft a positioning hypothesis against this landscape ([`positioning-statement`](../positioning-statement/SKILL.md))
+1. Run `competitive-research-snapshot` on the deep-dive players
+2. Run `tam-sam-som-calculator` sizing on the most promising segment
+3. Draft a positioning hypothesis against this landscape (`positioning-statement`)
 4. Schedule-ready version: what should a quarterly re-scan watch?
 
 Accept `1`, `2`, `3`, `4`, `1 and 2`, `Verbose Mode`, or a custom path.
@@ -176,10 +176,10 @@ completely.
 
 ## References
 
-- [`autonomous-investigation`](../autonomous-investigation/SKILL.md) (Workflow) — the governing protocol
-- [`intelligence-collection-disciplines`](../intelligence-collection-disciplines/SKILL.md) (Component) — discipline sources and signal chains
-- [`competitive-research-snapshot`](../competitive-research-snapshot/SKILL.md) (Workflow) — deep-dive on the players this scan surfaces
-- [`tam-sam-som-calculator`](../tam-sam-som-calculator/SKILL.md) (Component) — sizes the segments this scan maps
-- [`positioning-statement`](../positioning-statement/SKILL.md) (Component) — positions against this landscape
+- `autonomous-investigation` (Workflow) — the governing protocol
+- `intelligence-collection-disciplines` (Component) — discipline sources and signal chains
+- `competitive-research-snapshot` (Workflow) — deep-dive on the players this scan surfaces
+- `tam-sam-som-calculator` (Component) — sizes the segments this scan maps
+- `positioning-statement` (Component) — positions against this landscape
 - Adapted from `market-intelligence/market-landscape-scan-prompt.md` in the
   `https://github.com/deanpeters/product-manager-prompts` repo.

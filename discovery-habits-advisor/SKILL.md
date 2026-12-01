@@ -108,7 +108,7 @@ the habit alive between visits.
 ### Capture Evidence Where the Team Will See It
 
 One shared place, simple notes, each with who, when, and what was said in their words. Keep
-observation separate from interpretation (see [`research-synthesis`](../research-synthesis/SKILL.md)).
+observation separate from interpretation (see `research-synthesis`).
 A weekly one-line "what we learned" posted where the team already looks (the planning doc, the
 channel) does more than a perfect repository nobody opens.
 
@@ -120,7 +120,7 @@ second-hand version and argues from opinion.
 
 ### Facilitation Source of Truth
 
-Use [`workshop-facilitation`](../workshop-facilitation/SKILL.md) as the interaction protocol:
+Use `workshop-facilitation` as the interaction protocol:
 heads-up, one question per turn, numbered options, and best-guess mode on request.
 
 **Default entry mode:** Guided · set in `pm-skills.config.yaml` (library-wide default or a per-skill override); the user's own choice in the session always wins. On the first turn, offer all three modes, then open in the default without waiting for a pick: Guided asks the first question, Context dump invites the paste, Best guess asks for a one-sentence minimum and drafts with every assumption labeled.
@@ -207,7 +207,7 @@ where evidence is reviewed.
 2. [one action]
 
 ### Skills to pair
-[`discovery-interview-prep`](../discovery-interview-prep/SKILL.md), [`research-synthesis`](../research-synthesis/SKILL.md), [`opportunity-solution-tree`](../opportunity-solution-tree/SKILL.md)
+`discovery-interview-prep`, `research-synthesis`, `opportunity-solution-tree`
 ```
 
 ---
@@ -283,12 +283,12 @@ reports, so ask partners to bring an engineer to one call a month.
 ## References
 
 ### Related Skills
-- [`discovery-interview-prep`](../discovery-interview-prep/SKILL.md): run the conversations
-- [`discovery-process`](../discovery-process/SKILL.md): the full process
-- [`research-synthesis`](../research-synthesis/SKILL.md): make sense of what you hear
-- [`opportunity-solution-tree`](../opportunity-solution-tree/SKILL.md): where the evidence accumulates
-- [`survey-design-advisor`](../survey-design-advisor/SKILL.md): size what you found
-- [`workshop-facilitation`](../workshop-facilitation/SKILL.md): interaction protocol
+- `discovery-interview-prep`: run the conversations
+- `discovery-process`: the full process
+- `research-synthesis`: make sense of what you hear
+- `opportunity-solution-tree`: where the evidence accumulates
+- `survey-design-advisor`: size what you found
+- `workshop-facilitation`: interaction protocol
 
 ### External Frameworks
 - **Continuous discovery habits:** Teresa Torres, *Continuous Discovery Habits* (2021), the weekly touchpoints and product trio.

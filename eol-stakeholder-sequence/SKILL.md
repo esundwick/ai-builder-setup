@@ -196,7 +196,7 @@ relationships you think are intact.
 1. **Build the phase-gated checklist** — the operational plan (Recommended)
 2. **Draft talking points for the three most sensitive stops**
 3. **Build the internal enablement pack** — support FAQ, sales talking points, objections
-4. **Draft the customer announcement** — see [`eol-message`](../eol-message/SKILL.md)
+4. **Draft the customer announcement** — see `eol-message`
 
 Reply with a number, a combination ('1 & 3'), or your own path."
 
@@ -271,12 +271,12 @@ These stand on their own — none is a prerequisite for this skill, and this ski
 prerequisite for them. If you already chose a level elsewhere, say "Level 2" and this skill builds
 to it.
 
-- [`eol-checklist`](../eol-checklist/SKILL.md) — the phase-gated operational plan
-- [`eol-internal-enablement`](../eol-internal-enablement/SKILL.md) — what customer-facing teams get
+- `eol-checklist` — the phase-gated operational plan
+- `eol-internal-enablement` — what customer-facing teams get
   after these conversations
-- [`eol-readiness-advisor`](../eol-readiness-advisor/SKILL.md) — if the decision still needs a case
-- [`eol-message`](../eol-message/SKILL.md) — the customer-facing announcement
-- [`stakeholder-mapping`](../stakeholder-mapping/SKILL.md) — general power/interest mapping for non-EOL work
+- `eol-readiness-advisor` — if the decision still needs a case
+- `eol-message` — the customer-facing announcement
+- `stakeholder-mapping` — general power/interest mapping for non-EOL work
 
 ### External Frameworks
 - Mendelow's Matrix — power/interest prioritization, useful for choosing depth per stop

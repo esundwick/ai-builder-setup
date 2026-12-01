@@ -169,7 +169,7 @@ Highlight conflicts and tradeoffs wherever they appear:
 - Industry analysts (Gartner, Forrester, IDC) and reputable news coverage
 
 **Cite sources.** Every factual claim should include a source. Use the library's canonical evidence
-labels from [`autonomous-investigation`](../autonomous-investigation/SKILL.md): **Fact**
+labels from `autonomous-investigation`: **Fact**
 (source-supported), **Inference** (evidence-based interpretation), **Assumption** (working guess).
 When you're inferring — especially on Lens 6 (PM culture) and Lens 7 (strategic signals) — show the
 basis: "Inference based on [evidence]."
@@ -369,7 +369,7 @@ run it as a delta investigation, not a regeneration:
 
 The user does not need to say "refresh" — if the agent has prior output in context, it should default
 to delta-first reporting. For monitoring a whole competitor *set* at lower depth, hand off to
-[`competitive-intel-watch`](../competitive-intel-watch/SKILL.md); this refresh goes deep on one company.
+`competitive-intel-watch`; this refresh goes deep on one company.
 
 See [`examples/executive-signal-refresh.md`](examples/executive-signal-refresh.md) for a full worked
 refresh (fictional, industrial) — Then/Now shifts, a Dropped Language read that carries the headline, and quiet
@@ -484,7 +484,7 @@ A structured markdown document with 11 numbered sections (12 for competitor sets
 
 In your skill's References section:
 ```markdown
-- **[company-intel](../company-intel/SKILL.md)** (Workflow) — Run first to generate structured company/industry research; this skill consumes Sections [X, Y, Z] as input
+- **company-intel (`company-intel`)** (Workflow) — Run first to generate structured company/industry research; this skill consumes Sections [X, Y, Z] as input
 ```
 
 ### Passing Output to Downstream Skills
@@ -502,17 +502,17 @@ When handing off to a downstream skill, pass the relevant sections explicitly:
 ## References
 
 ### Related Skills
-- **[company-research](../company-research/SKILL.md)** (Component) — Lighter-weight company profile focused on executive quotes and product strategy; `company-intel` is deeper and broader, producing structured output for downstream consumption
-- **[autonomous-investigation](../autonomous-investigation/SKILL.md)** (Workflow) — The evidence-label and confidence protocol this skill's research follows
-- **[intelligence-collection-disciplines](../intelligence-collection-disciplines/SKILL.md)** (Component) — OSINT/FININT/HUMINT source tables and signal chains behind Lenses 1, 6, and 7
-- **[competitive-intel-watch](../competitive-intel-watch/SKILL.md)** (Workflow) — Breadth sibling: monitors the whole competitor set on a cadence while this skill goes deep on one entity
-- **[pestel-analysis](../pestel-analysis/SKILL.md)** (Component) — Deep PESTEL template; consumes Sections 6 and 8 from company-intel
-- **[derisk-measurement-advisor](../derisk-measurement-advisor/SKILL.md)** (Interactive) — Risk scan that benefits from Sections 6 and 8 as context input
-- **[tam-sam-som-calculator](../tam-sam-som-calculator/SKILL.md)** (Component) — Market sizing; consumes Sections 2, 3, 5
-- **[business-health-diagnostic](../business-health-diagnostic/SKILL.md)** (Interactive) — SaaS health diagnosis; consumes Section 2
-- **[positioning-statement](../positioning-statement/SKILL.md)** (Component) — Positioning; consumes Sections 3, 4, 7
-- **[acquisition-channel-advisor](../acquisition-channel-advisor/SKILL.md)** (Interactive) — Go-to-market analysis; consumes Sections 2, 3, 7
-- **[proto-persona](../proto-persona/SKILL.md)** (Component) — Persona creation; consumes Section 3
+- **company-research (`company-research`)** (Component) — Lighter-weight company profile focused on executive quotes and product strategy; `company-intel` is deeper and broader, producing structured output for downstream consumption
+- **autonomous-investigation (`autonomous-investigation`)** (Workflow) — The evidence-label and confidence protocol this skill's research follows
+- **intelligence-collection-disciplines (`intelligence-collection-disciplines`)** (Component) — OSINT/FININT/HUMINT source tables and signal chains behind Lenses 1, 6, and 7
+- **competitive-intel-watch (`competitive-intel-watch`)** (Workflow) — Breadth sibling: monitors the whole competitor set on a cadence while this skill goes deep on one entity
+- **pestel-analysis (`pestel-analysis`)** (Component) — Deep PESTEL template; consumes Sections 6 and 8 from company-intel
+- **derisk-measurement-advisor (`derisk-measurement-advisor`)** (Interactive) — Risk scan that benefits from Sections 6 and 8 as context input
+- **tam-sam-som-calculator (`tam-sam-som-calculator`)** (Component) — Market sizing; consumes Sections 2, 3, 5
+- **business-health-diagnostic (`business-health-diagnostic`)** (Interactive) — SaaS health diagnosis; consumes Section 2
+- **positioning-statement (`positioning-statement`)** (Component) — Positioning; consumes Sections 3, 4, 7
+- **acquisition-channel-advisor (`acquisition-channel-advisor`)** (Interactive) — Go-to-market analysis; consumes Sections 2, 3, 7
+- **proto-persona (`proto-persona`)** (Component) — Persona creation; consumes Section 3
 
 ### Research Sources
 - Company investor relations pages — Annual reports, earnings transcripts, forward-looking statements

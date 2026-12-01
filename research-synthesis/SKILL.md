@@ -35,8 +35,8 @@ insight carries the quotes and the count behind it.
 The sentence to keep in your head: **synthesis is not summary.** A summary shortens the notes. A
 synthesis finds the pattern across them, says what it means, and says how sure you can be.
 
-It is the step between running interviews ([`discovery-interview-prep`](../discovery-interview-prep/SKILL.md))
-and structuring what you learned ([`opportunity-solution-tree`](../opportunity-solution-tree/SKILL.md)).
+It is the step between running interviews (`discovery-interview-prep`)
+and structuring what you learned (`opportunity-solution-tree`).
 
 ## Input
 
@@ -74,7 +74,7 @@ The whole skill rests on keeping three things apart:
 
 Most weak synthesis is opinion wearing observation's clothes. Label each claim with the right
 one. Use the Fact / Inference / Assumption vocabulary from
-[`autonomous-investigation`](../autonomous-investigation/SKILL.md) if you want a shared language
+`autonomous-investigation` if you want a shared language
 with other research in this library: Fact = observed, Inference = interpreted from observation,
 Assumption = believed but not shown.
 
@@ -90,7 +90,7 @@ Assumption = believed but not shown.
    can't see which jobs are movable" is an insight. "Dispatchers use spreadsheets" is a fact.
 4. **Frame opportunities.** Restate each insight as an unmet need in the customer's words, with no
    solution inside it: "I need to know which jobs I can move without calling the customer." That
-   is the shape [`opportunity-solution-tree`](../opportunity-solution-tree/SKILL.md) wants.
+   is the shape `opportunity-solution-tree` wants.
 
 ### Count Everything, Then Say How Sure You Are
 
@@ -121,7 +121,7 @@ decides what to research next and keeps the team from over-reading what you foun
 
 ### Facilitation Source of Truth
 
-Use [`workshop-facilitation`](../workshop-facilitation/SKILL.md) as the interaction protocol when
+Use `workshop-facilitation` as the interaction protocol when
 running this conversationally. If you want the grouping step as a live team session, run it as an
 affinity-mapping workshop with those rules.
 
@@ -175,8 +175,8 @@ hear from and what is supported by one voice. Say how sure you are about each in
 suggestive, thin) and why.
 
 ### Step 7: Hand Off and Hand Back
-Point to [`opportunity-solution-tree`](../opportunity-solution-tree/SKILL.md) for structuring the
-opportunities, and to [`assumption-mapping`](../assumption-mapping/SKILL.md) for the beliefs the
+Point to `opportunity-solution-tree` for structuring the
+opportunities, and to `assumption-mapping` for the beliefs the
 team is still holding. Close with a short summary (supplied, inferred, unknown) and a numbered
 ladder, evidence-favored first, labeled `(Recommended)`: run two more interviews to cover the
 missing segment; build the opportunity tree from the strong insights; map the assumptions behind
@@ -238,14 +238,14 @@ industrial). The second shows contradicting evidence changing an insight.
 - [`examples/sample.md`](examples/sample.md), [`examples/sample-industrial.md`](examples/sample-industrial.md)
 
 ### Related Skills
-- [`discovery-interview-prep`](../discovery-interview-prep/SKILL.md): upstream; how the research was gathered
-- [`discovery-process`](../discovery-process/SKILL.md): the end-to-end process this step sits inside
-- [`opportunity-solution-tree`](../opportunity-solution-tree/SKILL.md): downstream; structures the opportunities
-- [`assumption-mapping`](../assumption-mapping/SKILL.md): downstream; the beliefs still untested
-- [`jobs-to-be-done`](../jobs-to-be-done/SKILL.md): a lens for naming needs
-- [`voice-of-customer-miner`](../voice-of-customer-miner/SKILL.md): public-voice mining that can feed the same grouping
-- [`autonomous-investigation`](../autonomous-investigation/SKILL.md): the Fact / Inference / Assumption vocabulary
-- [`workshop-facilitation`](../workshop-facilitation/SKILL.md): interaction protocol
+- `discovery-interview-prep`: upstream; how the research was gathered
+- `discovery-process`: the end-to-end process this step sits inside
+- `opportunity-solution-tree`: downstream; structures the opportunities
+- `assumption-mapping`: downstream; the beliefs still untested
+- `jobs-to-be-done`: a lens for naming needs
+- `voice-of-customer-miner`: public-voice mining that can feed the same grouping
+- `autonomous-investigation`: the Fact / Inference / Assumption vocabulary
+- `workshop-facilitation`: interaction protocol
 
 ### External Frameworks
 - **Affinity diagramming:** Jiro Kawakita's KJ method, widely used in design research.

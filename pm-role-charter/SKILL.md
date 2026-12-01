@@ -36,7 +36,7 @@ influence, expected to decide what belongs to someone else, or drowning in work 
 meant to do. Writing it down turns an invisible argument into a visible agreement.
 
 The charter is the role-level companion to the
-[`decision-rights-matrix`](../decision-rights-matrix/SKILL.md): the matrix says who decides each
+`decision-rights-matrix`: the matrix says who decides each
 decision; the charter says what this role is for.
 
 ## Input
@@ -69,7 +69,7 @@ peers must confirm.
 | **Outcome** | What result is this role responsible for? | One outcome a stranger would understand, not an activity list |
 | **Scope** | Which product, segment, or area? | Boundaries clear enough to say "that's not mine" |
 | **Decisions owned** | What does the PM decide alone? | Specific decisions, not "strategy" |
-| **Decisions shared** | What do they decide with others, and who has the last word? | One accountable person each (see [`decision-rights-matrix`](../decision-rights-matrix/SKILL.md)) |
+| **Decisions shared** | What do they decide with others, and who has the last word? | One accountable person each (see `decision-rights-matrix`) |
 | **Interfaces** | Who do they rely on, and for what? | What the PM gives and gets from engineering, design, sales, support, finance |
 | **Success measures** | How will this role be judged? | A few measures the PM can influence (leading and lagging) |
 | **What it is not** | What will the PM not do? | Named work that belongs elsewhere |
@@ -79,7 +79,7 @@ peers must confirm.
 If the role is judged on revenue but doesn't control pricing, the channel, or the sales motion,
 the charter has to say **what the PM influences** (the product, the proof, the enablement) and
 what they're measured on **given that**. Measure what the role can move: adoption, activation,
-attach, and the leading indicators from [`launch-metrics`](../launch-metrics/SKILL.md), alongside
+attach, and the leading indicators from `launch-metrics`, alongside
 the business outcome it contributes to. Where accountability exceeds control, say so plainly and
 name the gap for the manager to close.
 
@@ -105,7 +105,7 @@ least once a year.
 
 ### Facilitation Source of Truth
 
-Use [`workshop-facilitation`](../workshop-facilitation/SKILL.md) as the interaction protocol when
+Use `workshop-facilitation` as the interaction protocol when
 running this conversationally.
 
 **Default entry mode:** Guided · set in `pm-skills.config.yaml` (library-wide default or a per-skill override); the user's own choice in the session always wins. On the first turn, offer all three modes, then open in the default without waiting for a pick: Guided asks the first question, Context dump invites the paste, Best guess asks for a one-sentence minimum and drafts with every assumption labeled.
@@ -202,12 +202,12 @@ new PM in a matrix organization).
 - [`examples/sample.md`](examples/sample.md), [`examples/sample-industrial.md`](examples/sample-industrial.md)
 
 ### Related Skills
-- [`decision-rights-matrix`](../decision-rights-matrix/SKILL.md): who decides each shared decision
-- [`stakeholder-mapping`](../stakeholder-mapping/SKILL.md): the people the PM works with
-- [`launch-metrics`](../launch-metrics/SKILL.md): measures the PM can influence
-- [`director-readiness-advisor`](../director-readiness-advisor/SKILL.md) and [`altitude-horizon-framework`](../altitude-horizon-framework/SKILL.md): how the role changes with seniority
-- [`executive-onboarding-playbook`](../executive-onboarding-playbook/SKILL.md): onboarding a senior role
-- [`workshop-facilitation`](../workshop-facilitation/SKILL.md): interaction protocol
+- `decision-rights-matrix`: who decides each shared decision
+- `stakeholder-mapping`: the people the PM works with
+- `launch-metrics`: measures the PM can influence
+- `director-readiness-advisor` and `altitude-horizon-framework`: how the role changes with seniority
+- `executive-onboarding-playbook`: onboarding a senior role
+- `workshop-facilitation`: interaction protocol
 
 ### External Frameworks
 - **Responsibility without authority in product roles:** a recurring theme in product-management writing, for example Marty Cagan, *Empowered*, on empowered product teams.

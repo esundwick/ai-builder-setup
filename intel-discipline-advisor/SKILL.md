@@ -25,7 +25,7 @@ estimated_time: "5-10 min"
 
 Triage a competitive or market question into the right intelligence response: which of the eight
 collection disciplines to run, on what cadence, feeding which artifact, executed by which skill. The
-[`intelligence-collection-disciplines`](../intelligence-collection-disciplines/SKILL.md) compendium
+`intelligence-collection-disciplines` compendium
 holds everything about every channel; this advisor answers the question a busy PM actually has —
 *"given what's on my desk, which two or three channels matter, and where do my limited hours go?"*
 Running every discipline on every question is the failure mode; scoping to the decision is the craft.
@@ -51,7 +51,7 @@ CTO on a preprint server, and their careers page doubled — what do I run?`
 
 ## Key Concepts
 
-- **Facilitation protocol:** use [`workshop-facilitation`](../workshop-facilitation/SKILL.md) as the
+- **Facilitation protocol:** use `workshop-facilitation` as the
   default interaction protocol (entry modes, one question per turn, progress labels, numbered
   recommendations). This file defines the domain logic.
 - **The routing brain** is the artifact-mapping table in `intelligence-collection-disciplines`:
@@ -60,7 +60,7 @@ CTO on a preprint server, and their careers page doubled — what do I run?`
 - **Signals already seen are a head start.** If the user noticed a job posting surge, HUMINT has
   already flagged once — the recommendation starts from "1 discipline flagged" on the confidence
   stacking ladder and names which *independent* channels would corroborate (see
-  [`autonomous-investigation`](../autonomous-investigation/SKILL.md)).
+  `autonomous-investigation`).
 - **Cadence must match evidence speed and human capacity.** Pricing pages change monthly; statistics
   releases change annually. A watch the user can't sustain is worse than none — it produces false
   confidence that someone is watching.
@@ -112,16 +112,16 @@ protocol.
 
 | Situation | Discipline mix | Executing skill |
 |---|---|---|
-| Suspected move | Corroborate the seen signal: TECHINT + HUMINT + SIGINT + FININT, fused | [`intelligence-collection-disciplines`](../intelligence-collection-disciplines/SKILL.md) fusion template, then [`competitive-intel-watch`](../competitive-intel-watch/SKILL.md) |
-| Battle card | SIGINT + OSINT + HUMINT | [`battle-card-builder`](../battle-card-builder/SKILL.md), kept fresh by the watch |
-| TAM/SAM/SOM | GEOINT/DEMOINT + FININT capture rates | [`tam-sam-som-calculator`](../tam-sam-som-calculator/SKILL.md) Mode 3 |
-| Positioning / ICP | OSINT + GEOINT/DEMOINT (+ VoC) | [`voice-of-customer-miner`](../voice-of-customer-miner/SKILL.md) → [`positioning-statement`](../positioning-statement/SKILL.md) |
-| Industry structure | FININT + OSINT | [`porters-five-forces`](../porters-five-forces/SKILL.md) |
-| One company's position | OSINT + FININT + HUMINT | [`swot-analysis`](../swot-analysis/SKILL.md) or [`company-intel`](../company-intel/SKILL.md) |
-| Pricing question | SIGINT + FININT | [`pricing-packaging-tracker`](../pricing-packaging-tracker/SKILL.md) |
-| Macro exposure | GEOINT/DEMOINT + regulatory FININT | [`pestel-delta-monitor`](../pestel-delta-monitor/SKILL.md) |
-| Standing watch | SIGINT weekly, OSINT+HUMINT monthly, FININT+TECHINT quarterly — scaled to stated capacity | [`competitive-intel-watch`](../competitive-intel-watch/SKILL.md) |
-| The full picture | All of the above, sequenced | [`competitive-analysis-process`](../competitive-analysis-process/SKILL.md) |
+| Suspected move | Corroborate the seen signal: TECHINT + HUMINT + SIGINT + FININT, fused | `intelligence-collection-disciplines` fusion template, then `competitive-intel-watch` |
+| Battle card | SIGINT + OSINT + HUMINT | `battle-card-builder`, kept fresh by the watch |
+| TAM/SAM/SOM | GEOINT/DEMOINT + FININT capture rates | `tam-sam-som-calculator` Mode 3 |
+| Positioning / ICP | OSINT + GEOINT/DEMOINT (+ VoC) | `voice-of-customer-miner` → `positioning-statement` |
+| Industry structure | FININT + OSINT | `porters-five-forces` |
+| One company's position | OSINT + FININT + HUMINT | `swot-analysis` or `company-intel` |
+| Pricing question | SIGINT + FININT | `pricing-packaging-tracker` |
+| Macro exposure | GEOINT/DEMOINT + regulatory FININT | `pestel-delta-monitor` |
+| Standing watch | SIGINT weekly, OSINT+HUMINT monthly, FININT+TECHINT quarterly — scaled to stated capacity | `competitive-intel-watch` |
+| The full picture | All of the above, sequenced | `competitive-analysis-process` |
 
 Close by offering the one-page **triage card** ([`template.md`](template.md)) filled in from the
 session — the route, its "because," and a review date, as a handoff artifact.
@@ -152,7 +152,7 @@ session — the route, its "because," and a review date, as a handoff artifact.
 
 **The off-ramp in action:** user picks "artifact: ICP refresh," but Q2 reveals the real question is
 "why did our last three enterprise deals stall?" The honest recommendation leads with win/loss
-interviews (HUMINT's ground-truth layer) and [`discovery-interview-prep`](../discovery-interview-prep/SKILL.md)
+interviews (HUMINT's ground-truth layer) and `discovery-interview-prep`
 — "no public-web sweep answers a question your own churned prospects can answer better."
 
 See [`examples/conversation-flow.md`](examples/conversation-flow.md) for a full end-to-end session:
@@ -178,9 +178,9 @@ routing shift for a physical-world signal — permits and customs data instead o
 
 ## References
 
-- [`intelligence-collection-disciplines`](../intelligence-collection-disciplines/SKILL.md) (Component) — the compendium this advisor routes into; the pedagogic pair
-- [`workshop-facilitation`](../workshop-facilitation/SKILL.md) (Interactive) — facilitation protocol
-- [`autonomous-investigation`](../autonomous-investigation/SKILL.md) (Workflow) — confidence stacking and evidence labels the recommendations lean on
-- Executing skills: [`competitive-intel-watch`](../competitive-intel-watch/SKILL.md), [`battle-card-builder`](../battle-card-builder/SKILL.md), [`tam-sam-som-calculator`](../tam-sam-som-calculator/SKILL.md), [`porters-five-forces`](../porters-five-forces/SKILL.md), [`swot-analysis`](../swot-analysis/SKILL.md), [`voice-of-customer-miner`](../voice-of-customer-miner/SKILL.md), [`pricing-packaging-tracker`](../pricing-packaging-tracker/SKILL.md), [`pestel-delta-monitor`](../pestel-delta-monitor/SKILL.md), [`competitive-analysis-process`](../competitive-analysis-process/SKILL.md)
-- [`discovery-interview-prep`](../discovery-interview-prep/SKILL.md) (Interactive) — the off-ramp when the question belongs to discovery
-- The Interactive companion to [`intelligence-collection-disciplines`](../intelligence-collection-disciplines/SKILL.md).
+- `intelligence-collection-disciplines` (Component) — the compendium this advisor routes into; the pedagogic pair
+- `workshop-facilitation` (Interactive) — facilitation protocol
+- `autonomous-investigation` (Workflow) — confidence stacking and evidence labels the recommendations lean on
+- Executing skills: `competitive-intel-watch`, `battle-card-builder`, `tam-sam-som-calculator`, `porters-five-forces`, `swot-analysis`, `voice-of-customer-miner`, `pricing-packaging-tracker`, `pestel-delta-monitor`, `competitive-analysis-process`
+- `discovery-interview-prep` (Interactive) — the off-ramp when the question belongs to discovery
+- The Interactive companion to `intelligence-collection-disciplines`.

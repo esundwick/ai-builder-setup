@@ -176,7 +176,7 @@ Ask these to identify context stuffing:
 
 ### Facilitation Source of Truth
 
-Use [`workshop-facilitation`](../workshop-facilitation/SKILL.md) as the default interaction protocol for this skill.
+Use `workshop-facilitation` as the default interaction protocol for this skill.
 
 **Default entry mode:** Guided · set in `pm-skills.config.yaml` (library-wide default or a per-skill override); the user's own choice in the session always wins. On the first turn, offer all three modes, then open in the default without waiting for a pick: Guided asks the first question, Context dump invites the paste, Best guess asks for a one-sentence minimum and drafts with every assumption labeled.
 
@@ -758,10 +758,10 @@ Would you like me to:
 ## References
 
 ### Related Skills
-- **[ai-shaped-readiness-advisor](../ai-shaped-readiness-advisor/SKILL.md)** (Interactive) — Context Design is Competency #1 of AI-shaped work
-- **[problem-statement](../problem-statement/SKILL.md)** (Component) — Evidence-based framing requires context engineering
-- **[epic-hypothesis](../epic-hypothesis/SKILL.md)** (Component) — Testable hypotheses depend on clear constraints (part of context)
-- **[pol-probe-advisor](../pol-probe-advisor/SKILL.md)** (Interactive) — Validation experiments benefit from context engineering (define what AI needs to know)
+- **ai-shaped-readiness-advisor (`ai-shaped-readiness-advisor`)** (Interactive) — Context Design is Competency #1 of AI-shaped work
+- **problem-statement (`problem-statement`)** (Component) — Evidence-based framing requires context engineering
+- **epic-hypothesis (`epic-hypothesis`)** (Component) — Testable hypotheses depend on clear constraints (part of context)
+- **pol-probe-advisor (`pol-probe-advisor`)** (Interactive) — Validation experiments benefit from context engineering (define what AI needs to know)
 
 ### External Frameworks
 - **Dean Peters** — [*Context Stuffing Is Not Context Engineering*](https://deanpeters.substack.com/p/context-stuffing-is-not-context-engineering) (Dean Peters' Substack, 2026)

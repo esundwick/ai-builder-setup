@@ -29,7 +29,7 @@ User chose 1, with a note: "board meeting in three weeks." The orchestrator sequ
 week one, 3-4 in week two, 5-6 plus outputs in week three.
 
 **Step 1 — Landscape.** Delegated to `market-landscape-scan`
-([its worked example](../../market-landscape-scan/examples/sample.md) is this run's artifact).
+([its worked example](../references/market-landscape-scan/sample.md) is this run's artifact).
 **Decision point resolved:** deep-dive on Wrenchline (the incumbent we'd collide with) and
 DispatchCrow (running our playbook two years ahead). Vantiga FSM added at snapshot time for its
 downmarket move. *Orchestration note:* the scan's vendor/buyer segmentation disagreement
@@ -37,13 +37,13 @@ downmarket move. *Orchestration note:* the scan's vendor/buyer segmentation disa
 inherited that segment language.
 
 **Step 2 — Product comparison.** Delegated to `competitive-research-snapshot`
-([artifact](../../competitive-research-snapshot/examples/sample.md)). The JTBD lens earned its
+([artifact](../references/competitive-research-snapshot/sample.md)). The JTBD lens earned its
 mention: Wrenchline and DispatchCrow both "have scheduling," but a capability map by job showed
 they serve different jobs — running a dispatcher's board vs. getting an owner off paper. Feature
 parity theater, exposed.
 
 **Step 3 — Customer-need fulfillment.** Delegated to `voice-of-customer-miner`
-([artifact](../../voice-of-customer-miner/examples/sample.md)). The promise-delivery gap for
+([artifact](../references/voice-of-customer-miner/sample.md)). The promise-delivery gap for
 Step 5: Wrenchline promises "the operating system for the trades" while its own users' techs
 resist the app that operating system runs on.
 
@@ -63,14 +63,14 @@ ex-Wrenchline dispatch hires (HUMINT) + "coming to Pro" capacity-view note (SIGI
 gate moved down-tier (SIGINT) = a committed bet on going upmarket while monetizing via payments —
 three signals, one story, briefed as *act*. Wrenchline's Essentials tier + backfill-only hiring +
 slowed changelog = margin defense, briefed as *monitor*. Cadence installed:
-`competitive-intel-watch` monthly ([its worked example](../../competitive-intel-watch/examples/sample.md)
+`competitive-intel-watch` monthly ([its worked example](../references/competitive-intel-watch/sample.md)
 is run one).
 
 **Step 7 — Outputs.**
 
 | Output | Built | Owner / consumer | Fed by steps |
 |---|---|---|---|
-| Battle card: Fieldlight vs Wrenchline | ✅ ([artifact](../../battle-card-builder/examples/sample.md)) | sales | 2, 3, 5 |
+| Battle card: Fieldlight vs Wrenchline | ✅ ([artifact](../references/battle-card-builder/sample.md)) | sales | 2, 3, 5 |
 | Executive comparison matrix | ✅ (Step 2's matrix, lifted for the board deck) | exec staff | 2 |
 | Positioning counter-move | ✅ ("the FSM your techs won't fight") | PMM | 3, 5 |
 | Threat assessment brief | ✅ (DispatchCrow: act; Wrenchline: monitor; Vantiga: ignore-with-tripwire) | leadership | 6 |

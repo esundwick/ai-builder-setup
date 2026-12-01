@@ -33,8 +33,8 @@ the S-O and W-T crossings — because a SWOT without "so what" is a parking lot 
 **Works best with:** the company to analyze, the scope (whole company or one product line/market),
 and **the decision this SWOT should support**.
 **Also useful:** the perspective — theirs, or yours competing with them — and any research already in
-session (a [`competitive-research-snapshot`](../competitive-research-snapshot/SKILL.md), VoC themes, a
-landscape scan, [`company-intel`](../company-intel/SKILL.md) output): the SWOT then *synthesizes*
+session (a `competitive-research-snapshot`, VoC themes, a
+landscape scan, `company-intel` output): the SWOT then *synthesizes*
 instead of re-searching.
 
 Input supplied inline with the invocation — text after the skill name, a pasted context dump, or an
@@ -49,10 +49,10 @@ perspective — supports the Q3 positioning refresh. Last month's snapshot is at
 
 ## Key Concepts
 
-- **Governing protocol:** honors the [`autonomous-investigation`](../autonomous-investigation/SKILL.md)
+- **Governing protocol:** honors the `autonomous-investigation`
   contract — question budget of 3, search-plan gate, Fact/Inference/Assumption labels, Just Enough
   Mode (max 5 ranked entries per quadrant), stable schema, 4-option Final Step. Disciplines: OSINT +
-  FININT + HUMINT per [`intelligence-collection-disciplines`](../intelligence-collection-disciplines/SKILL.md).
+  FININT + HUMINT per `intelligence-collection-disciplines`.
 - **Quadrant discipline.** S and W are *internal and current*; O and T are *external*. The most
   common SWOT error is an "opportunity" that requires the company to act — that's a strategy, not an
   opportunity. Flag it when you catch it; catching it is half the teaching.
@@ -62,7 +62,7 @@ perspective — supports the Q3 positioning refresh. Last month's snapshot is at
 - **The crossings are the deliverable.** S-O names the attack (which strength unlocks which
   opportunity); W-T names the exposure (which weakness a threat finds first). SWOT is an input to
   moves, not a wall poster.
-- **Companion, not substitute:** [`porters-five-forces`](../porters-five-forces/SKILL.md) reads the
+- **Companion, not substitute:** `porters-five-forces` reads the
   *industry's* structure; this reads *one company's* position within it. Run both when the decision
   is market entry.
 - **When NOT to use:** internal-only SWOT from private knowledge → run it as a team workshop with
@@ -117,9 +117,9 @@ A copy/paste fill-in version of this schema, with quality checks, lives in [`tem
 
 ### Final Step (offer exactly 4 options)
 
-1. Run the W-T exposure into a battle card or risk plan ([`battle-card-builder`](../battle-card-builder/SKILL.md))
+1. Run the W-T exposure into a battle card or risk plan (`battle-card-builder`)
 2. SWOT a second company for side-by-side comparison
-3. Feed the crossings into a positioning statement ([`positioning-statement`](../positioning-statement/SKILL.md))
+3. Feed the crossings into a positioning statement (`positioning-statement`)
 4. Schedule-ready version: which entries should a quarterly re-run watch?
 
 Accept `1`, `2`, `3`, `4`, `1 and 2`, `Verbose Mode`, or a custom path.
@@ -163,12 +163,12 @@ S-O crossing.
 
 ## References
 
-- [`autonomous-investigation`](../autonomous-investigation/SKILL.md) (Workflow) — the governing protocol
-- [`intelligence-collection-disciplines`](../intelligence-collection-disciplines/SKILL.md) (Component) — the evidence channels behind each quadrant
-- [`porters-five-forces`](../porters-five-forces/SKILL.md) (Workflow) — industry structure; run both for market-entry decisions
-- [`competitive-research-snapshot`](../competitive-research-snapshot/SKILL.md) (Workflow) — upstream evidence base
-- [`voice-of-customer-miner`](../voice-of-customer-miner/SKILL.md) (Workflow) — the weaknesses quadrant's best source
-- [`positioning-statement`](../positioning-statement/SKILL.md) (Component) — consumes the crossings
+- `autonomous-investigation` (Workflow) — the governing protocol
+- `intelligence-collection-disciplines` (Component) — the evidence channels behind each quadrant
+- `porters-five-forces` (Workflow) — industry structure; run both for market-entry decisions
+- `competitive-research-snapshot` (Workflow) — upstream evidence base
+- `voice-of-customer-miner` (Workflow) — the weaknesses quadrant's best source
+- `positioning-statement` (Component) — consumes the crossings
 - SWOT framework as standard strategy practice; adapted from
   `market-intelligence/swot-analysis-prompt.md` in the
   `https://github.com/deanpeters/product-manager-prompts` repo.

@@ -36,7 +36,7 @@ slide four.
 **Works best with:** the industry or segment, named as precisely as you can ("clinical data
 management SaaS," not "healthcare"), and **the decision this analysis should support**.
 **Also useful:** a geographic boundary if the structure differs by region, and a
-[`market-landscape-scan`](../market-landscape-scan/SKILL.md) in session — the forces read builds on
+`market-landscape-scan` in session — the forces read builds on
 it and searches only gaps.
 
 Input supplied inline with the invocation — text after the skill name, a pasted context dump, or an
@@ -51,11 +51,11 @@ decision: whether we enter or partner.`
 
 ## Key Concepts
 
-- **Governing protocol:** honors the [`autonomous-investigation`](../autonomous-investigation/SKILL.md)
+- **Governing protocol:** honors the `autonomous-investigation`
   contract — question budget of 3, search-plan gate, Fact/Inference/Assumption labels, Just Enough
   Mode (2-4 signals per force), stable schema, 4-option Final Step. Disciplines: FININT
   (concentration, margins, filings) + OSINT (analyst coverage, trade press) per
-  [`intelligence-collection-disciplines`](../intelligence-collection-disciplines/SKILL.md).
+  `intelligence-collection-disciplines`.
 - **The framework (Porter, 1979):** industry profitability is determined by five structural forces,
   not by how hard incumbents work. Rivalry sets the intensity of margin competition; entry threat
   caps pricing; substitutes cap value; buyer power extracts margin downstream; supplier power
@@ -70,7 +70,7 @@ decision: whether we enter or partner.`
   analysis pretend it's 2015. Supplier power gets the same modern read: cloud, model, and platform
   dependencies are supplier concentration.
 - **Industry, not player:** this reads what the structure does to *everyone* who plays.
-  [`swot-analysis`](../swot-analysis/SKILL.md) reads one company's position within it.
+  `swot-analysis` reads one company's position within it.
 - **When NOT to use:** nascent categories with no stable structure — the forces are still forming;
   run the landscape scan and revisit.
 - **Do-not-invent list:** market share, margin data, entrant names, funding rounds, adoption figures.
@@ -127,8 +127,8 @@ A copy/paste fill-in version of this schema, with quality checks, lives in [`tem
 ### Final Step (offer exactly 4 options)
 
 1. Trace the strongest force into your strategy's exposed assumptions
-2. Run [`market-landscape-scan`](../market-landscape-scan/SKILL.md) to name the players behind each force
-3. Feed the profit-pool read into an Ansoff growth-options analysis ([`ansoff-matrix`](../ansoff-matrix/SKILL.md))
+2. Run `market-landscape-scan` to name the players behind each force
+3. Feed the profit-pool read into an Ansoff growth-options analysis (`ansoff-matrix`)
 4. Schedule-ready version: which force signals should a re-run watch?
 
 Accept `1`, `2`, `3`, `4`, `1 and 3`, `Verbose Mode`, or a custom path.
@@ -173,11 +173,11 @@ of recite.
 
 ## References
 
-- [`autonomous-investigation`](../autonomous-investigation/SKILL.md) (Workflow) — the governing protocol
-- [`intelligence-collection-disciplines`](../intelligence-collection-disciplines/SKILL.md) (Component) — FININT/OSINT sources behind the signals
-- [`market-landscape-scan`](../market-landscape-scan/SKILL.md) (Workflow) — who plays; this skill asks what the structure does to them
-- [`swot-analysis`](../swot-analysis/SKILL.md) (Workflow) — one company's position within the structure
-- [`ansoff-matrix`](../ansoff-matrix/SKILL.md) (Workflow) — growth options informed by the profit-pool read
+- `autonomous-investigation` (Workflow) — the governing protocol
+- `intelligence-collection-disciplines` (Component) — FININT/OSINT sources behind the signals
+- `market-landscape-scan` (Workflow) — who plays; this skill asks what the structure does to them
+- `swot-analysis` (Workflow) — one company's position within the structure
+- `ansoff-matrix` (Workflow) — growth options informed by the profit-pool read
 - Michael E. Porter, "How Competitive Forces Shape Strategy" (Harvard Business Review, 1979)
 - Adapted from `market-intelligence/porters-five-forces-prompt.md` in the
   `https://github.com/deanpeters/product-manager-prompts` repo.

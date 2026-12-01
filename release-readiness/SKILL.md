@@ -35,7 +35,7 @@ The sentence to keep in your head: **before you ship, know how you'd undo it.** 
 reverse needs a higher bar than one you can undo in a minute.
 
 This is the **technical** release check. The **business** launch (sales, support, marketing,
-partners) is [`launch-plan`](../launch-plan/SKILL.md). A feature can release quietly many times
+partners) is `launch-plan`. A feature can release quietly many times
 before it launches, and a launch can sit on one release.
 
 ## Input
@@ -110,13 +110,13 @@ affected, and who handles units that fail mid-update.
 
 ### Facilitation Source of Truth
 
-Use [`workshop-facilitation`](../workshop-facilitation/SKILL.md) as the interaction protocol when
+Use `workshop-facilitation` as the interaction protocol when
 running this conversationally.
 
 **Default entry mode:** Guided · set in `pm-skills.config.yaml` (library-wide default or a per-skill override); the user's own choice in the session always wins. On the first turn, offer all three modes, then open in the default without waiting for a pick: Guided asks the first question, Context dump invites the paste, Best guess asks for a one-sentence minimum and drafts with every assumption labeled.
 
 ### Anti-Patterns (what this is NOT)
-- **Not the business launch.** See [`launch-plan`](../launch-plan/SKILL.md).
+- **Not the business launch.** See `launch-plan`.
 - **Not a code review or QA plan.** It checks that testing and rollback exist, not how to test.
 - **Not a gate the PM owns.** The release owner decides; this skill makes the criteria visible.
 - **Not heavy by default.** Light is a legitimate level.
@@ -206,11 +206,11 @@ industrial, Level 3, ending in a hold).
 - [`examples/sample.md`](examples/sample.md), [`examples/sample-industrial.md`](examples/sample-industrial.md)
 
 ### Related Skills
-- [`launch-plan`](../launch-plan/SKILL.md): the business launch around a release
-- [`sprint-planning`](../sprint-planning/SKILL.md): upstream; what was committed
-- [`eol-readiness-advisor`](../eol-readiness-advisor/SKILL.md): the same go/no-go discipline at the end of life
-- [`launch-metrics`](../launch-metrics/SKILL.md): what to watch after launch
-- [`workshop-facilitation`](../workshop-facilitation/SKILL.md): interaction protocol
+- `launch-plan`: the business launch around a release
+- `sprint-planning`: upstream; what was committed
+- `eol-readiness-advisor`: the same go/no-go discipline at the end of life
+- `launch-metrics`: what to watch after launch
+- `workshop-facilitation`: interaction protocol
 
 ### External Frameworks
 - **Staged rollouts, feature flags, and rollback:** standard release-engineering practice.

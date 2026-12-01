@@ -132,7 +132,7 @@ Evidence that argues against retiring *now*, even when the retire signals are lo
 
 ## Application
 
-Use [`workshop-facilitation`](../workshop-facilitation/SKILL.md) as the default interaction
+Use `workshop-facilitation` as the default interaction
 protocol for this skill.
 
 **Default entry mode:** Guided · set in `pm-skills.config.yaml` (library-wide default or a per-skill override); the user's own choice in the session always wins. On the first turn, offer all three modes, then open in the default without waiting for a pick: Guided asks the first question, Context dump invites the paste, Best guess asks for a one-sentence minimum and drafts with every assumption labeled.
@@ -158,7 +158,7 @@ offer the upstream diagnosis:
 
 > "Before we assess retiring it — is retiring the play you've settled on? There are two others
 > (extend it, or replace it with a successor), and
-> [`lifecycle-play-advisor`](../lifecycle-play-advisor/SKILL.md) works out which fits. Happy to
+> `lifecycle-play-advisor` works out which fits. Happy to
 > continue here if the call is made."
 
 Don't force the detour. A user who says "we've decided, assess the retirement" gets the assessment.
@@ -282,7 +282,7 @@ Then offer numbered next steps:
 1. **Build the operational plan** — the phase-gated checklist for a Level [N] sunset
 2. **Map the stakeholder conversations** — who to talk to, in what order, and what each must cover
 3. **Prepare the internal teams** — support FAQ, sales talking points, objection handling
-4. **Draft the customer announcement** — see [`eol-message`](../eol-message/SKILL.md)
+4. **Draft the customer announcement** — see `eol-message`
 5. **Re-run this assessment** with better numbers once you've chased the unknowns
 
 Pick a number, combine them ('2 & 4'), or tell me what you'd rather do."
@@ -296,7 +296,7 @@ Pick a number, combine them ('2 & 4'), or tell me what you'd rather do."
 - **Extend** — don't retire it; there's life in it. Reached when the hold signals dominate *and* the
   pressure turns out to be demand-side or distributional — a segment you could serve with a variant,
   or a channel and price problem wearing a product costume. Hand off to
-  [`lifecycle-play-advisor`](../lifecycle-play-advisor/SKILL.md) to size the play
+  `lifecycle-play-advisor` to size the play
 
 **Hold and Extend are different findings.** Hold says *not now*; Extend says *this product still has
 a move available*. Don't collapse them — a PM told "hold" waits, and a PM told "extend" acts.
@@ -447,13 +447,13 @@ Each of these stands on its own — none require this skill to have run first, a
 a prerequisite for any of them. If you did run this assessment, carry your intensity level over by
 simply saying "Level 2" when you start; there's no handoff format to preserve.
 
-- [`eol-message`](../eol-message/SKILL.md) — the customer-facing announcement
-- [`incoming-request-advisor`](../incoming-request-advisor/SKILL.md) — when the EOL request arrived
+- `eol-message` — the customer-facing announcement
+- `incoming-request-advisor` — when the EOL request arrived
   as a message you need to decode first
-- [`stakeholder-mapping`](../stakeholder-mapping/SKILL.md) — general stakeholder mapping
-- [`business-health-diagnostic`](../business-health-diagnostic/SKILL.md) — when the trigger is
+- `stakeholder-mapping` — general stakeholder mapping
+- `business-health-diagnostic` — when the trigger is
   financial and you want the numbers examined properly
-- [`workshop-facilitation`](../workshop-facilitation/SKILL.md) — the interaction protocol
+- `workshop-facilitation` — the interaction protocol
 
 ### External Frameworks
 - Product Life Cycle (PLC) — the decline stage is where EOL decisions live

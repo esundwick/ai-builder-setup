@@ -213,10 +213,10 @@ Mini example excerpt:
 ## References
 
 ### Related Skills
-- **[pol-probe-advisor](../pol-probe-advisor/SKILL.md)** (Interactive) — Decision framework for choosing which prototype type to use
-- **[discovery-process](../discovery-process/SKILL.md)** (Workflow) — Use PoL probes in validation phase
-- **[problem-statement](../problem-statement/SKILL.md)** (Component) — Define problem before creating PoL probe
-- **[epic-hypothesis](../epic-hypothesis/SKILL.md)** (Component) — Frame hypothesis before testing with PoL probe
+- **pol-probe-advisor (`pol-probe-advisor`)** (Interactive) — Decision framework for choosing which prototype type to use
+- **discovery-process (`discovery-process`)** (Workflow) — Use PoL probes in validation phase
+- **problem-statement (`problem-statement`)** (Component) — Define problem before creating PoL probe
+- **epic-hypothesis (`epic-hypothesis`)** (Component) — Frame hypothesis before testing with PoL probe
 
 ### External Frameworks
 - **Jeff Patton** — *User Story Mapping* (lean validation principles)

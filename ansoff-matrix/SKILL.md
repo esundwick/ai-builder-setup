@@ -37,7 +37,7 @@ development, and diversification bets the funding.
 with what, at what scale — the matrix's axes are defined relative to it), and the growth outcome and
 horizon on the table.
 **Also useful:** constraints (capital, capability, risk appetite), and any research in session — a
-landscape scan, five-forces read, or [`company-intel`](../company-intel/SKILL.md) output lets the
+landscape scan, five-forces read, or `company-intel` output lets the
 matrix organize evidence instead of gathering it.
 
 Input supplied inline with the invocation — text after the skill name, a pasted context dump, or an
@@ -52,7 +52,7 @@ software for mid-market HVAC firms, US. Outcome: +40% ARR in 24 months. Constrai
 
 ## Key Concepts
 
-- **Governing protocol:** honors the [`autonomous-investigation`](../autonomous-investigation/SKILL.md)
+- **Governing protocol:** honors the `autonomous-investigation`
   contract — question budget of 3, search-plan gate, Fact/Inference/Assumption labels, Just Enough
   Mode (2-3 moves per quadrant), stable schema, 4-option Final Step.
 - **The framework (Ansoff, 1957):** growth options plotted on two axes — existing vs. new *products*,
@@ -63,19 +63,19 @@ software for mid-market HVAC firms, US. Outcome: +40% ARR in 24 months. Constrai
   gradient teaches why diversification proposals deserve the heaviest evidence burden and usually
   arrive with the lightest.
 - **Signals, not wishes.** Candidate moves come from documented signals: underserved-segment data,
-  expressed demand ([`voice-of-customer-miner`](../voice-of-customer-miner/SKILL.md) themes),
+  expressed demand (`voice-of-customer-miner` themes),
   competitor precedent, capability evidence. An empty diversification quadrant is an acceptable
   answer; an invented one is not.
 - **Coaching vs. investigation — same map, different jobs:**
-  [`organic-growth-advisor`](../organic-growth-advisor/SKILL.md) is the Interactive sibling that
+  `organic-growth-advisor` is the Interactive sibling that
   *diagnoses your growth constraint* through questions (its Growth Path Matrix shares Ansoff's
   axes); this skill *researches the evidence* for each quadrant's options. Diagnose there, evidence
   here — they pair deliberately.
 - **When NOT to use:** feature-level prioritization (this is portfolio altitude — use
-  [`feature-investment-advisor`](../feature-investment-advisor/SKILL.md) for a single build
+  `feature-investment-advisor` for a single build
   decision); no growth mandate or capacity — an options map without an owner is a poster.
 - **Do-not-invent list:** market sizes, adoption data, competitor results, demand claims. Where
-  sizing matters, flag it for [`tam-sam-som-calculator`](../tam-sam-som-calculator/SKILL.md) rather
+  sizing matters, flag it for `tam-sam-som-calculator` rather
   than guessing.
 
 ## Application
@@ -127,10 +127,10 @@ A copy/paste fill-in version of this schema, with quality checks, lives in [`tem
 
 ### Final Step (offer exactly 4 options)
 
-1. Size the top move with TAM/SAM/SOM ([`tam-sam-som-calculator`](../tam-sam-som-calculator/SKILL.md)) (Recommended)
+1. Size the top move with TAM/SAM/SOM (`tam-sam-som-calculator`) (Recommended)
 2. Pressure-test the sequence with a premortem
 3. Deep-dive the diversification quadrant's evidence
-4. Convert the first move into an opportunity solution tree ([`opportunity-solution-tree`](../opportunity-solution-tree/SKILL.md))
+4. Convert the first move into an opportunity solution tree (`opportunity-solution-tree`)
 
 Accept `1`, `2`, `3`, `4`, `1 and 2`, `Verbose Mode`, or a custom path.
 
@@ -177,14 +177,14 @@ populated diversification quadrant whose entry fails the evidence bar in writing
 
 ## References
 
-- [`organic-growth-advisor`](../organic-growth-advisor/SKILL.md) (Interactive) — the coaching
+- `organic-growth-advisor` (Interactive) — the coaching
   sibling: diagnoses *which* growth path fits your constraint; this skill evidences the options
-- [`autonomous-investigation`](../autonomous-investigation/SKILL.md) (Workflow) — the governing protocol
-- [`intelligence-collection-disciplines`](../intelligence-collection-disciplines/SKILL.md) (Component) — signal sources per quadrant
-- [`porters-five-forces`](../porters-five-forces/SKILL.md) (Workflow) — the profit-pool read that feeds this analysis
-- [`tam-sam-som-calculator`](../tam-sam-som-calculator/SKILL.md) (Component) — sizes the moves
-- [`voice-of-customer-miner`](../voice-of-customer-miner/SKILL.md) (Workflow) — expressed-demand signals for product development
-- [`opportunity-solution-tree`](../opportunity-solution-tree/SKILL.md) (Interactive) — structures the first move's execution
+- `autonomous-investigation` (Workflow) — the governing protocol
+- `intelligence-collection-disciplines` (Component) — signal sources per quadrant
+- `porters-five-forces` (Workflow) — the profit-pool read that feeds this analysis
+- `tam-sam-som-calculator` (Component) — sizes the moves
+- `voice-of-customer-miner` (Workflow) — expressed-demand signals for product development
+- `opportunity-solution-tree` (Interactive) — structures the first move's execution
 - H. Igor Ansoff, "Strategies for Diversification" (Harvard Business Review, 1957)
 - Adapted from `market-intelligence/ansoff-matrix-prompt.md` in the
   `https://github.com/deanpeters/product-manager-prompts` repo.

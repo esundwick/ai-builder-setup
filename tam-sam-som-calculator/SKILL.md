@@ -84,7 +84,7 @@ The three-tier market sizing model:
 
 ### Facilitation Source of Truth
 
-Use [`workshop-facilitation`](../workshop-facilitation/SKILL.md) as the default interaction protocol for this skill.
+Use `workshop-facilitation` as the default interaction protocol for this skill.
 
 **Default entry mode:** Guided · set in `pm-skills.config.yaml` (library-wide default or a per-skill override); the user's own choice in the session always wins. On the first turn, offer all three modes, then open in the default without waiting for a pick: Guided asks the first question, Context dump invites the paste, Best guess asks for a one-sentence minimum and drafts with every assumption labeled.
 
@@ -146,12 +146,12 @@ python3 scripts/market-sizing.py --population 5400000 --arpu 1000 --sam-share 30
 ### Mode 3: Autonomous Research (when the user has no numbers)
 
 When the user picks research mode — or arrives with a market and a decision but no data — run the
-sizing as an investigation under the [`autonomous-investigation`](../autonomous-investigation/SKILL.md)
+sizing as an investigation under the `autonomous-investigation`
 protocol: ask at most the questions below that remain unanswered, show a 3-bullet search plan, then
 build the estimate bottom-up with every figure labeled **Fact / Inference / Assumption** and cited.
 
 **The bottom-up recipe** (from the GEOINT/DEMOINT discipline in
-[`intelligence-collection-disciplines`](../intelligence-collection-disciplines/SKILL.md)):
+`intelligence-collection-disciplines`):
 
 ~~~
 TAM: Establishment counts for the market (Census/NAICS, Eurostat/NACE,

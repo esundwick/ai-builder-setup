@@ -50,12 +50,12 @@ which roadmap bet wins Q1. Competitors: [Competitor A], [Competitor B]; find a t
 
 ## Key Concepts
 
-- **Governing protocol:** honors the [`autonomous-investigation`](../autonomous-investigation/SKILL.md)
+- **Governing protocol:** honors the `autonomous-investigation`
   contract in full — question budget of 3, search-plan gate, Fact/Inference/Assumption labels, Just
   Enough Mode, stable schema, 4-option Final Step.
 - **Discipline mix:** OSINT (press, reviews, analyst coverage) + FININT (filings, earnings language)
   + SIGINT (pricing pages, site changes) — see
-  [`intelligence-collection-disciplines`](../intelligence-collection-disciplines/SKILL.md).
+  `intelligence-collection-disciplines`.
 - **Decision-support snapshot, not market report.** Every section earns its place by serving the
   decision named in Scope. Research value is decision support, not page count.
 - **Snapshot as baseline.** The schema is a contract with future runs: `competitive-intel-watch`
@@ -65,9 +65,9 @@ which roadmap bet wins Q1. Competitors: [Competitor A], [Competitor B]; find a t
   with name, why relevant, source URL, and confidence.
 - **Do-not-invent list (this domain's fabrication risks):** competitors, features, pricing, market
   share, customer wins, roadmap items, product claims.
-- **When NOT to use:** you need market *sizing* → [`tam-sam-som-calculator`](../tam-sam-som-calculator/SKILL.md);
+- **When NOT to use:** you need market *sizing* → `tam-sam-som-calculator`;
   you need deep intel on *one* company's strategy and executives →
-  [`company-research`](../company-research/SKILL.md) / [`company-intel`](../company-intel/SKILL.md);
+  `company-research` / `company-intel`;
   the facts are already gathered → go straight to the battle card.
 
 ## Application
@@ -123,7 +123,7 @@ A copy/paste fill-in version of this schema, with quality checks, lives in [`tem
 
 ### Final Step (offer exactly 4 options)
 
-1. Competitive battle card ([`battle-card-builder`](../battle-card-builder/SKILL.md))
+1. Competitive battle card (`battle-card-builder`)
 2. Executive comparison matrix
 3. Product risks/opportunities for the next 2 quarters
 4. Discovery questions to validate the assumptions
@@ -163,15 +163,15 @@ absence-of-evidence.
 - **Unlabeled So What.** Implications stated with borrowed confidence. The label and confidence on
   each So What bullet is what makes it usable in a roadmap argument.
 - **Regenerating instead of diffing.** Re-running this skill weekly and re-reading the whole output
-  is theater — that's what [`competitive-intel-watch`](../competitive-intel-watch/SKILL.md) is for.
+  is theater — that's what `competitive-intel-watch` is for.
 
 ## References
 
-- [`autonomous-investigation`](../autonomous-investigation/SKILL.md) (Workflow) — the governing protocol
-- [`intelligence-collection-disciplines`](../intelligence-collection-disciplines/SKILL.md) (Component) — discipline sources and signal chains
-- [`market-landscape-scan`](../market-landscape-scan/SKILL.md) (Workflow) — upstream: surfaces which players deserve this snapshot
-- [`competitive-intel-watch`](../competitive-intel-watch/SKILL.md) (Workflow) — downstream: diffs future runs against this baseline
-- [`battle-card-builder`](../battle-card-builder/SKILL.md) (Workflow) — downstream: turns the snapshot into a field-action card
-- [`company-research`](../company-research/SKILL.md), [`company-intel`](../company-intel/SKILL.md) — single-company deep dives
+- `autonomous-investigation` (Workflow) — the governing protocol
+- `intelligence-collection-disciplines` (Component) — discipline sources and signal chains
+- `market-landscape-scan` (Workflow) — upstream: surfaces which players deserve this snapshot
+- `competitive-intel-watch` (Workflow) — downstream: diffs future runs against this baseline
+- `battle-card-builder` (Workflow) — downstream: turns the snapshot into a field-action card
+- `company-research`, `company-intel` — single-company deep dives
 - Adapted from `market-intelligence/competitive-research-snapshot-prompt.md` in the
   `https://github.com/deanpeters/product-manager-prompts` repo.

@@ -197,7 +197,7 @@ Close with assumptions to validate — every unknown from Step 1, stated plainly
 "Where next?
 
 1. **Map the stakeholder conversations** — who to talk to, in what order (Recommended)
-2. **Draft the customer announcement** — see [`eol-message`](../eol-message/SKILL.md)
+2. **Draft the customer announcement** — see `eol-message`
 3. **Build the internal enablement pack** — support FAQ, sales talking points, objections
 4. **Convert this to a dated timeline** — calendar dates against each phase
 
@@ -278,11 +278,11 @@ These stand on their own — none is a prerequisite for this skill, and this ski
 prerequisite for them. If you already picked a level elsewhere, just say "Level 2" and this skill
 will build to it; there's no handoff artifact to carry.
 
-- [`eol-readiness-advisor`](../eol-readiness-advisor/SKILL.md) — if the decision itself still needs
+- `eol-readiness-advisor` — if the decision itself still needs
   a case, or you want the level recommended for you
-- [`eol-stakeholder-sequence`](../eol-stakeholder-sequence/SKILL.md) — who to talk to and when
-- [`eol-internal-enablement`](../eol-internal-enablement/SKILL.md) — readying customer-facing teams
-- [`eol-message`](../eol-message/SKILL.md) — the customer-facing announcement
+- `eol-stakeholder-sequence` — who to talk to and when
+- `eol-internal-enablement` — readying customer-facing teams
+- `eol-message` — the customer-facing announcement
 
 ### External Frameworks
 - Industry EOL lifecycle practice (GA/NSC/EOS/EOE/EOM/EOL/EOSRV)

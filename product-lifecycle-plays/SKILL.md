@@ -262,11 +262,11 @@ pressure source, and its recommended play. Then check the interactions:
 
 "Where next?
 
-1. **Talk through the diagnosis** — see [`lifecycle-play-advisor`](../lifecycle-play-advisor/SKILL.md)
+1. **Talk through the diagnosis** — see `lifecycle-play-advisor`
    if you'd rather be walked through the questions (Recommended)
-2. **Run the retirement** — see [`eol-process`](../eol-process/SKILL.md) or
-   [`eol-readiness-advisor`](../eol-readiness-advisor/SKILL.md)
-3. **Plan the extension** — see [`organic-growth-advisor`](../organic-growth-advisor/SKILL.md) for
+2. **Run the retirement** — see `eol-process` or
+   `eol-readiness-advisor`
+3. **Plan the extension** — see `organic-growth-advisor` for
    which growth path the variant serves
 4. **Build the risk register** for a replacement play in depth
 
@@ -345,14 +345,14 @@ chosen an extension play with extra steps.
 These stand on their own — none is a prerequisite for this skill, and this skill isn't a
 prerequisite for them.
 
-- [`lifecycle-play-advisor`](../lifecycle-play-advisor/SKILL.md) — the guided version of this
+- `lifecycle-play-advisor` — the guided version of this
   diagnosis
-- [`eol-readiness-advisor`](../eol-readiness-advisor/SKILL.md) — the retirement play's go/no-go
-- [`eol-process`](../eol-process/SKILL.md) — running a retirement end to end
-- [`organic-growth-advisor`](../organic-growth-advisor/SKILL.md) — which growth path an extension
+- `eol-readiness-advisor` — the retirement play's go/no-go
+- `eol-process` — running a retirement end to end
+- `organic-growth-advisor` — which growth path an extension
   serves
-- [`ansoff-matrix`](../ansoff-matrix/SKILL.md) — where the next tranche of growth comes from
-- [`roadmap-planning`](../roadmap-planning/SKILL.md) — sequencing the play once it's chosen
+- `ansoff-matrix` — where the next tranche of growth comes from
+- `roadmap-planning` — sequencing the play once it's chosen
 
 ### External Frameworks
 - Product Life Cycle (PLC) — the five-stage economic model

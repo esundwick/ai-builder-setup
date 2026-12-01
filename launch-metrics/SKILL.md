@@ -35,7 +35,7 @@ The governing sentence: **launching is an event; commercial success is an ongoin
 The dashboard starts at launch and runs until its metrics hand over to the ongoing product
 metrics.
 
-It picks up where [`launch-plan`](../launch-plan/SKILL.md) ends. The plan asks "are we ready?" This
+It picks up where `launch-plan` ends. The plan asks "are we ready?" This
 skill asks "is it working?" Its findings feed what happens next to the product.
 
 ## Input
@@ -200,14 +200,14 @@ techniques are adapted from the MITRE Innovation Toolkit.
 
 ### Facilitation Source of Truth
 
-Use [`workshop-facilitation`](../workshop-facilitation/SKILL.md) as the interaction protocol when
+Use `workshop-facilitation` as the interaction protocol when
 running this conversationally.
 
 **Default entry mode:** Guided · set in `pm-skills.config.yaml` (library-wide default or a per-skill override); the user's own choice in the session always wins. On the first turn, offer all three modes, then open in the default without waiting for a pick: Guided asks the first question, Context dump invites the paste, Best guess asks for a one-sentence minimum and drafts with every assumption labeled.
 
 ### Anti-Patterns (what this is NOT)
 - **Not the ongoing product KPI system.** Launch metrics hand over to it.
-- **Not the launch checklist.** See [`launch-plan`](../launch-plan/SKILL.md).
+- **Not the launch checklist.** See `launch-plan`.
 - **Not target-setting.** The team sets targets. This skill pressure-tests them.
 - **Not a verdict.** AI does not make the stay, adjust, or escalate call on real results.
 
@@ -344,12 +344,12 @@ checked, and close with owned actions tied to the triggers.
 - [`examples/sample.md`](examples/sample.md), [`examples/sample-industrial.md`](examples/sample-industrial.md)
 
 ### Related Skills
-- [`launch-plan`](../launch-plan/SKILL.md): upstream; dates, functions, and premortem drivers to watch
-- [`saas-revenue-growth-metrics`](../saas-revenue-growth-metrics/SKILL.md) and [`saas-economics-efficiency-metrics`](../saas-economics-efficiency-metrics/SKILL.md): definitions for revenue and efficiency metrics
-- [`finance-metrics-quickref`](../finance-metrics-quickref/SKILL.md): one-page lookup when a metric's formula is in doubt
-- [`finance-based-pricing-advisor`](../finance-based-pricing-advisor/SKILL.md): upstream; list price that price realization measures against
-- [`lifecycle-play-advisor`](../lifecycle-play-advisor/SKILL.md): downstream; launch results can change the product's lifecycle stance
-- [`workshop-facilitation`](../workshop-facilitation/SKILL.md): interaction protocol
+- `launch-plan`: upstream; dates, functions, and premortem drivers to watch
+- `saas-revenue-growth-metrics` and `saas-economics-efficiency-metrics`: definitions for revenue and efficiency metrics
+- `finance-metrics-quickref`: one-page lookup when a metric's formula is in doubt
+- `finance-based-pricing-advisor`: upstream; list price that price realization measures against
+- `lifecycle-play-advisor`: downstream; launch results can change the product's lifecycle stance
+- `workshop-facilitation`: interaction protocol
 
 ### External Frameworks
 - **Leading and lagging indicators:** Robert S. Kaplan and David P. Norton, *The Balanced Scorecard*.

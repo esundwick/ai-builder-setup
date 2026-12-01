@@ -35,14 +35,16 @@ Example: `Use skill-authoring-workflow: convert research/pricing-workshop-notes.
 
 ## Key Concepts
 
+The authoring commands below run from the root of a [full Product Manager Skills checkout](https://github.com/deanpeters/Product-Manager-Skills). Use that checkout for its scripts and validation tools.
+
 ### Dogfood First
 
 Use repo-native tools and standards before inventing a custom process:
-- `scripts/find-a-skill.sh`
-- `scripts/add-a-skill.sh`
-- `scripts/build-a-skill.sh`
-- `scripts/test-a-skill.sh`
-- `scripts/check-skill-metadata.py`
+- [`find-a-skill.sh`](https://github.com/deanpeters/Product-Manager-Skills/blob/main/scripts/find-a-skill.sh)
+- [`add-a-skill.sh`](https://github.com/deanpeters/Product-Manager-Skills/blob/main/scripts/add-a-skill.sh)
+- [`build-a-skill.sh`](https://github.com/deanpeters/Product-Manager-Skills/blob/main/scripts/build-a-skill.sh)
+- [`test-a-skill.sh`](https://github.com/deanpeters/Product-Manager-Skills/blob/main/scripts/test-a-skill.sh)
+- [`check-skill-metadata.py`](https://github.com/deanpeters/Product-Manager-Skills/blob/main/scripts/check-skill-metadata.py)
 
 ### Pick the Right Creation Path
 
@@ -64,7 +66,7 @@ A skill is done only when:
 
 ### Facilitation Source of Truth
 
-When running this workflow as a guided conversation, use [`workshop-facilitation`](../workshop-facilitation/SKILL.md) as the interaction protocol.
+When running this workflow as a guided conversation, use `workshop-facilitation` as the interaction protocol.
 
 **Default entry mode:** Guided · set in `pm-skills.config.yaml` (library-wide default or a per-skill override); the user's own choice in the session always wins. On the first turn, offer all three modes, then open in the default without waiting for a pick: Guided asks the first question, Context dump invites the paste, Best guess asks for a one-sentence minimum and drafts with every assumption labeled.
 
@@ -192,10 +194,10 @@ Result:
 - `docs/Building PM Skills.md`
 - `docs/Add-a-Skill Utility Guide.md`
 - Anthropic's [Complete Guide to Building Skills for Claude](https://resources.anthropic.com/hubfs/The-Complete-Guide-to-Building-Skill-for-Claude.pdf)
-- `scripts/add-a-skill.sh`
-- `scripts/build-a-skill.sh`
-- `scripts/find-a-skill.sh`
-- `scripts/test-a-skill.sh`
-- `scripts/check-skill-metadata.py`
-- `scripts/check-skill-triggers.py`
-- `scripts/zip-a-skill.sh`
+- [`add-a-skill.sh`](https://github.com/deanpeters/Product-Manager-Skills/blob/main/scripts/add-a-skill.sh)
+- [`build-a-skill.sh`](https://github.com/deanpeters/Product-Manager-Skills/blob/main/scripts/build-a-skill.sh)
+- [`find-a-skill.sh`](https://github.com/deanpeters/Product-Manager-Skills/blob/main/scripts/find-a-skill.sh)
+- [`test-a-skill.sh`](https://github.com/deanpeters/Product-Manager-Skills/blob/main/scripts/test-a-skill.sh)
+- [`check-skill-metadata.py`](https://github.com/deanpeters/Product-Manager-Skills/blob/main/scripts/check-skill-metadata.py)
+- [`check-skill-triggers.py`](https://github.com/deanpeters/Product-Manager-Skills/blob/main/scripts/check-skill-triggers.py)
+- [`zip-a-skill.sh`](https://github.com/deanpeters/Product-Manager-Skills/blob/main/scripts/zip-a-skill.sh)

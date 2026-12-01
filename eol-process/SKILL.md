@@ -125,7 +125,7 @@ phase that got skipped:
 
 ### Facilitation Source of Truth
 
-Use [`workshop-facilitation`](../workshop-facilitation/SKILL.md) as the interaction protocol when
+Use `workshop-facilitation` as the interaction protocol when
 running any phase conversationally. Give the heads-up, take context dumps, offer numbered choices,
 and let people bail to a specific phase.
 
@@ -164,7 +164,7 @@ so enter wherever you actually are.
    every phase that follows.
 4. Confirm the landing place: replacement, migration, or graceful exit — and whether it's ready.
 
-Run [`eol-readiness-advisor`](../eol-readiness-advisor/SKILL.md) for this phase.
+Run `eol-readiness-advisor` for this phase.
 
 ### Outputs
 - A verdict: Go, Go-with-conditions, Hold, or Harvest
@@ -196,7 +196,7 @@ not announce a transition you can't yet support.
 3. Hold the conversations in order. Each one informs the next.
 4. Capture what surfaced — especially field commitments, contract terms, and hidden dependencies.
 
-Run [`eol-stakeholder-sequence`](../eol-stakeholder-sequence/SKILL.md) for this phase.
+Run `eol-stakeholder-sequence` for this phase.
 
 ### Outputs
 - A completed sequence with an output per stop
@@ -229,7 +229,7 @@ Returning to Phase 1 here is cheap. Discovering the same thing after Phase 5 is 
 4. Cover the four things sunsets strand: **data, contracts, access, money.**
 5. Put the Phase 4 "enablement complete" date on the plan, **before** the Phase 5 announcement date.
 
-Run [`eol-checklist`](../eol-checklist/SKILL.md) for this phase.
+Run `eol-checklist` for this phase.
 
 ### Outputs
 - A phase-gated checklist with owners and dates
@@ -257,7 +257,7 @@ Run [`eol-checklist`](../eol-checklist/SKILL.md) for this phase.
 4. Name the escalation ladder — four rungs, real people.
 5. At Level 3, add the channel partner brief and run live training with role-play.
 
-Run [`eol-internal-enablement`](../eol-internal-enablement/SKILL.md) for this phase.
+Run `eol-internal-enablement` for this phase.
 
 ### Outputs
 - An enablement pack sized to the level
@@ -286,7 +286,7 @@ objection out loud. If either answer is a shrug, you are not ready to announce.
 5. Apply the **sticky-note test**: after one read, can a customer write down what to do and by when?
 6. Segment where it matters — enterprise, SMB, at-risk accounts, and partners need different things.
 
-Run [`eol-message`](../eol-message/SKILL.md) for this phase.
+Run `eol-message` for this phase.
 
 ### Outputs
 - The customer announcement, sized and pathed
@@ -457,14 +457,14 @@ Every skill below stands alone. This process recommends a route through them; no
 this skill, and this skill doesn't require you to run all of them. Carry context between phases by
 saying "Level 2" and pasting what you have.
 
-- [`eol-readiness-advisor`](../eol-readiness-advisor/SKILL.md) — Phase 1
-- [`eol-stakeholder-sequence`](../eol-stakeholder-sequence/SKILL.md) — Phase 2
-- [`eol-checklist`](../eol-checklist/SKILL.md) — Phase 3
-- [`eol-internal-enablement`](../eol-internal-enablement/SKILL.md) — Phase 4
-- [`eol-message`](../eol-message/SKILL.md) — Phase 5
-- [`workshop-facilitation`](../workshop-facilitation/SKILL.md) — interaction protocol throughout
-- [`positioning-statement`](../positioning-statement/SKILL.md) — for the Phase 5 transition solution
-- [`stakeholder-mapping`](../stakeholder-mapping/SKILL.md) — general mapping, if Phase 2 needs breadth first
+- `eol-readiness-advisor` — Phase 1
+- `eol-stakeholder-sequence` — Phase 2
+- `eol-checklist` — Phase 3
+- `eol-internal-enablement` — Phase 4
+- `eol-message` — Phase 5
+- `workshop-facilitation` — interaction protocol throughout
+- `positioning-statement` — for the Phase 5 transition solution
+- `stakeholder-mapping` — general mapping, if Phase 2 needs breadth first
 
 ### External Frameworks
 - Product Life Cycle (PLC) — EOL lives in the decline stage

@@ -40,7 +40,7 @@ a spec sheet and nobody sees why it matters.
 **Works best with:** The offering, the target customer, and your positioning statement if you have
 one.
 
-**Also useful:** The customer's top pains and gains (from interviews or [`jobs-to-be-done`](../jobs-to-be-done/SKILL.md)),
+**Also useful:** The customer's top pains and gains (from interviews or `jobs-to-be-done`),
 proof you already hold (tests, references, measured results), your current messaging, and the
 channels you speak through.
 
@@ -89,7 +89,7 @@ pillar, it's a feature posing as a pillar.
 
 ### Link to Positioning and to Jobs, Pains, and Gains
 
-The roof must agree with the [`positioning-statement`](../positioning-statement/SKILL.md): same
+The roof must agree with the `positioning-statement`: same
 target, same category, same main benefit. Each pillar should trace to a specific pain or gain, and
 each proof point to evidence. Keep the trace visible in the artifact so anyone who later changes a
 message can see what it rests on.
@@ -139,14 +139,14 @@ what customers *repeat back*, not whether they said they liked it.
 
 ### Facilitation Source of Truth
 
-Use [`workshop-facilitation`](../workshop-facilitation/SKILL.md) as the interaction protocol when
+Use `workshop-facilitation` as the interaction protocol when
 running this conversationally.
 
 **Default entry mode:** Guided · set in `pm-skills.config.yaml` (library-wide default or a per-skill override); the user's own choice in the session always wins. On the first turn, offer all three modes, then open in the default without waiting for a pick: Guided asks the first question, Context dump invites the paste, Best guess asks for a one-sentence minimum and drafts with every assumption labeled.
 
 ### Anti-Patterns (what this is NOT)
 - **Not positioning.** Positioning is the internal strategic anchor. The house turns it into customer language.
-- **Not the sales story.** The narrative, objections, and battle cards live in [`sales-value-narrative`](../sales-value-narrative/SKILL.md).
+- **Not the sales story.** The narrative, objections, and battle cards live in `sales-value-narrative`.
 - **Not copywriting.** It's the source copywriters write from, not the ad or web page.
 - **Not a source of proof.** It organizes proof you have and flags proof you need.
 
@@ -252,12 +252,12 @@ Both show a feature-pillar draft rebuilt as value pillars.
 - [`examples/sample.md`](examples/sample.md), [`examples/sample-industrial.md`](examples/sample-industrial.md)
 
 ### Related Skills
-- [`positioning-statement`](../positioning-statement/SKILL.md): upstream; the roof must agree with it
-- [`positioning-workshop`](../positioning-workshop/SKILL.md): upstream; the facilitated version
-- [`jobs-to-be-done`](../jobs-to-be-done/SKILL.md) and [`proto-persona`](../proto-persona/SKILL.md): upstream; the pains and gains pillars rest on
-- [`sales-value-narrative`](../sales-value-narrative/SKILL.md): downstream; the sales story built on the pillars
-- [`launch-plan`](../launch-plan/SKILL.md): the plan's marketing rows draw on the house
-- [`workshop-facilitation`](../workshop-facilitation/SKILL.md): interaction protocol
+- `positioning-statement`: upstream; the roof must agree with it
+- `positioning-workshop`: upstream; the facilitated version
+- `jobs-to-be-done` and `proto-persona`: upstream; the pains and gains pillars rest on
+- `sales-value-narrative`: downstream; the sales story built on the pillars
+- `launch-plan`: the plan's marketing rows draw on the house
+- `workshop-facilitation`: interaction protocol
 
 ### External Frameworks
 - **Message house:** a widely used communications structure (roof, pillars, foundation) with no single originator.

@@ -201,9 +201,9 @@ conflict case: four channels agree, one disagrees, and the dig changes the strat
 
 ## References
 
-- [`intelligence-collection-disciplines`](../intelligence-collection-disciplines/SKILL.md) (Component) —
+- `intelligence-collection-disciplines` (Component) —
   the eight collection channels whose signals this protocol labels and stacks
-- [`workshop-facilitation`](../workshop-facilitation/SKILL.md) (Interactive) — the sibling protocol for
+- `workshop-facilitation` (Interactive) — the sibling protocol for
   skills where the *user* holds the context
 - Investigation skills honoring this contract: `market-landscape-scan`, `competitive-research-snapshot`,
   `competitive-intel-watch`, `battle-card-builder` (References section of each names this protocol)

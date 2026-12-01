@@ -106,7 +106,7 @@ Each bundle has motions, which are specific jobs. The map below is the full list
 
 ### Facilitation Source of Truth
 
-Use [`workshop-facilitation`](../workshop-facilitation/SKILL.md) as the interaction protocol. Give
+Use `workshop-facilitation` as the interaction protocol. Give
 the heads-up at the start (four questions, about five to ten minutes) and let the user dump context
 to skip ahead.
 
@@ -122,46 +122,46 @@ This block is generated from `pm-skills.config.yaml`. Don't edit it here; run
 <!-- BUNDLE-MAP:START -->
 **Determine** (Context): Set outcomes and read the terrain: strategy, finance, market, customers.
 
-- **Direct** (Business and product outcomes, strategy, and the finance behind them): [`product-strategy-session`](../product-strategy-session/SKILL.md), [`organic-growth-advisor`](../organic-growth-advisor/SKILL.md), [`business-health-diagnostic`](../business-health-diagnostic/SKILL.md), [`feature-investment-advisor`](../feature-investment-advisor/SKILL.md), [`finance-metrics-quickref`](../finance-metrics-quickref/SKILL.md), [`saas-economics-efficiency-metrics`](../saas-economics-efficiency-metrics/SKILL.md), [`saas-revenue-growth-metrics`](../saas-revenue-growth-metrics/SKILL.md)
-- **Diagnose** (Strategic lenses: SWOT, Porter's, Ansoff, PESTEL, TAM/SAM/SOM): [`ansoff-matrix`](../ansoff-matrix/SKILL.md), [`pestel-analysis`](../pestel-analysis/SKILL.md), [`porters-five-forces`](../porters-five-forces/SKILL.md), [`swot-analysis`](../swot-analysis/SKILL.md), [`tam-sam-som-calculator`](../tam-sam-som-calculator/SKILL.md)
-- **Detect** (The market and competitor investigation chain): [`company-intel`](../company-intel/SKILL.md), [`company-research`](../company-research/SKILL.md), [`competitive-analysis-process`](../competitive-analysis-process/SKILL.md), [`competitive-intel-watch`](../competitive-intel-watch/SKILL.md), [`competitive-research-snapshot`](../competitive-research-snapshot/SKILL.md), [`intel-discipline-advisor`](../intel-discipline-advisor/SKILL.md), [`intelligence-collection-disciplines`](../intelligence-collection-disciplines/SKILL.md), [`market-landscape-scan`](../market-landscape-scan/SKILL.md), [`pestel-delta-monitor`](../pestel-delta-monitor/SKILL.md)
-- **Describe** (Who the customer is: jobs, personas, voice of customer): [`jobs-to-be-done`](../jobs-to-be-done/SKILL.md), [`proto-persona`](../proto-persona/SKILL.md), [`voice-of-customer-miner`](../voice-of-customer-miner/SKILL.md)
+- **Direct** (Business and product outcomes, strategy, and the finance behind them): `product-strategy-session`, `organic-growth-advisor`, `business-health-diagnostic`, `feature-investment-advisor`, `finance-metrics-quickref`, `saas-economics-efficiency-metrics`, `saas-revenue-growth-metrics`
+- **Diagnose** (Strategic lenses: SWOT, Porter's, Ansoff, PESTEL, TAM/SAM/SOM): `ansoff-matrix`, `pestel-analysis`, `porters-five-forces`, `swot-analysis`, `tam-sam-som-calculator`
+- **Detect** (The market and competitor investigation chain): `company-intel`, `company-research`, `competitive-analysis-process`, `competitive-intel-watch`, `competitive-research-snapshot`, `intel-discipline-advisor`, `intelligence-collection-disciplines`, `market-landscape-scan`, `pestel-delta-monitor`
+- **Describe** (Who the customer is: jobs, personas, voice of customer): `jobs-to-be-done`, `proto-persona`, `voice-of-customer-miner`
 
 **Discover** (Discover + Investigate): Find and frame the real problem.
 
-- **Drill-down** (Interviews, problem framing, opportunity solution trees, journey maps): [`discovery-interview-prep`](../discovery-interview-prep/SKILL.md), [`discovery-process`](../discovery-process/SKILL.md), [`opportunity-solution-tree`](../opportunity-solution-tree/SKILL.md), [`problem-framing-canvas`](../problem-framing-canvas/SKILL.md), [`problem-statement`](../problem-statement/SKILL.md), [`customer-journey-map`](../customer-journey-map/SKILL.md), [`customer-journey-mapping-workshop`](../customer-journey-mapping-workshop/SKILL.md)
-- **Dig** (Collect evidence: surveys, usage data, a steady customer-contact habit): [`survey-design-advisor`](../survey-design-advisor/SKILL.md), [`usage-data-investigation`](../usage-data-investigation/SKILL.md), [`discovery-habits-advisor`](../discovery-habits-advisor/SKILL.md)
-- **Decode** (Make sense of it: synthesis and assumption mapping): [`research-synthesis`](../research-synthesis/SKILL.md), [`assumption-mapping`](../assumption-mapping/SKILL.md)
+- **Drill-down** (Interviews, problem framing, opportunity solution trees, journey maps): `discovery-interview-prep`, `discovery-process`, `opportunity-solution-tree`, `problem-framing-canvas`, `problem-statement`, `customer-journey-map`, `customer-journey-mapping-workshop`
+- **Dig** (Collect evidence: surveys, usage data, a steady customer-contact habit): `survey-design-advisor`, `usage-data-investigation`, `discovery-habits-advisor`
+- **Decode** (Make sense of it: synthesis and assumption mapping): `research-synthesis`, `assumption-mapping`
 
 **Define** (Discover + Define): Shape a solution worth building and test the bet.
 
-- **De-risk** (Hypotheses, probes, experiments, measurement): [`derisk-measurement-advisor`](../derisk-measurement-advisor/SKILL.md), [`lean-ux-canvas`](../lean-ux-canvas/SKILL.md), [`pol-probe-advisor`](../pol-probe-advisor/SKILL.md), [`pol-probe`](../pol-probe/SKILL.md), [`recommendation-canvas`](../recommendation-canvas/SKILL.md), [`epic-hypothesis`](../epic-hypothesis/SKILL.md)
-- **Differentiate** (Positioning and competitive sales tools): [`positioning-statement`](../positioning-statement/SKILL.md), [`positioning-workshop`](../positioning-workshop/SKILL.md), [`battle-card-builder`](../battle-card-builder/SKILL.md)
+- **De-risk** (Hypotheses, probes, experiments, measurement): `derisk-measurement-advisor`, `lean-ux-canvas`, `pol-probe-advisor`, `pol-probe`, `recommendation-canvas`, `epic-hypothesis`
+- **Differentiate** (Positioning and competitive sales tools): `positioning-statement`, `positioning-workshop`, `battle-card-builder`
 
 **Develop** (Create): Turn the chosen solution into buildable work.
 
-- **Document** (PRDs, press releases, storyboards): [`prd-development`](../prd-development/SKILL.md), [`press-release`](../press-release/SKILL.md), [`storyboard`](../storyboard/SKILL.md)
-- **Draft** (User stories, splitting, story mapping, epic breakdown): [`user-story`](../user-story/SKILL.md), [`user-story-splitting`](../user-story-splitting/SKILL.md), [`user-story-mapping`](../user-story-mapping/SKILL.md), [`user-story-mapping-workshop`](../user-story-mapping-workshop/SKILL.md), [`epic-breakdown-advisor`](../epic-breakdown-advisor/SKILL.md)
-- **Decide** (Prioritization and roadmaps): [`prioritization-advisor`](../prioritization-advisor/SKILL.md), [`roadmap-planning`](../roadmap-planning/SKILL.md)
-- **Delegate** (Work with AI agents: orchestration, context engineering, readiness): [`agent-orchestration-advisor`](../agent-orchestration-advisor/SKILL.md), [`ai-shaped-readiness-advisor`](../ai-shaped-readiness-advisor/SKILL.md), [`context-engineering-advisor`](../context-engineering-advisor/SKILL.md)
-- **Drumbeat** (Execution rhythm: backlog refinement, sprint planning, release readiness): [`backlog-refinement-advisor`](../backlog-refinement-advisor/SKILL.md), [`sprint-planning`](../sprint-planning/SKILL.md), [`release-readiness`](../release-readiness/SKILL.md)
+- **Document** (PRDs, press releases, storyboards): `prd-development`, `press-release`, `storyboard`
+- **Draft** (User stories, splitting, story mapping, epic breakdown): `user-story`, `user-story-splitting`, `user-story-mapping`, `user-story-mapping-workshop`, `epic-breakdown-advisor`
+- **Decide** (Prioritization and roadmaps): `prioritization-advisor`, `roadmap-planning`
+- **Delegate** (Work with AI agents: orchestration, context engineering, readiness): `agent-orchestration-advisor`, `ai-shaped-readiness-advisor`, `context-engineering-advisor`
+- **Drumbeat** (Execution rhythm: backlog refinement, sprint planning, release readiness): `backlog-refinement-advisor`, `sprint-planning`, `release-readiness`
 
 **Deliver** (Deliver): Take it to market, measure it, and retire it well.
 
-- **Debut** (Launch planning and messaging): [`launch-plan`](../launch-plan/SKILL.md), [`message-house`](../message-house/SKILL.md), [`sales-value-narrative`](../sales-value-narrative/SKILL.md), [`buying-journey-enablement`](../buying-journey-enablement/SKILL.md)
-- **Dollars** (Pricing and packaging): [`finance-based-pricing-advisor`](../finance-based-pricing-advisor/SKILL.md), [`pricing-packaging-tracker`](../pricing-packaging-tracker/SKILL.md)
-- **Demand** (Channels and acquisition): [`acquisition-channel-advisor`](../acquisition-channel-advisor/SKILL.md)
-- **Dashboard** (Measure outcomes after launch): [`launch-metrics`](../launch-metrics/SKILL.md)
-- **Deepen** (Keep customers and grow them: activation and retention): [`activation-design`](../activation-design/SKILL.md), [`retention-diagnostic-advisor`](../retention-diagnostic-advisor/SKILL.md)
-- **Decommission** (Lifecycle plays through end of life): [`eol-checklist`](../eol-checklist/SKILL.md), [`eol-internal-enablement`](../eol-internal-enablement/SKILL.md), [`eol-message`](../eol-message/SKILL.md), [`eol-process`](../eol-process/SKILL.md), [`eol-readiness-advisor`](../eol-readiness-advisor/SKILL.md), [`eol-stakeholder-sequence`](../eol-stakeholder-sequence/SKILL.md), [`lifecycle-play-advisor`](../lifecycle-play-advisor/SKILL.md), [`product-lifecycle-plays`](../product-lifecycle-plays/SKILL.md)
+- **Debut** (Launch planning and messaging): `launch-plan`, `message-house`, `sales-value-narrative`, `buying-journey-enablement`
+- **Dollars** (Pricing and packaging): `finance-based-pricing-advisor`, `pricing-packaging-tracker`
+- **Demand** (Channels and acquisition): `acquisition-channel-advisor`
+- **Dashboard** (Measure outcomes after launch): `launch-metrics`
+- **Deepen** (Keep customers and grow them: activation and retention): `activation-design`, `retention-diagnostic-advisor`
+- **Decommission** (Lifecycle plays through end of life): `eol-checklist`, `eol-internal-enablement`, `eol-message`, `eol-process`, `eol-readiness-advisor`, `eol-stakeholder-sequence`, `lifecycle-play-advisor`, `product-lifecycle-plays`
 
 **Drive** (Runs under all five phases): Drive your career and your stakeholders.
 
-- **Diplomacy** (Stakeholders, incoming requests, alignment): [`incoming-request-advisor`](../incoming-request-advisor/SKILL.md), [`stakeholder-engagement-advisor`](../stakeholder-engagement-advisor/SKILL.md), [`stakeholder-identification`](../stakeholder-identification/SKILL.md), [`stakeholder-mapping`](../stakeholder-mapping/SKILL.md)
-- **Demystify** (Career ladders, leadership transitions, interviews): [`altitude-horizon-framework`](../altitude-horizon-framework/SKILL.md), [`director-readiness-advisor`](../director-readiness-advisor/SKILL.md), [`executive-onboarding-playbook`](../executive-onboarding-playbook/SKILL.md), [`product-sense-interview-answer`](../product-sense-interview-answer/SKILL.md), [`vp-cpo-readiness-advisor`](../vp-cpo-readiness-advisor/SKILL.md)
-- **Delineate** (Draw the lines: decision rights and the PM role): [`decision-rights-matrix`](../decision-rights-matrix/SKILL.md), [`pm-role-charter`](../pm-role-charter/SKILL.md)
+- **Diplomacy** (Stakeholders, incoming requests, alignment): `incoming-request-advisor`, `stakeholder-engagement-advisor`, `stakeholder-identification`, `stakeholder-mapping`
+- **Demystify** (Career ladders, leadership transitions, interviews): `altitude-horizon-framework`, `director-readiness-advisor`, `executive-onboarding-playbook`, `product-sense-interview-answer`, `vp-cpo-readiness-advisor`
+- **Delineate** (Draw the lines: decision rights and the PM role): `decision-rights-matrix`, `pm-role-charter`
 
-**Core** (shared helpers that ship with every bundle): [`workshop-facilitation`](../workshop-facilitation/SKILL.md), [`pm-skills-navigator`](../pm-skills-navigator/SKILL.md), [`autonomous-investigation`](../autonomous-investigation/SKILL.md), [`pm-skill-creator`](../pm-skill-creator/SKILL.md), [`skill-authoring-workflow`](../skill-authoring-workflow/SKILL.md)
+**Core** (shared helpers that ship with every bundle): `workshop-facilitation`, `pm-skills-navigator`, `autonomous-investigation`, `pm-skill-creator`, `skill-authoring-workflow`
 <!-- BUNDLE-MAP:END -->
 
 ---
@@ -253,9 +253,9 @@ Deliver this structure:
 **Bundle / motion:** [Bundle] → [Motion]
 
 ### Start here
-1. [`skill`](../skill/SKILL.md): [why this one first, one line]
-2. [`skill`](../skill/SKILL.md): [what it adds]
-3. [`skill`](../skill/SKILL.md): [optional; what it adds]
+1. `skill`: [why this one first, one line]
+2. `skill`: [what it adds]
+3. `skill`: [optional; what it adds]
 
 **What you're skipping, if anything:** [the earlier-phase job you aren't doing, and the risk]
 **Gap, if any:** [a need with no skill yet, and the closest alternative]
@@ -298,9 +298,9 @@ because dispatchers "don't use it."
 **Route:** Phase **Discover** (and Develop, where the request is pointing). The PRD is premature: the
 problem is an opinion, not a finding.
 
-1. [`problem-framing-canvas`](../problem-framing-canvas/SKILL.md): state the problem before the solution
-2. [`discovery-interview-prep`](../discovery-interview-prep/SKILL.md): plan five dispatcher conversations
-3. [`prd-development`](../prd-development/SKILL.md): once the problem is evidenced
+1. `problem-framing-canvas`: state the problem before the solution
+2. `discovery-interview-prep`: plan five dispatcher conversations
+3. `prd-development`: once the problem is evidenced
 
 **What you're skipping:** nothing yet; you're not skipping, you're sequencing. **Paste this first:**
 *"Frame this problem: dispatchers 'don't use' the route optimizer, and my VP wants it redesigned."*
@@ -325,9 +325,9 @@ quarters. A distributor asks for a variant; engineering says it's a 14-month cyc
 Highest unresolved risk first: **Deliver**, because nobody has established whether the product is
 declining or badly distributed.
 
-1. [`lifecycle-play-advisor`](../lifecycle-play-advisor/SKILL.md): is this extend, replace, retire, or nothing yet?
-2. [`incoming-request-advisor`](../incoming-request-advisor/SKILL.md): decode what the distributor is asking before replying
-3. [`pol-probe-advisor`](../pol-probe-advisor/SKILL.md): if "extend" wins, test the variant cheaply
+1. `lifecycle-play-advisor`: is this extend, replace, retire, or nothing yet?
+2. `incoming-request-advisor`: decode what the distributor is asking before replying
+3. `pol-probe-advisor`: if "extend" wins, test the variant cheaply
 
 **What you're skipping:** a 14-month build commitment on an untested variant. **Paste this first:**
 *"Help me decide what to do with NFA-200: sales flat six quarters, a distributor wants a variant."*
@@ -379,10 +379,10 @@ thing well.
 These stand on their own; none is a prerequisite for this skill, and this skill isn't a prerequisite
 for them.
 
-- [`workshop-facilitation`](../workshop-facilitation/SKILL.md): the interaction protocol
-- [`lifecycle-play-advisor`](../lifecycle-play-advisor/SKILL.md): the product-lifecycle question (extend, replace, retire), not to be confused with the work lifecycle used here
-- [`intel-discipline-advisor`](../intel-discipline-advisor/SKILL.md): a deeper navigator for the market-intelligence skills
-- [`prioritization-advisor`](../prioritization-advisor/SKILL.md): when the question is "which option", not "which skill"
+- `workshop-facilitation`: the interaction protocol
+- `lifecycle-play-advisor`: the product-lifecycle question (extend, replace, retire), not to be confused with the work lifecycle used here
+- `intel-discipline-advisor`: a deeper navigator for the market-intelligence skills
+- `prioritization-advisor`: when the question is "which option", not "which skill"
 
 ### External Frameworks
 - Software development life cycle (plan, analyze, design, build, deploy): the same arc in engineering

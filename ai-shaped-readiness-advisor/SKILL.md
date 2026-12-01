@@ -83,7 +83,7 @@ Building a durable **"reality layer"** that both humans and AI can trust—treat
 **AI-first version:** Pasting PRDs into ChatGPT; no context boundaries; "more is better" mentality
 **AI-shaped version:** CLAUDE.md files, evidence databases, constraint registries AI agents reference; two-layer memory architecture; Research→Plan→Reset→Implement cycle to prevent context rot
 
-**Deep Dive:** See [`context-engineering-advisor`](../context-engineering-advisor/SKILL.md) for detailed guidance on diagnosing context stuffing and implementing memory architecture.
+**Deep Dive:** See `context-engineering-advisor` for detailed guidance on diagnosing context stuffing and implementing memory architecture.
 
 ---
 
@@ -176,7 +176,7 @@ Moving beyond efficiency to create **defensible competitive advantages**.
 
 ### Facilitation Source of Truth
 
-Use [`workshop-facilitation`](../workshop-facilitation/SKILL.md) as the default interaction protocol for this skill.
+Use `workshop-facilitation` as the default interaction protocol for this skill.
 
 **Default entry mode:** Guided · set in `pm-skills.config.yaml` (library-wide default or a per-skill override); the user's own choice in the session always wins. On the first turn, offer all three modes, then open in the default without waiting for a pick: Guided asks the first question, Context dump invites the paste, Best guess asks for a one-sentence minimum and drafts with every assumption labeled.
 
@@ -306,7 +306,7 @@ Let's assess your **Context Design** capability—how well you've built a "reali
 
 **Select your level:** [1, 2, 3, or 4]
 
-**Note:** If you selected Level 1-2 and struggle with context stuffing, consider using [`context-engineering-advisor`](../context-engineering-advisor/SKILL.md) to diagnose and fix Context Hoarding Disorder before proceeding.
+**Note:** If you selected Level 1-2 and struggle with context stuffing, consider using `context-engineering-advisor` to diagnose and fix Context Hoarding Disorder before proceeding.
 
 **User response:** [Selection]
 
@@ -542,7 +542,7 @@ Based on your profile, I recommend focusing on **[Competency Name]** first becau
 
 **Pre-Phase: Diagnose Context Stuffing (If Needed)**
 If you're at Level 1-2, first diagnose context stuffing symptoms:
-1. Run through the 5 diagnostic questions (see [`context-engineering-advisor`](../context-engineering-advisor/SKILL.md))
+1. Run through the 5 diagnostic questions (see `context-engineering-advisor`)
 2. Identify what you're persisting that should be retrieved
 3. Assign context boundary owner
 4. Create Context Manifest (what's always-needed vs. episodic)
@@ -560,7 +560,7 @@ If you're at Level 1-2, first diagnose context stuffing symptoms:
 1. List top 20-30 terms your team uses (e.g., "user," "customer," "activation," "churn")
 2. Define each unambiguously (avoid "it depends")
 3. Include edge cases and exceptions
-4. Add to CLAUDE.md or project instructions
+4. Store the glossary in the team's project instructions (for example, `CLAUDE.md` on Claude Code).
 5. This becomes your **long-term persistent memory** (Declarative Memory)
 
 **Phase 3: Establish Evidence Standards + Context Boundaries (Week 3)**
@@ -602,7 +602,7 @@ If you're at Level 1-2, first diagnose context stuffing symptoms:
 - ✅ Output consistency up (fewer retries)
 
 **Related Skills:**
-- **[`context-engineering-advisor`](../context-engineering-advisor/SKILL.md)** (Interactive) — Deep dive on diagnosing context stuffing and implementing memory architecture
+- **`context-engineering-advisor`** (Interactive) — Deep dive on diagnosing context stuffing and implementing memory architecture
 - `problem-statement.md` — Define constraints before framing problems
 - `epic-hypothesis.md` — Evidence-based hypothesis writing
 
@@ -814,7 +814,7 @@ Would you like me to create a progress tracker for your AI-shaped transformation
 - Week 1: Create constraints registry (10 technical constraints)
 - Week 2: Build operational glossary (15 terms)
 - Week 3: Establish evidence standards
-- Week 4: Add context to CLAUDE.md files
+- Week 4: Record the agreed context in each team's project instructions.
 
 **Outcome:** After 4 weeks, Context Design → Level 3. Unlocks Agent Orchestration next quarter.
 
@@ -922,12 +922,12 @@ Would you like me to create a progress tracker for your AI-shaped transformation
 ## References
 
 ### Related Skills
-- **[context-engineering-advisor](../context-engineering-advisor/SKILL.md)** (Interactive) — **Deep dive on Context Design competency:** Diagnose context stuffing, implement memory architecture, use Research→Plan→Reset→Implement cycle
-- **[problem-statement](../problem-statement/SKILL.md)** (Component) — Evidence-based problem framing (Context Design)
-- **[epic-hypothesis](../epic-hypothesis/SKILL.md)** (Component) — Testable hypotheses with evidence standards
-- **[pol-probe-advisor](../pol-probe-advisor/SKILL.md)** (Interactive) — Use AI to compress validation cycles (Outcome Acceleration)
-- **[discovery-process](../discovery-process/SKILL.md)** (Workflow) — Apply AI-shaped principles to discovery
-- **[positioning-statement](../positioning-statement/SKILL.md)** (Component) — Articulate your AI-driven differentiation (Strategic Differentiation)
+- **context-engineering-advisor (`context-engineering-advisor`)** (Interactive) — **Deep dive on Context Design competency:** Diagnose context stuffing, implement memory architecture, use Research→Plan→Reset→Implement cycle
+- **problem-statement (`problem-statement`)** (Component) — Evidence-based problem framing (Context Design)
+- **epic-hypothesis (`epic-hypothesis`)** (Component) — Testable hypotheses with evidence standards
+- **pol-probe-advisor (`pol-probe-advisor`)** (Interactive) — Use AI to compress validation cycles (Outcome Acceleration)
+- **discovery-process (`discovery-process`)** (Workflow) — Apply AI-shaped principles to discovery
+- **positioning-statement (`positioning-statement`)** (Component) — Articulate your AI-driven differentiation (Strategic Differentiation)
 
 ### External Frameworks
 - **Dean Peters** — [*AI-First Is Cute. AI-Shaped Is Survival.*](https://deanpeters.substack.com/p/ai-first-is-cute-ai-shaped-is-survival) (Dean Peters' Substack, 2026)

@@ -35,9 +35,9 @@ when you're not in the room. **Enablement that helps the customer finish each bu
 the ones nobody from your team sees, wins more deals than enablement that only helps the rep
 present.**
 
-This is the "when and for whom" skill. [`message-house`](../message-house/SKILL.md) supplies the
-words, [`sales-value-narrative`](../sales-value-narrative/SKILL.md) the story, and
-[`battle-card-builder`](../battle-card-builder/SKILL.md) the card. This skill places each at the
+This is the "when and for whom" skill. `message-house` supplies the
+words, `sales-value-narrative` the story, and
+`battle-card-builder` the card. This skill places each at the
 stage where it earns its keep.
 
 ## Input
@@ -89,7 +89,7 @@ identification and requirements; procurement may enter only at supplier selectio
 appear only at consensus, and then decide. The journey map shows, for each stage, **which roles are
 active and what each needs to move forward**: a question answered, a risk reduced, a number they
 can defend internally. See the role table in
-[`sales-value-narrative`](../sales-value-narrative/SKILL.md).
+`sales-value-narrative`.
 
 ### One Asset per Need
 
@@ -138,14 +138,14 @@ questions partners ask the hotline); **review** on a cadence (monthly for the fi
 
 ### Facilitation Source of Truth
 
-Use [`workshop-facilitation`](../workshop-facilitation/SKILL.md) as the interaction protocol when
+Use `workshop-facilitation` as the interaction protocol when
 running this conversationally. For a facilitated version of the journey itself with customers, see
-[`customer-journey-mapping-workshop`](../customer-journey-mapping-workshop/SKILL.md).
+`customer-journey-mapping-workshop`.
 
 **Default entry mode:** Guided · set in `pm-skills.config.yaml` (library-wide default or a per-skill override); the user's own choice in the session always wins. On the first turn, offer all three modes, then open in the default without waiting for a pick: Guided asks the first question, Context dump invites the paste, Best guess asks for a one-sentence minimum and drafts with every assumption labeled.
 
 ### Anti-Patterns (what this is NOT)
-- **Not the customer journey map.** That maps the customer's experience of using the product; this maps the *buying* process. See [`customer-journey-map`](../customer-journey-map/SKILL.md).
+- **Not the customer journey map.** That maps the customer's experience of using the product; this maps the *buying* process. See `customer-journey-map`.
 - **Not a CRM stage definition.** It describes the customer's tasks, not your pipeline stages.
 - **Not content creation.** It decides which asset is needed where; other skills build them.
 - **Not a pipeline.** The stages loop; the skill is a map, not a sequence to force.
@@ -255,14 +255,14 @@ partners). Both found that the largest gap was an asset for a role the team neve
 - [`examples/sample.md`](examples/sample.md), [`examples/sample-industrial.md`](examples/sample-industrial.md)
 
 ### Related Skills
-- [`message-house`](../message-house/SKILL.md): upstream; the words
-- [`sales-value-narrative`](../sales-value-narrative/SKILL.md): upstream; the story and objections
-- [`battle-card-builder`](../battle-card-builder/SKILL.md): builds the supplier-selection card
-- [`customer-journey-mapping-workshop`](../customer-journey-mapping-workshop/SKILL.md): the facilitated customer-experience journey
-- [`acquisition-channel-advisor`](../acquisition-channel-advisor/SKILL.md): which channels to sell through in the first place
-- [`launch-plan`](../launch-plan/SKILL.md): the plan's sales and channel rows depend on this
-- [`launch-metrics`](../launch-metrics/SKILL.md): funnel metrics reveal where buyers stall
-- [`workshop-facilitation`](../workshop-facilitation/SKILL.md): interaction protocol
+- `message-house`: upstream; the words
+- `sales-value-narrative`: upstream; the story and objections
+- `battle-card-builder`: builds the supplier-selection card
+- `customer-journey-mapping-workshop`: the facilitated customer-experience journey
+- `acquisition-channel-advisor`: which channels to sell through in the first place
+- `launch-plan`: the plan's sales and channel rows depend on this
+- `launch-metrics`: funnel metrics reveal where buyers stall
+- `workshop-facilitation`: interaction protocol
 
 ### External Frameworks
 - **Buying jobs:** the six-job model of B2B buying, from Gartner buyer research (problem identification, solution exploration, requirements building, supplier selection, validation, consensus creation). Check it against your own win/loss.

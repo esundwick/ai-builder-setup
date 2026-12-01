@@ -128,6 +128,6 @@ Two questions would change this most. `Context Q1/2`: which segment is v1 for?"
 
 ## References
 - Use as the source of truth for interactive facilitation behavior.
-- User-facing explainer of the contract (Guided Context Capture): [docs/guided-context-capture.md](../../docs/guided-context-capture.md).
-- Evidence-label vocabulary shared with autonomous research: [autonomous-investigation](../autonomous-investigation/SKILL.md).
+- User-facing explainer of the contract (Guided Context Capture): [docs/guided-context-capture.md](https://github.com/deanpeters/Product-Manager-Skills/blob/main/docs/guided-context-capture.md).
+- Evidence-label vocabulary shared with autonomous research: autonomous-investigation (`autonomous-investigation`).
 - Apply alongside workshop skills in `skills/*-workshop/SKILL.md` and advisor-style interactive skills.

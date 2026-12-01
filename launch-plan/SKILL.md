@@ -203,7 +203,7 @@ Match the depth to the tier and to how reversible the step is.
 
 ### Facilitation Source of Truth
 
-Use [`workshop-facilitation`](../workshop-facilitation/SKILL.md) as the interaction protocol when
+Use `workshop-facilitation` as the interaction protocol when
 running this conversationally: heads-up, context dump, numbered choices, one question per turn.
 
 **Default entry mode:** Guided · set in `pm-skills.config.yaml` (library-wide default or a per-skill override); the user's own choice in the session always wins. On the first turn, offer all three modes, then open in the default without waiting for a pick: Guided asks the first question, Context dump invites the paste, Best guess asks for a one-sentence minimum and drafts with every assumption labeled.
@@ -212,8 +212,8 @@ running this conversationally: heads-up, context dump, numbered choices, one que
 - **Not the build plan.** Engineering's schedule is one input, not the launch plan.
 - **Not a campaign plan.** Marketing owns that. This plan checks that it exists and is on time.
 - **Not the go/no-go decision.** The forum decides. You prepare the gate.
-- **Not a pricing decision.** See [`finance-based-pricing-advisor`](../finance-based-pricing-advisor/SKILL.md).
-- **Not the success measures.** What "worked" means belongs to [`launch-metrics`](../launch-metrics/SKILL.md).
+- **Not a pricing decision.** See `finance-based-pricing-advisor`.
+- **Not the success measures.** What "worked" means belongs to `launch-metrics`.
 
 ---
 
@@ -273,7 +273,7 @@ driver. Close with the pre-approval check. Name each gap; don't fill it.
 
 ### Step 8: Hand Off and Hand Back
 The plan ends at "ready." Whether the launch *worked* is a different question: offer
-[`launch-metrics`](../launch-metrics/SKILL.md). Close with a short summary (supplied, inferred,
+`launch-metrics`. Close with a short summary (supplied, inferred,
 unknown) and a numbered decision ladder, the evidence-favored option first, labeled `(Recommended)`:
 confirm the tier and send rows to owners for agreement; hold a kickoff with all function owners to
 fill the `[NEEDS SOURCE]` rows; move the announce date to close a gap; or reduce scope (fewer
@@ -358,15 +358,15 @@ response. Stories come from the people who will run the launch.
 - [`examples/sample.md`](examples/sample.md), [`examples/sample-industrial.md`](examples/sample-industrial.md)
 
 ### Related Skills
-- [`positioning-statement`](../positioning-statement/SKILL.md): upstream; feeds marketing and sales messaging
-- [`press-release`](../press-release/SKILL.md): upstream; forces the customer promise into words before launch
-- [`finance-based-pricing-advisor`](../finance-based-pricing-advisor/SKILL.md): upstream; price and packaging feed the price rows
-- [`roadmap-planning`](../roadmap-planning/SKILL.md): upstream; sets which launches are coming and roughly when
-- [`launch-metrics`](../launch-metrics/SKILL.md): downstream; how the launch is judged after it happens, including whether the premortem's drivers showed up
-- [`stakeholder-mapping`](../stakeholder-mapping/SKILL.md): for owners who have not agreed their rows
-- [`decision-rights-matrix`](../decision-rights-matrix/SKILL.md): names the forum and the one approver for each gate
-- [`eol-process`](../eol-process/SKILL.md): the other end of the lifecycle; a launch that replaces a product usually needs a sunset plan beside it
-- [`workshop-facilitation`](../workshop-facilitation/SKILL.md): interaction protocol
+- `positioning-statement`: upstream; feeds marketing and sales messaging
+- `press-release`: upstream; forces the customer promise into words before launch
+- `finance-based-pricing-advisor`: upstream; price and packaging feed the price rows
+- `roadmap-planning`: upstream; sets which launches are coming and roughly when
+- `launch-metrics`: downstream; how the launch is judged after it happens, including whether the premortem's drivers showed up
+- `stakeholder-mapping`: for owners who have not agreed their rows
+- `decision-rights-matrix`: names the forum and the one approver for each gate
+- `eol-process`: the other end of the lifecycle; a launch that replaces a product usually needs a sunset plan beside it
+- `workshop-facilitation`: interaction protocol
 
 ### External Frameworks
 - **Stage-gate:** Robert G. Cooper, *Winning at New Products*, the origin of gates with pre-agreed criteria.

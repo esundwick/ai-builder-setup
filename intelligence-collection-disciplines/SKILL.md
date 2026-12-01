@@ -53,9 +53,7 @@ appended `ARGUMENTS:` line — counts as variables already filled. Use it; don't
 **Arriving empty-handed? That works too.** Read the disciplines as a course in tradecraft, or ask the
 agent to walk the instantiation block with you one variable at a time.
 
-**Example invocation:** `Use intelligence-collection-disciplines — [TARGET]: Meridian Freight Systems,
-[CAPABILITY]: suspected move into warehouse robotics, [DECISION]: whether we accelerate our own
-integration roadmap.`
+**Example invocation:** `Use intelligence-collection-disciplines — [TARGET]: Meridian Freight Systems, [CAPABILITY]: suspected move into warehouse robotics, [DECISION]: whether we accelerate our own integration roadmap.`
 
 ## Key Concepts
 
@@ -386,11 +384,11 @@ customs, registries, permits — and an absence enters the fusion table as a Fac
 
 ## References
 
-- [`autonomous-investigation`](../autonomous-investigation/SKILL.md) (Workflow) — the protocol that
+- `autonomous-investigation` (Workflow) — the protocol that
   labels and stacks what these disciplines collect
-- [`tam-sam-som-calculator`](../tam-sam-som-calculator/SKILL.md) (Component) — consumes the
+- `tam-sam-som-calculator` (Component) — consumes the
   GEOINT/DEMOINT sizing recipe
-- [`company-research`](../company-research/SKILL.md) and [`company-intel`](../company-intel/SKILL.md)
+- `company-research` and `company-intel`
   — single-company deep dives built largely on OSINT + FININT + HUMINT
 - Investigation skills that run these disciplines: `market-landscape-scan`,
   `competitive-research-snapshot`, `competitive-intel-watch`, `battle-card-builder`

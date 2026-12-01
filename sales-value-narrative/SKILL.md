@@ -30,10 +30,10 @@ person in the buying group, the proof behind each claim, prepared answers to the
 actually hear, and a short **do-not-say** list. The test of a good narrative is whether your
 champion can retell it to people you will never meet.
 
-It builds on the [`message-house`](../message-house/SKILL.md) (the pillars become the spine of
-"why us") and feeds [`buying-journey-enablement`](../buying-journey-enablement/SKILL.md) (which says
+It builds on the `message-house` (the pillars become the spine of
+"why us") and feeds `buying-journey-enablement` (which says
 *when* each piece gets used). The one-page competitive card is built by
-[`battle-card-builder`](../battle-card-builder/SKILL.md); this skill tells you what the card needs
+`battle-card-builder`; this skill tells you what the card needs
 from the narrative.
 
 ## Input
@@ -129,7 +129,7 @@ unprovable, or invite a counter. Teams skip it most, and it saves the most deals
 The narrative stays the same across competitors. What changes per alternative that keeps winning
 (each named competitor, plus the status quo) is the traps, the proof, and the do-not-say list, and
 that is the **battle card**: one page, thirty seconds, with an as-of date, because competitive facts
-go stale. Use [`battle-card-builder`](../battle-card-builder/SKILL.md) to research and draft each
+go stale. Use `battle-card-builder` to research and draft each
 card from public evidence. This skill supplies the story and the objections it rests on.
 
 ### Enablement Is Collaboration
@@ -141,15 +141,15 @@ writes alone and hands over at a launch event is rarely used.
 
 ### Facilitation Source of Truth
 
-Use [`workshop-facilitation`](../workshop-facilitation/SKILL.md) as the interaction protocol when
+Use `workshop-facilitation` as the interaction protocol when
 running this conversationally.
 
 **Default entry mode:** Guided · set in `pm-skills.config.yaml` (library-wide default or a per-skill override); the user's own choice in the session always wins. On the first turn, offer all three modes, then open in the default without waiting for a pick: Guided asks the first question, Context dump invites the paste, Best guess asks for a one-sentence minimum and drafts with every assumption labeled.
 
 ### Anti-Patterns (what this is NOT)
 - **Not a pitch deck.** It is the story and logic a deck should follow.
-- **Not messaging architecture.** That is the [`message-house`](../message-house/SKILL.md).
-- **Not a battle card.** See [`battle-card-builder`](../battle-card-builder/SKILL.md).
+- **Not messaging architecture.** That is the `message-house`.
+- **Not a battle card.** See `battle-card-builder`.
 - **Not invented proof.** Every claim is sourced or flagged.
 
 ---
@@ -195,8 +195,8 @@ questions only where you hold the evidence. Write the do-not-say list.
 
 ### Step 7: Hand Off and Hand Back
 Note which competitors and status-quo patterns each need a card (point to
-[`battle-card-builder`](../battle-card-builder/SKILL.md)), and where each piece is used (point to
-[`buying-journey-enablement`](../buying-journey-enablement/SKILL.md)). Close with a short summary
+`battle-card-builder`), and where each piece is used (point to
+`buying-journey-enablement`). Close with a short summary
 and a numbered ladder, evidence-favored first, labeled `(Recommended)`: test it with two reps on
 live deals; gather the missing proof; build a card for the status quo first; or write the partner
 version.
@@ -261,13 +261,13 @@ See [`examples/sample.md`](examples/sample.md) (Fieldlight Route Optimizer, SaaS
 - [`examples/sample.md`](examples/sample.md), [`examples/sample-industrial.md`](examples/sample-industrial.md)
 
 ### Related Skills
-- [`message-house`](../message-house/SKILL.md): upstream; pillars and proof become "why us"
-- [`battle-card-builder`](../battle-card-builder/SKILL.md): builds the one-page card per alternative
-- [`competitive-research-snapshot`](../competitive-research-snapshot/SKILL.md): upstream evidence for competitive claims
-- [`buying-journey-enablement`](../buying-journey-enablement/SKILL.md): where each piece is used, by whom
-- [`positioning-statement`](../positioning-statement/SKILL.md): upstream anchor
-- [`launch-plan`](../launch-plan/SKILL.md): the plan's sales readiness rows depend on this
-- [`workshop-facilitation`](../workshop-facilitation/SKILL.md): interaction protocol
+- `message-house`: upstream; pillars and proof become "why us"
+- `battle-card-builder`: builds the one-page card per alternative
+- `competitive-research-snapshot`: upstream evidence for competitive claims
+- `buying-journey-enablement`: where each piece is used, by whom
+- `positioning-statement`: upstream anchor
+- `launch-plan`: the plan's sales readiness rows depend on this
+- `workshop-facilitation`: interaction protocol
 
 ### External Frameworks
 - **Buying group and buying jobs:** common B2B sales research on committee purchasing.

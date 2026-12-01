@@ -36,9 +36,9 @@ bought yet.** Sign-ups, deliveries, and logins are activity. Activation is the f
 customer's own problem is solved. Customers who don't reach it quietly leave, and the churn shows up
 months later in a number that can't be traced to its cause.
 
-It connects the launch ([`launch-plan`](../launch-plan/SKILL.md)), the funnel
-([`usage-data-investigation`](../usage-data-investigation/SKILL.md)), and retention
-([`retention-diagnostic-advisor`](../retention-diagnostic-advisor/SKILL.md)).
+It connects the launch (`launch-plan`), the funnel
+(`usage-data-investigation`), and retention
+(`retention-diagnostic-advisor`).
 
 ## Input
 
@@ -107,7 +107,7 @@ offer to do it for them) and after how many days. A path without stall handling 
 The customer told sales what they want. If onboarding asks again, the customer notices. Write what
 sales must capture (the outcome, the people, the constraints) and pass it on. Partner-led
 onboarding needs the same handoff, plus training so the partner can reach activation, not just
-installation. See [`buying-journey-enablement`](../buying-journey-enablement/SKILL.md).
+installation. See `buying-journey-enablement`.
 
 ### Right-Size the Design
 
@@ -121,11 +121,11 @@ move it.
 Track **the share of new customers who reach activation within N days** (N set by your reality, not a
 benchmark), with the count beside it. Also watch the median time to activate and where customers
 stall. Pair it with a guardrail (support contacts per new customer) so you don't speed activation
-by dumping work on support. See [`launch-metrics`](../launch-metrics/SKILL.md).
+by dumping work on support. See `launch-metrics`.
 
 ### Facilitation Source of Truth
 
-Use [`workshop-facilitation`](../workshop-facilitation/SKILL.md) as the interaction protocol when
+Use `workshop-facilitation` as the interaction protocol when
 running this conversationally.
 
 **Default entry mode:** Guided · set in `pm-skills.config.yaml` (library-wide default or a per-skill override); the user's own choice in the session always wins. On the first turn, offer all three modes, then open in the default without waiting for a pick: Guided asks the first question, Context dump invites the paste, Best guess asks for a one-sentence minimum and drafts with every assumption labeled.
@@ -224,12 +224,12 @@ connected-service activation, industrial).
 - [`examples/sample.md`](examples/sample.md), [`examples/sample-industrial.md`](examples/sample-industrial.md)
 
 ### Related Skills
-- [`usage-data-investigation`](../usage-data-investigation/SKILL.md): find where customers stall
-- [`retention-diagnostic-advisor`](../retention-diagnostic-advisor/SKILL.md): downstream; why customers leave
-- [`launch-plan`](../launch-plan/SKILL.md) and [`launch-metrics`](../launch-metrics/SKILL.md): the launch around it, and its measures
-- [`customer-journey-map`](../customer-journey-map/SKILL.md): the customer's experience
-- [`buying-journey-enablement`](../buying-journey-enablement/SKILL.md): the handoff from selling
-- [`workshop-facilitation`](../workshop-facilitation/SKILL.md): interaction protocol
+- `usage-data-investigation`: find where customers stall
+- `retention-diagnostic-advisor`: downstream; why customers leave
+- `launch-plan` and `launch-metrics`: the launch around it, and its measures
+- `customer-journey-map`: the customer's experience
+- `buying-journey-enablement`: the handoff from selling
+- `workshop-facilitation`: interaction protocol
 
 ### External Frameworks
 - **Activation and the aha moment:** from growth practice, including the AARRR funnel (Dave McClure, "Startup Metrics for Pirates," 2007).

@@ -79,7 +79,7 @@ refined again.
 | Move | When | What it does |
 |---|---|---|
 | **Clarify** | The *why* or the *what* is fuzzy | A short conversation with the person who knows, ending with acceptance in plain words |
-| **Split** | It's too big for one sprint | Cut into thin vertical slices that each deliver value ([`user-story-splitting`](../user-story-splitting/SKILL.md), [`epic-breakdown-advisor`](../epic-breakdown-advisor/SKILL.md)) |
+| **Split** | It's too big for one sprint | Cut into thin vertical slices that each deliver value (`user-story-splitting`, `epic-breakdown-advisor`) |
 | **Spike** | The unknown is technical or physical and blocks sizing | A time-boxed investigation (a day or two) that ends with a decision, not a deliverable |
 | **Park** | It isn't coming soon, or nobody can say why it matters | Leave it out of the near backlog; revisit when a decision depends on it |
 
@@ -113,7 +113,7 @@ planning becomes the first time anyone else sees the item.
 
 ### Facilitation Source of Truth
 
-Use [`workshop-facilitation`](../workshop-facilitation/SKILL.md) as the interaction protocol:
+Use `workshop-facilitation` as the interaction protocol:
 heads-up, one question per turn, numbered options, and best-guess mode on request.
 
 **Default entry mode:** Guided · set in `pm-skills.config.yaml` (library-wide default or a per-skill override); the user's own choice in the session always wins. On the first turn, offer all three modes, then open in the default without waiting for a pick: Guided asks the first question, Context dump invites the paste, Best guess asks for a one-sentence minimum and drafts with every assumption labeled.
@@ -121,7 +121,7 @@ heads-up, one question per turn, numbered options, and best-guess mode on reques
 ### Anti-Patterns (what this is NOT)
 - **Not a grooming marathon.** Short and regular beats long and rare.
 - **Not estimation by the PM.** The team sizes.
-- **Not prioritization.** See [`prioritization-advisor`](../prioritization-advisor/SKILL.md).
+- **Not prioritization.** See `prioritization-advisor`.
 - **Not a specification exercise.** Ready means enough to start, not everything.
 
 ---
@@ -269,11 +269,11 @@ certification risk uncovered until it becomes a schedule problem.
 ## References
 
 ### Related Skills
-- [`sprint-planning`](../sprint-planning/SKILL.md): downstream; plans with ready items
-- [`user-story`](../user-story/SKILL.md) and [`user-story-splitting`](../user-story-splitting/SKILL.md): write and slice items
-- [`epic-breakdown-advisor`](../epic-breakdown-advisor/SKILL.md): break a large epic down
-- [`prioritization-advisor`](../prioritization-advisor/SKILL.md): the order of the backlog
-- [`workshop-facilitation`](../workshop-facilitation/SKILL.md): interaction protocol
+- `sprint-planning`: downstream; plans with ready items
+- `user-story` and `user-story-splitting`: write and slice items
+- `epic-breakdown-advisor`: break a large epic down
+- `prioritization-advisor`: the order of the backlog
+- `workshop-facilitation`: interaction protocol
 
 ### External Frameworks
 - **Backlog refinement and Definition of Ready:** common agile practice; *The Scrum Guide* describes refinement as ongoing.

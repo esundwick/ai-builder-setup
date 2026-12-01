@@ -65,8 +65,8 @@ wrong tool, it says so and points you to the right one.
 
 | You want to... | Best tool | Why |
 |---|---|---|
-| Find out **why** people behave a way, or what problems exist | Interviews ([`discovery-interview-prep`](../discovery-interview-prep/SKILL.md)) | A survey can't follow up or notice what you didn't ask |
-| See what people **actually do** | Usage data ([`usage-data-investigation`](../usage-data-investigation/SKILL.md)) | Behavior beats stated behavior |
+| Find out **why** people behave a way, or what problems exist | Interviews (`discovery-interview-prep`) | A survey can't follow up or notice what you didn't ask |
+| See what people **actually do** | Usage data (`usage-data-investigation`) | Behavior beats stated behavior |
 | Measure **how common** a known thing is across a group | **Survey** | This is its job |
 | Test **willingness to pay** | A priced test or a real commitment | Stated intent overstates behavior |
 | Compare **known options** on a defined scale | **Survey** | With care for order effects |
@@ -111,7 +111,7 @@ them. Misread questions show up in five minutes and ruin a thousand responses.
 
 ### Facilitation Source of Truth
 
-Use [`workshop-facilitation`](../workshop-facilitation/SKILL.md) as the interaction protocol:
+Use `workshop-facilitation` as the interaction protocol:
 heads-up, one question per turn, numbered options, and best-guess mode on request.
 
 **Default entry mode:** Guided · set in `pm-skills.config.yaml` (library-wide default or a per-skill override); the user's own choice in the session always wins. On the first turn, offer all three modes, then open in the default without waiting for a pick: Guided asks the first question, Context dump invites the paste, Best guess asks for a one-sentence minimum and drafts with every assumption labeled.
@@ -150,7 +150,7 @@ survey (or a purchased list). If no decision depends on it, say so and stop.
 
 **Route:** 1 → survey fits. 2 → recommend interviews, and offer a short survey *after* to size what
 they found. 3 → warn that stated intent overstates behavior; recommend a priced or committed test
-([`pol-probe-advisor`](../pol-probe-advisor/SKILL.md)) with a survey only as a supplement. 4 → help
+(`pol-probe-advisor`) with a survey only as a supplement. 4 → help
 them name it.
 
 ### Question 3 of 4: Who do you need to hear from, and can you reach them?
@@ -217,7 +217,7 @@ tell you they'll pay. Here's what I'd do:"
 
 **Verdict:** *Interviews first, then a priced test.* Ask 6-8 dispatchers about the last time they
 rebuilt the day (past behavior). Then offer the add-on at a real price to a small group and count who
-signs up ([`pol-probe-advisor`](../pol-probe-advisor/SKILL.md)). If you still want a survey, use it to
+signs up (`pol-probe-advisor`). If you still want a survey, use it to
 size the pain ("In the last two weeks, how many times did you rebuild the day by hand?"), not
 willingness to pay.
 
@@ -233,7 +233,7 @@ plants, not the market." → **3 (through partners).**
 **Verdict:** *Survey fits, scoped honestly.* About 10 closed questions, controller age and count
 first, one open question on what stops replacement. Send through partners and say the result speaks
 to partner-served plants. Test with five maintenance engineers. Pair it with the market-sizing
-skill ([`tam-sam-som-calculator`](../tam-sam-som-calculator/SKILL.md)) rather than extrapolating.
+skill (`tam-sam-som-calculator`) rather than extrapolating.
 
 ---
 
@@ -274,12 +274,12 @@ skill ([`tam-sam-som-calculator`](../tam-sam-som-calculator/SKILL.md)) rather th
 ## References
 
 ### Related Skills
-- [`discovery-interview-prep`](../discovery-interview-prep/SKILL.md): find out what to ask
-- [`research-synthesis`](../research-synthesis/SKILL.md): make sense of open-ended answers
-- [`usage-data-investigation`](../usage-data-investigation/SKILL.md): what people actually do
-- [`pol-probe-advisor`](../pol-probe-advisor/SKILL.md): test real commitment cheaply
-- [`tam-sam-som-calculator`](../tam-sam-som-calculator/SKILL.md): market sizing
-- [`workshop-facilitation`](../workshop-facilitation/SKILL.md): interaction protocol
+- `discovery-interview-prep`: find out what to ask
+- `research-synthesis`: make sense of open-ended answers
+- `usage-data-investigation`: what people actually do
+- `pol-probe-advisor`: test real commitment cheaply
+- `tam-sam-som-calculator`: market sizing
+- `workshop-facilitation`: interaction protocol
 
 ### External Frameworks
 - **Past behavior over stated intent:** Rob Fitzpatrick, *The Mom Test*.

@@ -196,7 +196,7 @@ you believe are approved, which dates you treated as firm.
 
 "Where next?
 
-1. **Draft the customer announcement** — see [`eol-message`](../eol-message/SKILL.md) (Recommended)
+1. **Draft the customer announcement** — see `eol-message` (Recommended)
 2. **Build account-specific talking points** for your top at-risk customers
 3. **Write role-play scenarios** for the training session
 4. **Create a 30-day post-announcement monitoring checklist**
@@ -273,12 +273,12 @@ These stand on their own — none is a prerequisite for this skill, and this ski
 prerequisite for them. If you already picked a level elsewhere, say "Level 2" and this skill builds
 to it.
 
-- [`eol-message`](../eol-message/SKILL.md) — the customer-facing announcement this prepares teams for
-- [`eol-stakeholder-sequence`](../eol-stakeholder-sequence/SKILL.md) — the conversations that surface
+- `eol-message` — the customer-facing announcement this prepares teams for
+- `eol-stakeholder-sequence` — the conversations that surface
   what belongs in this pack
-- [`eol-checklist`](../eol-checklist/SKILL.md) — where the enablement-complete date lives
-- [`eol-readiness-advisor`](../eol-readiness-advisor/SKILL.md) — if the decision still needs a case
-- [`incoming-request-advisor`](../incoming-request-advisor/SKILL.md) — for decoding the escalations
+- `eol-checklist` — where the enablement-complete date lives
+- `eol-readiness-advisor` — if the decision still needs a case
+- `incoming-request-advisor` — for decoding the escalations
   this pack will generate
 
 ### External Frameworks

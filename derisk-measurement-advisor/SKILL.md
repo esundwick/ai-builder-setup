@@ -125,7 +125,7 @@ The triage applies equally to internal and external risks. A desirability gap yo
 
 ### Facilitation Source of Truth
 
-Use [`workshop-facilitation`](../workshop-facilitation/SKILL.md) as the default interaction protocol for this skill.
+Use `workshop-facilitation` as the default interaction protocol for this skill.
 
 **Default entry mode:** Guided · set in `pm-skills.config.yaml` (library-wide default or a per-skill override); the user's own choice in the session always wins. On the first turn, offer all three modes, then open in the default without waiting for a pick: Guided asks the first question, Context dump invites the paste, Best guess asks for a one-sentence minimum and drafts with every assumption labeled.
 
@@ -473,11 +473,11 @@ Start tracking (5 items):
 ## References
 
 ### Related Skills
-- **[pestel-analysis](../pestel-analysis/SKILL.md)** (Component) — Deep-dive PESTEL template with data-driven analysis across all 6 categories; use after this skill surfaces external risks worth investigating further
-- **[pol-probe-advisor](../pol-probe-advisor/SKILL.md)** (Interactive) — Choose the cheapest validation method for your highest-priority act-now risk
-- **[pol-probe](../pol-probe/SKILL.md)** (Component) — Document a Proof of Life probe for a specific risk
-- **[recommendation-canvas](../recommendation-canvas/SKILL.md)** (Component) — Structure a go/no-go recommendation using risk register findings
-- **[problem-framing-canvas](../problem-framing-canvas/SKILL.md)** (Interactive) — Frame the problem before scanning for risks
+- **pestel-analysis (`pestel-analysis`)** (Component) — Deep-dive PESTEL template with data-driven analysis across all 6 categories; use after this skill surfaces external risks worth investigating further
+- **pol-probe-advisor (`pol-probe-advisor`)** (Interactive) — Choose the cheapest validation method for your highest-priority act-now risk
+- **pol-probe (`pol-probe`)** (Component) — Document a Proof of Life probe for a specific risk
+- **recommendation-canvas (`recommendation-canvas`)** (Component) — Structure a go/no-go recommendation using risk register findings
+- **problem-framing-canvas (`problem-framing-canvas`)** (Interactive) — Frame the problem before scanning for risks
 
 ### External Frameworks
 - **Marty Cagan** — *Inspired* (2018): The four product risks (Value, Usability, Feasibility, Viability) as the foundation for product discovery

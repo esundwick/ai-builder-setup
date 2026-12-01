@@ -35,14 +35,16 @@ Example: `Use pm-skill-creator: I have a decision tree for choosing north-star m
 
 ## Key Concepts
 
+The authoring commands below run from the root of a [full Product Manager Skills checkout](https://github.com/deanpeters/Product-Manager-Skills). Use that checkout for its scripts and validation tools.
+
 ### When to Use This vs. Other Authoring Tools
 
 | Tool | Best When |
 |------|-----------|
 | **This skill (skill-creator)** | You have an idea or raw content and need help shaping it into the right structure through conversation |
 | `skill-authoring-workflow` | You already know what to build and need the process checklist and validation steps |
-| `scripts/build-a-skill.sh` | You know the structure and want a terminal wizard to collect sections |
-| `scripts/add-a-skill.sh` | You have a source document and want AI-assisted generation end-to-end |
+| [`build-a-skill.sh`](https://github.com/deanpeters/Product-Manager-Skills/blob/main/scripts/build-a-skill.sh) | You know the structure and want a terminal wizard to collect sections |
+| [`add-a-skill.sh`](https://github.com/deanpeters/Product-Manager-Skills/blob/main/scripts/add-a-skill.sh) | You have a source document and want AI-assisted generation end-to-end |
 
 ### The Three Skill Types (Decision Criteria)
 
@@ -70,7 +72,7 @@ Every skill requires these sections in order:
 
 ### Facilitation Source of Truth
 
-Use [`workshop-facilitation`](../workshop-facilitation/SKILL.md) as the default interaction protocol for this skill.
+Use `workshop-facilitation` as the default interaction protocol for this skill.
 
 **Default entry mode:** Guided · set in `pm-skills.config.yaml` (library-wide default or a per-skill override); the user's own choice in the session always wins. On the first turn, offer all three modes, then open in the default without waiting for a pick: Guided asks the first question, Context dump invites the paste, Best guess asks for a one-sentence minimum and drafts with every assumption labeled.
 
@@ -311,16 +313,16 @@ Start with one. We can build the others after."
 ## References
 
 ### Related Skills
-- [`skill-authoring-workflow`](../skill-authoring-workflow/SKILL.md) — The process checklist and validation gates; use after this skill generates a draft
-- [`workshop-facilitation`](../workshop-facilitation/SKILL.md) — Facilitation protocol for this interactive skill
+- `skill-authoring-workflow` — The process checklist and validation gates; use after this skill generates a draft
+- `workshop-facilitation` — Facilitation protocol for this interactive skill
 
 ### Repo Tools
-- `scripts/build-a-skill.sh` — Terminal wizard for section-by-section skill creation
-- `scripts/add-a-skill.sh` — Content-first automated skill generator
-- `scripts/check-skill-metadata.py` — Structural validation
-- `scripts/check-skill-triggers.py` — Trigger-readiness audit
-- `scripts/test-a-skill.sh` — Full quality gate
-- `scripts/find-a-skill.sh` — Check for overlapping skills before creating
+- [`build-a-skill.sh`](https://github.com/deanpeters/Product-Manager-Skills/blob/main/scripts/build-a-skill.sh) — Terminal wizard for section-by-section skill creation
+- [`add-a-skill.sh`](https://github.com/deanpeters/Product-Manager-Skills/blob/main/scripts/add-a-skill.sh) — Content-first automated skill generator
+- [`check-skill-metadata.py`](https://github.com/deanpeters/Product-Manager-Skills/blob/main/scripts/check-skill-metadata.py) — Structural validation
+- [`check-skill-triggers.py`](https://github.com/deanpeters/Product-Manager-Skills/blob/main/scripts/check-skill-triggers.py) — Trigger-readiness audit
+- [`test-a-skill.sh`](https://github.com/deanpeters/Product-Manager-Skills/blob/main/scripts/test-a-skill.sh) — Full quality gate
+- [`find-a-skill.sh`](https://github.com/deanpeters/Product-Manager-Skills/blob/main/scripts/find-a-skill.sh) — Check for overlapping skills before creating
 
 ### Documentation
 - `CLAUDE.md` — Master skill distillation protocol and quality standards

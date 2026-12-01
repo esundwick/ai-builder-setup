@@ -41,7 +41,7 @@ appended `ARGUMENTS:` line — counts as answers already given. Use it against t
 don't re-ask.
 
 **Arriving empty-handed?** This is the one investigation skill with a hard prerequisite: with no
-baseline, it recommends running [`pestel-analysis`](../pestel-analysis/SKILL.md) first and stops —
+baseline, it recommends running `pestel-analysis` first and stops —
 there is nothing to diff. (That referral *is* the empty-handed path: you leave knowing exactly what
 to do first.)
 
@@ -50,10 +50,10 @@ product; I suspect the new AI liability directive matters.`
 
 ## Key Concepts
 
-- **Governing protocol:** honors the [`autonomous-investigation`](../autonomous-investigation/SKILL.md)
+- **Governing protocol:** honors the `autonomous-investigation`
   contract — question budget of 2, search-plan gate, Fact/Inference/Assumption labels, Just Enough
   Mode, stable schema, 4-option Final Step. Disciplines: GEOINT/DEMOINT statistics plus FININT
-  regulatory sources (see [`intelligence-collection-disciplines`](../intelligence-collection-disciplines/SKILL.md));
+  regulatory sources (see `intelligence-collection-disciplines`);
   this is the annual/quarterly layer of the fusion cadence.
 - **Materiality for macro factors:** regulation passed *or credibly proposed*, macro indicators
   crossing thresholds your baseline named, technology maturation with adoption evidence, social
@@ -70,7 +70,7 @@ product; I suspect the new AI liability directive matters.`
 
 ## Application
 
-1. **Check the prerequisite.** No prior PESTEL → recommend [`pestel-analysis`](../pestel-analysis/SKILL.md)
+1. **Check the prerequisite.** No prior PESTEL → recommend `pestel-analysis`
    and stop. Scope changed since the baseline → recommend a fresh full analysis and stop.
 2. **Credit inline context**, then ask only the unanswered questions (max 2):
    1. Prior PESTEL to paste?
@@ -165,11 +165,11 @@ crossings are distinguished from broken assumptions.
 
 ## References
 
-- [`pestel-analysis`](../pestel-analysis/SKILL.md) (Component) — builds the baseline this monitor
+- `pestel-analysis` (Component) — builds the baseline this monitor
   diffs against; the pair turns PESTEL into an operating radar
-- [`autonomous-investigation`](../autonomous-investigation/SKILL.md) (Workflow) — the governing protocol
-- [`intelligence-collection-disciplines`](../intelligence-collection-disciplines/SKILL.md) (Component) — GEOINT/DEMOINT statistical sources; regulatory registries
-- [`derisk-measurement-advisor`](../derisk-measurement-advisor/SKILL.md) (Interactive) — consumes broken assumptions as risk inputs
-- [`competitive-intel-watch`](../competitive-intel-watch/SKILL.md) (Workflow) — the competitor-level sibling of this macro-level watch
+- `autonomous-investigation` (Workflow) — the governing protocol
+- `intelligence-collection-disciplines` (Component) — GEOINT/DEMOINT statistical sources; regulatory registries
+- `derisk-measurement-advisor` (Interactive) — consumes broken assumptions as risk inputs
+- `competitive-intel-watch` (Workflow) — the competitor-level sibling of this macro-level watch
 - Adapted from `market-intelligence/pestel-delta-monitor-prompt.md` in the
   `https://github.com/deanpeters/product-manager-prompts` repo.

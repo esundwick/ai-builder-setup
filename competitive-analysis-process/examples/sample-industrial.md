@@ -29,7 +29,7 @@ budget tighter than the SaaS example's. The orchestrator recommended:
 User chose 1.
 
 **Step 1 — Landscape** → `market-landscape-scan`
-([industrial artifact](../../market-landscape-scan/examples/sample-industrial.md)). Deep-dive
+([industrial artifact](../references/market-landscape-scan/sample-industrial.md)). Deep-dive
 players: Helix Motion Systems, Meridian Freight Systems. *Orchestration note:* the scan's
 channel finding (integrators own the recommendation) restructured the remaining steps — it's why
 Step 5 merged into Step 3, and why every later artifact treats the integrator as an audience.
@@ -37,18 +37,18 @@ Step 5 merged into Step 3, and why every later artifact treats the integrator as
 **Step 6 — Strategic direction, run EARLY (out of order, on purpose).** With an adjacent entrant
 (Meridian) suspected, direction evidence gates everything: if their entry were imminent, the
 productization question changes shape. The fused read — certification filing (MASINT-adjacent
-registry) + customs volumes + an early-access form ([tracker artifact](../../pricing-packaging-tracker/examples/sample-industrial.md))
+registry) + customs volumes + an early-access form ([tracker artifact](../references/pricing-packaging-tracker/sample-industrial.md))
 — dated their entry 12-36 months out. **Verdict: proceed; install tripwires.** The SaaS example
 ran 1→6 in order because nothing threatened the sequence; here the threat picked the order. The
 umbrella bends to the decision — that's the skill's own teaching, demonstrated.
 
 **Step 2 — Product comparison** → `competitive-research-snapshot`
-([industrial artifact](../../competitive-research-snapshot/examples/sample-industrial.md)).
+([industrial artifact](../references/competitive-research-snapshot/sample-industrial.md)).
 Verdict shaping the wedge: lead with software for mixed-vendor floors; Foresight's single-vendor
 scope is structural, not temporary (corroborated later by the packaging split in the tracker).
 
 **Steps 3+5 merged — customer needs and perception, one pass** → `voice-of-customer-miner`
-([industrial artifact](../../voice-of-customer-miner/examples/sample-industrial.md)) plus
+([industrial artifact](../references/voice-of-customer-miner/sample-industrial.md)) plus
 integrator win/loss debriefs (HUMINT — the perception layer in a channel market). Finding: the
 "four dashboards" pain corroborates the mixed-vendor wedge from the buyer side; the compliance
 wedge is real but single-venue — support, don't lead. Perception verdict: in this market,
@@ -63,13 +63,13 @@ wedge decision) and Meridian deferred to the tripwires. Skips recorded with reas
 
 | Output | Built | Owner / consumer | Fed by steps |
 |---|---|---|---|
-| Battle card: Northfield vs Helix Foresight | ✅ ([artifact](../../battle-card-builder/examples/sample-industrial.md)) | integrator-channel sellers | 2, 3+5 |
+| Battle card: Northfield vs Helix Foresight | ✅ ([artifact](../references/battle-card-builder/sample-industrial.md)) | integrator-channel sellers | 2, 3+5 |
 | Threat assessment: Meridian entry, dated + tripwired | ✅ | leadership | 6 |
 | Positioning counter-move: "make the integrator the hero" | ✅ | PMM + partner program | 3+5 |
 | Executive comparison matrix | ✅ (Step 2's matrix) | exec staff | 2 |
 
 **Maintenance cadence installed:** quarterly `competitive-intel-watch`
-([artifact](../../competitive-intel-watch/examples/sample-industrial.md)) — quarterly, not
+([artifact](../references/competitive-intel-watch/sample-industrial.md)) — quarterly, not
 monthly, because filings and registries move at quarterly speed; `pricing-packaging-tracker` on
 the same cycle; Meridian tripwires (distributor listings, certification progress) event-driven.
 

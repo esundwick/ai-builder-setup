@@ -35,8 +35,8 @@ The sentence to keep in your head: **data tells you what happened and where, alm
 Behavior data is the strongest evidence of what customers do and the weakest explanation of why they
 do it. Use it to aim your interviews, not to replace them.
 
-It is the quantitative partner to [`research-synthesis`](../research-synthesis/SKILL.md) and feeds
-[`launch-metrics`](../launch-metrics/SKILL.md) once a launch is live.
+It is the quantitative partner to `research-synthesis` and feeds
+`launch-metrics` once a launch is live.
 
 ## Input
 
@@ -66,7 +66,7 @@ analyze; without it, it helps you plan the investigation.
 ### Fact, Inference, Assumption
 
 Label every claim. This is the vocabulary used across the library
-([`autonomous-investigation`](../autonomous-investigation/SKILL.md)):
+(`autonomous-investigation`):
 
 | Label | Meaning | Example |
 |---|---|---|
@@ -124,11 +124,11 @@ correlation as proof of value.
 
 Every investigation ends by naming the question the data can't answer and who can: a short list of
 interview questions, a segment to talk to, a cohort to compare. This is where
-[`discovery-interview-prep`](../discovery-interview-prep/SKILL.md) takes over.
+`discovery-interview-prep` takes over.
 
 ### Facilitation Source of Truth
 
-Use [`workshop-facilitation`](../workshop-facilitation/SKILL.md) as the interaction protocol when
+Use `workshop-facilitation` as the interaction protocol when
 running this conversationally.
 
 **Default entry mode:** Guided · set in `pm-skills.config.yaml` (library-wide default or a per-skill override); the user's own choice in the session always wins. On the first turn, offer all three modes, then open in the default without waiting for a pick: Guided asks the first question, Context dump invites the paste, Best guess asks for a one-sentence minimum and drafts with every assumption labeled.
@@ -173,7 +173,7 @@ cause.
 
 ### Step 5: Name What People Must Answer
 List the "why" questions the data raised, the segment or cohort to talk to, and the interview
-questions to ask. Point to [`discovery-interview-prep`](../discovery-interview-prep/SKILL.md).
+questions to ask. Point to `discovery-interview-prep`.
 
 ### Step 6: Hand Back
 Short summary (supplied, inferred, unknown) and a numbered ladder, evidence-favored first, labeled
@@ -236,13 +236,13 @@ industrial). Both end with a question only a conversation can answer.
 - [`examples/sample.md`](examples/sample.md), [`examples/sample-industrial.md`](examples/sample-industrial.md)
 
 ### Related Skills
-- [`research-synthesis`](../research-synthesis/SKILL.md): the qualitative partner
-- [`discovery-interview-prep`](../discovery-interview-prep/SKILL.md): where the "why" gets answered
-- [`launch-metrics`](../launch-metrics/SKILL.md): the post-launch dashboard this feeds
-- [`derisk-measurement-advisor`](../derisk-measurement-advisor/SKILL.md): how to measure a belief
-- [`saas-revenue-growth-metrics`](../saas-revenue-growth-metrics/SKILL.md): metric definitions
-- [`autonomous-investigation`](../autonomous-investigation/SKILL.md): the Fact / Inference / Assumption vocabulary
-- [`workshop-facilitation`](../workshop-facilitation/SKILL.md): interaction protocol
+- `research-synthesis`: the qualitative partner
+- `discovery-interview-prep`: where the "why" gets answered
+- `launch-metrics`: the post-launch dashboard this feeds
+- `derisk-measurement-advisor`: how to measure a belief
+- `saas-revenue-growth-metrics`: metric definitions
+- `autonomous-investigation`: the Fact / Inference / Assumption vocabulary
+- `workshop-facilitation`: interaction protocol
 
 ### External Frameworks
 - **Funnels and cohorts:** standard product-analytics practice; the AARRR funnel is from Dave McClure, "Startup Metrics for Pirates" (2007).
