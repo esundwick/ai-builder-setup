@@ -1,6 +1,9 @@
 ---
 name: artifact-template-minimal-letterhead
 description: "Create a document using the Minimal Letterhead template and its retained reference file. Use when the user selects or names Minimal Letterhead. Write professional business letters with sender, recipient, message, and signature fields in a minimal letterhead layout."
+metadata:
+  targets:
+    - universal
 ---
 
 # Minimal Letterhead

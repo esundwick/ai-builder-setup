@@ -1,6 +1,9 @@
 ---
 name: artifact-template-financial-budget
 description: "Create a spreadsheet using the Financial Budget template and its retained reference file. Use when the user selects or names Financial Budget. Model actuals, budget and scenario forecasts, variances, cash runway, and departmental plans."
+metadata:
+  targets:
+    - universal
 ---
 
 # Financial Budget

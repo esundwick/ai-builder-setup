@@ -1,6 +1,9 @@
 ---
 name: artifact-template-simple-dark-mode
 description: "Create a presentation using the Simple Dark Mode template and its retained reference file. Use when the user selects or names Simple Dark Mode. Create clean dark-mode presentations with bold typography, simple sections, charts, and imagery."
+metadata:
+  targets:
+    - universal
 ---
 
 # Simple Dark Mode

@@ -1,6 +1,9 @@
 ---
 name: artifact-template-investment-committee-memo
 description: "Create a document using the Investment Committee Memo template and its retained reference file. Use when the user selects or names Investment Committee Memo. Prepare investment committee memos with the thesis, transaction details, financial analysis, risks, and recommendation."
+metadata:
+  targets:
+    - universal
 ---
 
 # Investment Committee Memo

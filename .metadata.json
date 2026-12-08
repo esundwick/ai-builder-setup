@@ -230,7 +230,7 @@
       "group": "codex-plugin-skills/openai-templates/skills",
       "installed_at": "2026-12-01T15:48:46.813528-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:cf5360fd8b197673bb237c52c603c97fa319c875c3dfa2cd8efff52d4422f513",
+        "SKILL.md": "sha256:b17a24ee6fe2cc0584d1b5d72bd009ed54c2f0c9a19fbdd8a567a3a01aa75b90",
         "agents/openai.yaml": "sha256:392f620a50c2a39bb3b3e80e376a27385d312ba7a8abf14cfabb7f02f761a273",
         "artifact-template.json": "sha256:7aea630ddafb1add3869c6c046e2b8c83464771a29f7e47a59d482480d13d0be",
         "assets/preview.png": "sha256:b5c458e744d46ef4211d167d3451864148853aa73708323068504da956ce03b3",
@@ -244,7 +244,7 @@
       "group": "codex-plugin-skills/openai-templates/skills",
       "installed_at": "2026-12-01T15:48:46.845432-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:27721fc1d67d1b41949caa75ac8f94f81952ff124406878af6524047929e60d2",
+        "SKILL.md": "sha256:0a985c6646dc9f582fffe671e382463ce582daa82ec9bd7dfc33584da542634c",
         "agents/openai.yaml": "sha256:cde1beac06ca33c9a0a12c1cbf2b5834dd208a5f732069fd790d7bf9483bcbdd",
         "artifact-template.json": "sha256:809c64b42be1f603434873698306295e5344a7871d8a173d6665b89470f62b78",
         "assets/preview.png": "sha256:af6b092987472013920bb251e0e9d60b97fdb02cc1fd3109abf2b0951bc6aa3c",
@@ -258,7 +258,7 @@
       "group": "codex-plugin-skills/openai-templates/skills",
       "installed_at": "2026-12-01T15:48:46.885468-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:563722f53854e606f8a9f87e37e72d7ef70a22d46d5836b8e4d6abfb1b79e9e0",
+        "SKILL.md": "sha256:3d6f11e9259bc9e4be1319a0427010ec9eefe6602b62be8f3c47172ecea2c501",
         "agents/openai.yaml": "sha256:bd8e8ba79937d8fc087ced20bab5f25fa9a160303762f7567ef2bdcb739d3f9a",
         "artifact-template.json": "sha256:54586c722449d873eb16ed211e8591a179f31da5e245dcc82800df649380b127",
         "assets/preview.png": "sha256:19cd1f36fbc8d7efbf27a674004f2c22145514e77bee3459fb8cc4a89caf870d",
@@ -272,7 +272,7 @@
       "group": "codex-plugin-skills/openai-templates/skills",
       "installed_at": "2026-12-01T15:48:46.919373-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:0b05effc47df0a14f8e0c3e3597e6722224747435546385d38a2cae279bd20b9",
+        "SKILL.md": "sha256:8201c9c97d5aa75b1947c1a888532d91c4d983595a9d4129ee379801dcd87e48",
         "agents/openai.yaml": "sha256:861a34c68d0d899bb17029316ca8a3d3951a20c206cb8c1890652c2ff06ca626",
         "artifact-template.json": "sha256:54586c722449d873eb16ed211e8591a179f31da5e245dcc82800df649380b127",
         "assets/preview.png": "sha256:847743ae181c5547e9244823c236408765cff5038e2264e3d72c9e958d30929c",
@@ -286,7 +286,7 @@
       "group": "codex-plugin-skills/openai-templates/skills",
       "installed_at": "2026-12-01T15:48:46.951607-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:c0b6b7a62a15597aaf2b1ec679e21da48f533b756127f0aef957cdfe9f3da738",
+        "SKILL.md": "sha256:514db9967be5795a15930f691d97845c9a6cc7cb116abe249d3995a8ac590555",
         "agents/openai.yaml": "sha256:ac5c29e75dc2e335aa4cab9999d291c081cb07b3eaab6eaaae7f6e6068aba2a4",
         "artifact-template.json": "sha256:7aea630ddafb1add3869c6c046e2b8c83464771a29f7e47a59d482480d13d0be",
         "assets/preview.png": "sha256:ed0298a7e15051887ad2e9ca775314de1dfae41de33f7f82fee89f39cdcf20e3",
@@ -300,7 +300,7 @@
       "group": "codex-plugin-skills/openai-templates/skills",
       "installed_at": "2026-12-01T15:48:46.983197-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:68abd08cfe5e073e3c446a3f675f44c5bf98f57434dba679e8acd8a763379a8b",
+        "SKILL.md": "sha256:fcb27f24423c58a483bed178d1dcf31ee635547d038acdb78998caa89776a0e0",
         "agents/openai.yaml": "sha256:0264537a7b51ef28e41907d34bd09c3e0259045a84f0591e13fd2efd44a3ac69",
         "artifact-template.json": "sha256:54586c722449d873eb16ed211e8591a179f31da5e245dcc82800df649380b127",
         "assets/preview.png": "sha256:4f5efed31db5f4468e8619e6ca579be1c57d84d4a023fe9a7c5ec0deafb0812a",
@@ -314,7 +314,7 @@
       "group": "codex-plugin-skills/openai-templates/skills",
       "installed_at": "2026-12-01T15:48:47.021293-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:51fb9d21baf6119c4ccb1903638a6bac0e859210de63460fffa7025d52e997e0",
+        "SKILL.md": "sha256:3057789670f8b5b37ef0f283b4e3258f16653f43e226fa3ab952d2e7e1960da7",
         "agents/openai.yaml": "sha256:bfd77de2f34d5222e9db4b469aab576426c73b0850f5c3a628e4a5e8f8587887",
         "artifact-template.json": "sha256:54586c722449d873eb16ed211e8591a179f31da5e245dcc82800df649380b127",
         "assets/preview.png": "sha256:362e4d26521d6eadc5be3c0dec37d7000ef8c967883485e94db60149e4f28660",
@@ -328,7 +328,7 @@
       "group": "codex-plugin-skills/openai-templates/skills",
       "installed_at": "2026-12-01T15:48:47.054619-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:d58d019b89cb6f292ac3ab991d561489eef477ff53ce05fb024a0c936f5af26a",
+        "SKILL.md": "sha256:6ebabf59c28e59de6be1267229eafab05653cc7a52001c1c7fb21c9ddb7e0f42",
         "agents/openai.yaml": "sha256:fe84725e0c898778a5ed33bfab12a99beb171b08e98a834ebdc55860ac0d4efd",
         "artifact-template.json": "sha256:809c64b42be1f603434873698306295e5344a7871d8a173d6665b89470f62b78",
         "assets/preview.png": "sha256:a27d80525678a8b0b4e2242dd13aca95f7920ac790b1a66e96d8b39cc4a74e8f",
@@ -342,7 +342,7 @@
       "group": "codex-plugin-skills/openai-templates/skills",
       "installed_at": "2026-12-01T15:48:47.087159-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:880ef094d4d0c89a7bde5ce9bbe4086625c186651e9e6efc8ba8bdd7cc77f9d5",
+        "SKILL.md": "sha256:aae2cda0d71a68a1345e3143afb9aff9f4b6f22b48f3fd6ee76800fdfe9bb94f",
         "agents/openai.yaml": "sha256:f5b9311a53150e4d19c5c90664942a1537a73cec687b128dc6c6301261b803ad",
         "artifact-template.json": "sha256:54586c722449d873eb16ed211e8591a179f31da5e245dcc82800df649380b127",
         "assets/preview.png": "sha256:827df9ab20cdcf07a62955c568343c27f1c597336444c84ad98d7c0ca7983b6b",
@@ -356,7 +356,7 @@
       "group": "codex-plugin-skills/openai-templates/skills",
       "installed_at": "2026-12-01T15:48:47.119281-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:33bb660791a0b9a21628a42c34934932220203b6aabd84e98cb1b45327d0384c",
+        "SKILL.md": "sha256:6093871cdc49ee14663d8d23c253d1089c08ff2087d79cafbdcd74dfd3f15d78",
         "agents/openai.yaml": "sha256:cd41437c7fd39159b21d5decedcb3b53c9737e3854b7f9e46efcddfb73f610d5",
         "artifact-template.json": "sha256:7aea630ddafb1add3869c6c046e2b8c83464771a29f7e47a59d482480d13d0be",
         "assets/preview.png": "sha256:9511212decb870cdded2c5ef0388c1bf4b3ee1747020a61f1c3a7078b2cfa6f2",
@@ -370,7 +370,7 @@
       "group": "codex-plugin-skills/openai-templates/skills",
       "installed_at": "2026-12-01T15:48:47.152597-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:6d63c5cd025ffe936e7bab5db3023672bbaec26af55c2bb8b057d38c202c9c32",
+        "SKILL.md": "sha256:95b419a7fdbcee24c621779cd9991bcdcfc7cde512dc152bd59326638a278536",
         "agents/openai.yaml": "sha256:871a705a344c2461bb3fa43495ac9fb9724ee583649cafce9b97a054702b6cae",
         "artifact-template.json": "sha256:809c64b42be1f603434873698306295e5344a7871d8a173d6665b89470f62b78",
         "assets/preview.png": "sha256:e8f1dd91d1258c3bb06d2b1d0c52a49fce454e6682732e2e8f43b37c494e3c19",
@@ -384,7 +384,7 @@
       "group": "codex-plugin-skills/openai-templates/skills",
       "installed_at": "2026-12-01T15:48:47.195367-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:aa893ebd89e7c8d1db4261d01cc2b1add35d78d00785871ccaaa5fc8db783ec9",
+        "SKILL.md": "sha256:375e99a8d35d031ad442bb31be7047f3a2d9386d0ffd2ae2328cdc0bcfd8145d",
         "agents/openai.yaml": "sha256:3f62c61df6cd23f81c6f412994f40ff176b006d40b913b3c423480279eb4aff5",
         "artifact-template.json": "sha256:809c64b42be1f603434873698306295e5344a7871d8a173d6665b89470f62b78",
         "assets/preview.png": "sha256:02823427c2552cc894d333fb96fd2fb3e3ac04503904ab6f73643ca877362df5",
@@ -398,7 +398,7 @@
       "group": "codex-plugin-skills/openai-templates/skills",
       "installed_at": "2026-12-01T15:48:47.229872-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:d97d5be20189b7f53dd269b6e1c5f694eaf53e5a72f6559fcb1578911b7cda82",
+        "SKILL.md": "sha256:cf39de28842036c83094ac5f0be7e41ce39365d043fd3904483804cd682bd9bb",
         "agents/openai.yaml": "sha256:e858f66b2cd5a17a12ce7059be560d47c429faf34c1665b716c62e67b6b10496",
         "artifact-template.json": "sha256:7aea630ddafb1add3869c6c046e2b8c83464771a29f7e47a59d482480d13d0be",
         "assets/preview.png": "sha256:02811cec6d9b7d493342e03e08b6b56719af1eb6087a50dc6696c600ada90381",
@@ -412,7 +412,7 @@
       "group": "codex-plugin-skills/openai-templates/skills",
       "installed_at": "2026-12-01T15:48:47.263577-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:15cfeeedf440021f16ed3f3ad8c7c1ef6d48898b9447741e223d2fb41cfc9800",
+        "SKILL.md": "sha256:ad4427ed8e64a574a6150099fb7d0d9bfb50a5b03fe23775b33e8061a7d25334",
         "agents/openai.yaml": "sha256:ea4d9150379ec34447137c436a7459c5f8863e7532a6a87ef1d0871412ee4410",
         "artifact-template.json": "sha256:7aea630ddafb1add3869c6c046e2b8c83464771a29f7e47a59d482480d13d0be",
         "assets/preview.png": "sha256:3208ad8051412202774cfe3f34de468d89a6c1e27cf00166933085f6a167cabe",
@@ -426,7 +426,7 @@
       "group": "codex-plugin-skills/openai-templates/skills",
       "installed_at": "2026-12-01T15:48:47.302866-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:b7c8d0c05f75878b9bc21e56a57c41ec1aa29700aca0a24822be0f9f1bd53207",
+        "SKILL.md": "sha256:02f5bc2953988f9a53d85bbabb0d5bf9c5169ea983d70f557843b641c926b92f",
         "agents/openai.yaml": "sha256:a5c3103290b5e28efec73cf5ad7af7c5a9212ff422256e2e831f11b456e995b9",
         "artifact-template.json": "sha256:809c64b42be1f603434873698306295e5344a7871d8a173d6665b89470f62b78",
         "assets/preview.png": "sha256:2082897b4e30c9a2ed137e51fa32503b1e85afb53c8555521ba374b75df622ec",
@@ -440,7 +440,7 @@
       "group": "codex-plugin-skills/openai-templates/skills",
       "installed_at": "2026-12-01T15:48:47.339621-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:7c68430c6cf57b55b457d4735dbd1a46b889bef135a32222902dd0848b6e1752",
+        "SKILL.md": "sha256:43783f38615c0b55d15363972f30b570ff837d0bcd767ad573b017a8a20d9c65",
         "agents/openai.yaml": "sha256:82d2ce0edb52134049718151db345ad1748a358ae1d20c2efe9e274404a1d029",
         "artifact-template.json": "sha256:809c64b42be1f603434873698306295e5344a7871d8a173d6665b89470f62b78",
         "assets/preview.png": "sha256:9c12751105bbdea9e74df059b0b86c6eef22b3af34ba38c090edb7e2e4acf3ac",
@@ -454,7 +454,7 @@
       "group": "codex-plugin-skills/openai-templates/skills",
       "installed_at": "2026-12-01T15:48:47.377164-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:51d7882ac94e8e57b323394825728c33925af878806e37277217c2dc12a912e5",
+        "SKILL.md": "sha256:7fbd1018a1c1e2fb426303d7b04f7e8f037629b74f1b97ccedb978a047ea193b",
         "agents/openai.yaml": "sha256:1a277cd3a6fd6be41fee1546183f5ea1119ea7c661e1cf156c6cce9b55c65bd3",
         "artifact-template.json": "sha256:54586c722449d873eb16ed211e8591a179f31da5e245dcc82800df649380b127",
         "assets/preview.png": "sha256:2a615bd6c983a2a747b8cb5ea82e47e92ff3b1736a1d94742c57a9ce42aa1d55",
@@ -468,7 +468,7 @@
       "group": "codex-plugin-skills/openai-templates/skills",
       "installed_at": "2026-12-01T15:48:47.412221-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:87f7b7ed1b0d8410f5e5971cd7f7db9a4165e2f37069e97e52dbfb469b75a57c",
+        "SKILL.md": "sha256:425f0a48f78e6ab06e2cbf73f643991526799fe3993702b0a4c27c1d47458ea1",
         "agents/openai.yaml": "sha256:fe728562ab2857373f460a25b5954ef532034ab21e10c38b36c739bc5c5ffd77",
         "artifact-template.json": "sha256:54586c722449d873eb16ed211e8591a179f31da5e245dcc82800df649380b127",
         "assets/preview.png": "sha256:703c8a85a22ebaaa129dc99f82e530532b5b46ad862d7cb253716e9759d5dfe0",
@@ -482,7 +482,7 @@
       "group": "codex-plugin-skills/openai-templates/skills",
       "installed_at": "2026-12-01T15:48:47.451024-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:26d7cafdcd1899a937b325c5d02ac57c162d45002153be33a934d35f81eb6110",
+        "SKILL.md": "sha256:dd4d484426d2b40c041779da4bbf9c7898160d5892a22bd8383dd3616b457c45",
         "agents/openai.yaml": "sha256:dea3d32230b1e7e62d3f4844d3b1ddceb5f2855cd5fbe31e0849e51e1aa11c1d",
         "artifact-template.json": "sha256:809c64b42be1f603434873698306295e5344a7871d8a173d6665b89470f62b78",
         "assets/preview.png": "sha256:8b91c66156be4dec9eca517ca330c246ca8e863ee9b97b3b93cc159eee362c2d",
@@ -496,7 +496,7 @@
       "group": "codex-plugin-skills/openai-templates/skills",
       "installed_at": "2026-12-01T15:48:47.488111-05:00",
       "file_hashes": {
-        "SKILL.md": "sha256:74f4a5cccec0107b861548b157e04c51d9b58ec13a990c86394b4c529b8ecf41",
+        "SKILL.md": "sha256:1c6d0ba261eb97c39c7892a06fc97c1dd902294333241e6e4a5f3ad55c4f2988",
         "agents/openai.yaml": "sha256:240d75e1e7b2f33a16a10538e125342ee6c701637e12c0fbe0d8aad5919b48eb",
         "artifact-template.json": "sha256:7aea630ddafb1add3869c6c046e2b8c83464771a29f7e47a59d482480d13d0be",
         "assets/preview.png": "sha256:2fb61600384025e1266d5f8b9c641cba4b535b78a03173b5d051662f4df48e68",

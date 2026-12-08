@@ -1,6 +1,9 @@
 ---
 name: artifact-template-project-tracker
 description: "Create a spreadsheet using the Project Tracker template and its retained reference file. Use when the user selects or names Project Tracker. Manage workstreams, tasks, owners, status, priority, dates, launch pulse, and a Gantt schedule."
+metadata:
+  targets:
+    - universal
 ---
 
 # Project Tracker

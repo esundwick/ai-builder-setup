@@ -1,6 +1,9 @@
 ---
 name: artifact-template-operating-calendar
 description: "Create a spreadsheet using the Operating Calendar template and its retained reference file. Use when the user selects or names Operating Calendar. Plan annual and monthly operating milestones, campaigns, launches, deadlines, and recurring events."
+metadata:
+  targets:
+    - universal
 ---
 
 # Operating Calendar
