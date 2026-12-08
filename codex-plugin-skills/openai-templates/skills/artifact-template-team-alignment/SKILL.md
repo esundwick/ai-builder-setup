@@ -1,9 +1,6 @@
 ---
 name: artifact-template-team-alignment
 description: "Create a presentation using the Team Alignment template and its retained reference file. Use when the user selects or names Team Alignment. Facilitate team offsites and planning with context, goals, priorities, decisions, and action items."
-metadata:
-  targets:
-    - universal
 ---
 
 # Team Alignment

@@ -1,9 +1,6 @@
 ---
 name: artifact-template-strategy-memorandum
 description: "Create a document using the Strategy Memorandum template and its retained reference file. Use when the user selects or names Strategy Memorandum. Present strategic context, choices, rationale, risks, milestones, and a clear recommendation."
-metadata:
-  targets:
-    - universal
 ---
 
 # Strategy Memorandum

@@ -1,9 +1,6 @@
 ---
 name: artifact-template-design-report
 description: "Create a document using the Design Report template and its retained reference file. Use when the user selects or names Design Report. Produce design reports with an executive summary, key findings, implications, recommendations, and appendix."
-metadata:
-  targets:
-    - universal
 ---
 
 # Design Report

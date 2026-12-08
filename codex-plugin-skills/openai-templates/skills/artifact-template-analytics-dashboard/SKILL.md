@@ -1,9 +1,6 @@
 ---
 name: artifact-template-analytics-dashboard
 description: "Create a spreadsheet using the Analytics Dashboard template and its retained reference file. Use when the user selects or names Analytics Dashboard. Monitor acquisition, engagement, retention, revenue, and conversion funnel KPIs with charts."
-metadata:
-  targets:
-    - universal
 ---
 
 # Analytics Dashboard

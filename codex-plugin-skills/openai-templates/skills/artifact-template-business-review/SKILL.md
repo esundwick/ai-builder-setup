@@ -1,9 +1,6 @@
 ---
 name: artifact-template-business-review
 description: "Create a presentation using the Business Review template and its retained reference file. Use when the user selects or names Business Review. Review business performance, KPIs, segment results, strategic priorities, decisions, and outlook."
-metadata:
-  targets:
-    - universal
 ---
 
 # Business Review

@@ -1,9 +1,6 @@
 ---
 name: artifact-template-system-design
 description: "Create a document using the System Design template and its retained reference file. Use when the user selects or names System Design. Document system architecture, requirements, components, data flows, APIs, tradeoffs, and operational considerations."
-metadata:
-  targets:
-    - universal
 ---
 
 # System Design

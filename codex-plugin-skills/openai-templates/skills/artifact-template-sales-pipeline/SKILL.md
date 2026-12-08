@@ -1,9 +1,6 @@
 ---
 name: artifact-template-sales-pipeline
 description: "Create a spreadsheet using the Sales Pipeline template and its retained reference file. Use when the user selects or names Sales Pipeline. Track opportunities, stages, owners, deal sizes, probabilities, forecasts, next steps, and risks."
-metadata:
-  targets:
-    - universal
 ---
 
 # Sales Pipeline

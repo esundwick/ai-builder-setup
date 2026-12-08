@@ -1,9 +1,6 @@
 ---
 name: artifact-template-operating-review
 description: "Create a presentation using the Operating Review template and its retained reference file. Use when the user selects or names Operating Review. Run weekly operating reviews with scorecards, functional updates, risks, decisions, and action items."
-metadata:
-  targets:
-    - universal
 ---
 
 # Operating Review

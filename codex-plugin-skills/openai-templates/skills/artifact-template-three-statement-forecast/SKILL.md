@@ -1,9 +1,6 @@
 ---
 name: artifact-template-three-statement-forecast
 description: "Create a spreadsheet using the Three-Statement Forecast template and its retained reference file. Use when the user selects or names Three-Statement Forecast. Build an integrated income statement, balance sheet, and cash flow forecast with assumptions, checks, and an executive summary."
-metadata:
-  targets:
-    - universal
 ---
 
 # Three-Statement Forecast

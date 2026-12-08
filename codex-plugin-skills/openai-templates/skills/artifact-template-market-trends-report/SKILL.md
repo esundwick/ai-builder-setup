@@ -1,9 +1,6 @@
 ---
 name: artifact-template-market-trends-report
 description: "Create a presentation using the Market Trends Report template and its retained reference file. Use when the user selects or names Market Trends Report. Communicate market or industry trends, supporting evidence, implications, and recommended responses."
-metadata:
-  targets:
-    - universal
 ---
 
 # Market Trends Report

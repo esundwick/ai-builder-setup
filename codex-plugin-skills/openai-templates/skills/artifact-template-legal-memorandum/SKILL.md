@@ -1,9 +1,6 @@
 ---
 name: artifact-template-legal-memorandum
 description: "Create a document using the Legal Memorandum template and its retained reference file. Use when the user selects or names Legal Memorandum. Draft legal memoranda with the issue, brief answer, relevant facts, analysis, and conclusion."
-metadata:
-  targets:
-    - universal
 ---
 
 # Legal Memorandum

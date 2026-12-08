@@ -1,9 +1,6 @@
 ---
 name: artifact-template-project-kickoff
 description: "Create a presentation using the Project Kickoff template and its retained reference file. Use when the user selects or names Project Kickoff. Align teams on project goals, scope, roles, milestones, risks, and the working model."
-metadata:
-  targets:
-    - universal
 ---
 
 # Project Kickoff

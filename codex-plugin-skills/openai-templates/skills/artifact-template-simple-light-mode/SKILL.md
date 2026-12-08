@@ -1,9 +1,6 @@
 ---
 name: artifact-template-simple-light-mode
 description: "Create a presentation using the Simple Light Mode template and its retained reference file. Use when the user selects or names Simple Light Mode. Create clean light-mode presentations with spacious typography, simple sections, charts, and imagery."
-metadata:
-  targets:
-    - universal
 ---
 
 # Simple Light Mode

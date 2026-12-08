@@ -1,9 +1,6 @@
 ---
 name: artifact-template-experiment-analysis
 description: "Create a document using the Experiment Analysis template and its retained reference file. Use when the user selects or names Experiment Analysis. Analyze experiments with hypotheses, methodology, results, interpretation, limitations, and next steps."
-metadata:
-  targets:
-    - universal
 ---
 
 # Experiment Analysis
