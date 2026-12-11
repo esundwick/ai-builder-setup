@@ -23,13 +23,15 @@ skillshare target remove myapp                # Remove target (safe)
 
 Another account (`agent` + `config_dir` in config.yaml): `--agent` accepts `claude`
 (`CLAUDE_CONFIG_DIR`), `codex` (`CODEX_HOME`), `opencode` (`OPENCODE_CONFIG_DIR`), `pi` and `omp` (both use
-`PI_CODING_AGENT_DIR`). The skills path follows the directory (`<config_dir>/skills`
-for Codex, OpenCode, Pi and OMP, even though Codex also
-reads the shared `~/.agents/skills`); Claude and OpenCode also have an agents directory. Any number of
+`PI_CODING_AGENT_DIR`), and `muse` (what Muse reads as `$XDG_CONFIG_HOME/muse`, a folder named `muse`). The skills path follows the directory (`<config_dir>/skills`
+for Codex, OpenCode, Pi, OMP and Muse, even though Codex also
+reads the shared `~/.agents/skills`); Claude, OpenCode and Muse also have an agents directory. Any number of
 accounts can be added, and the target name is also valid in `mcp.targets` and a server's
 `targets`. Optional `--cli <executable>` (`cli:` in config.yaml) runs the account's plugin
 commands with a compatible CLI, such as `omo` for Pi: a name on PATH or an absolute path, no
-arguments, shell aliases not seen. It affects plugins only. OMP accounts support
+arguments, shell aliases not seen. It affects plugins only. A Muse account gets plugins only
+with `--data-dir <dir>` (`data_dir:`): the folder its Muse reads as `$XDG_DATA_HOME/muse`,
+named `muse`, never `~/.local/share/muse`. OMP accounts support
 skills, instructions, files, MCP and native code hooks; plugin sync is not supported.
 
 Instruction file of a custom target (`instructions` in config.yaml; `target add` has no
@@ -62,11 +64,17 @@ Built-in skills targets: `claw` uses `~/.claw/skills` globally and `.claw/skills
 `.dsh/skills` in projects; `gitlab-duo` uses `~/.gitlab/duo/skills` globally and
 `skills` in projects. Windows Duo defaults to `%APPDATA%\GitLab\duo\skills`.
 Run skillshare with the same `CLAW_CONFIG_HOME`, `DSH_HOME`, `GLAB_CONFIG_DIR`, or `XDG_CONFIG_HOME`
-overrides as the tool; an explicit skills path stays pinned. Other native overrides,
+overrides as the tool (and the tool folder variables under "Targets under ~/.config"); an explicit skills path stays pinned. Other native overrides,
 including `DSH_AGENTS_HOME`, require an explicit target path.
 Duo must enable experimental global discovery with
 `glab duo cli --enable-global-skills true` or `GITLAB_ENABLE_GLOBAL_SKILLS=true`.
 Both tools also read the default shared `~/.agents/skills` directory.
+
+## Targets under ~/.config
+
+With an absolute `XDG_CONFIG_HOME`, skillshare moves the `~/.config` folders of `crush` (`crush`, `agents`), `kilocode` (`kilo`), `muse` and `opencode` under it on every platform, `goose` on Linux and macOS, and `zed` on Linux. Run skillshare with the tool's value. A skills or agents path in `config.yaml` that is the `~/.config` default moves too; any other path stays as written. `init`, `target add` and the dashboard save the default, not the folder a variable gives.
+
+Each tool's own absolute folder variable wins over `XDG_CONFIG_HOME`: `OPENCODE_CONFIG_DIR` moves OpenCode's skills, agents and `AGENTS.md`; `KILO_CONFIG_DIR` moves only Kilo's `AGENTS.md`; `GOOSE_PATH_ROOT` moves `.goosehints` and the scanned `~/.config/goose/skills` to `<root>/config`; `CRUSH_SKILLS_DIR` moves Crush's skills. Give absolute values: Goose ignores relative ones and the others resolve them from where the tool starts. Without `CRUSH_SKILLS_DIR`, Crush's `options.global_skills_paths` (`~` and leading `$VAR` expanded) in its system, global or data `crush.json` (`CRUSH_GLOBAL_CONFIG`, `CRUSH_GLOBAL_DATA` honored), or in plain top-level `option global-skill-path` lines of its global `crushrc` and plugins (read, never run; reading stops at a line that may `exit` or `return`), does the same: skills go to Crush's own skills folder if listed, else the first entry. Other lines (conditions, loops, functions, commands, script-set variables) are skipped; pin an explicit skills path then. A project's own Crush config does not move the target; if it sets the list, the target's folder must be in it. An `OPENCODE_CONFIG_DIR` equal to an OpenCode account's `config_dir` leaves the plain target in OpenCode's own folder.
 
 ## CUGA Agent
 
